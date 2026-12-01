@@ -202,6 +202,11 @@ nav a:focus-visible {
 .products-grid h3 {
   font-size: 17px;
   margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+.products-grid article:hover h3 {
+  color: var(--color-orange);
 }
 
 .products-grid article p {
@@ -217,6 +222,11 @@ nav a:focus-visible {
   margin-bottom: 15px;
   border-radius: 10px;
   object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.products-grid article:hover .product-image {
+  transform: scale(1.04);
 }
 
 /* Brand Showcase */
