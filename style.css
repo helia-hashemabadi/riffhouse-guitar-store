@@ -56,6 +56,7 @@ nav a {
 nav a:hover {
   color: var(--color-white);
 }
+
 /* Hero Section */
 
 #home {
@@ -71,7 +72,6 @@ nav a:hover {
       rgba(23, 23, 23, 0.35) 100%
     ),
     url("../assets/images/hero-guitar.jpg");
-
   background-size: cover;
   background-position: 70% center;
   background-repeat: no-repeat;
@@ -96,7 +96,7 @@ nav a:hover {
 .hero-content p {
   font-size: 12px;
   line-height: 1.7;
-  max-width: 50%;
+  max-width: 100%;
   margin-bottom: 24px;
 }
 
@@ -154,6 +154,7 @@ nav a:hover {
   border-radius: 10px;
   margin-bottom: 15px;
 }
+
 /* Featured Products */
 
 #featured-products {
@@ -364,10 +365,13 @@ footer {
 
 /* ========================================
    RESPONSIVE DESIGN
-   Styles for tablets and mobile devices
+   Mobile-first responsive layout
 ======================================== */
 
-/* Tablet styles */
+/* ========================================
+   TABLET RESPONSIVE DESIGN
+======================================== */
+
 @media (min-width: 768px) {
   /* Header and Navigation */
   header {
@@ -492,6 +496,157 @@ footer {
   }
   .footer-bottom {
     padding-top: 25px;
+    font-size: 14px;
+  }
+}
+
+/* ========================================
+   LAPTOP RESPONSIVE DESIGN
+======================================== */
+
+@media (min-width: 1024px) {
+  /* Header and Navigation */
+  header {
+    padding: 25px 7%;
+  }
+  .logo {
+    font-size: 30px;
+  }
+  nav ul {
+    gap: 30px;
+    flex-wrap: nowrap;
+  }
+  nav a {
+    font-size: 14px;
+  }
+
+  /* Hero Section */
+  #home {
+    min-height: 750px;
+    padding: 80px 7%;
+    background-position: center center;
+  }
+  .hero-content {
+    width: 60%;
+    padding: 50px 0;
+  }
+  .hero-content h1 {
+    font-size: 52px;
+    max-width: 600px;
+    margin-bottom: 24px;
+  }
+  .hero-content p {
+    font-size: 17px;
+    max-width: 480px;
+    margin-bottom: 32px;
+  }
+  .hero-content a {
+    padding: 14px 32px;
+    font-size: 16px;
+  }
+
+  /* Guitar Collection */
+  #shop {
+    padding: 80px 7%;
+  }
+  #shop h2 {
+    font-size: 36px;
+  }
+  .collection-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+  .collection-grid article {
+    padding: 30px;
+  }
+  .category-image {
+    height: 230px;
+  }
+
+  /* Featured Products */
+  #featured-products {
+    padding: 80px 7%;
+  }
+  #featured-products h2 {
+    font-size: 36px;
+  }
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+  .products-grid article {
+    padding: 30px;
+  }
+  .product-image {
+    height: 250px;
+  }
+
+  /* Brand Showcase */
+  #brands {
+    padding: 80px 7%;
+  }
+  #brands h2 {
+    font-size: 36px;
+  }
+  .brands-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+  }
+  .brands-grid article {
+    min-height: 110px;
+    font-size: 20px;
+    padding: 30px 20px;
+  }
+
+  /* About Us Section */
+  #about-us {
+    padding: 100px 7%;
+  }
+  .about-content {
+    max-width: 850px;
+  }
+  .about-content h2 {
+    font-size: 38px;
+    margin-bottom: 28px;
+  }
+  .about-content p {
+    font-size: 17px;
+  }
+
+  /* Contact Section */
+  #contact {
+    padding: 100px 7%;
+  }
+  .contact-content {
+    max-width: 750px;
+  }
+  .contact-content h2 {
+    font-size: 38px;
+    margin-bottom: 28px;
+  }
+  .contact-content p {
+    font-size: 17px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 40px 7%;
+  }
+  .footer-content {
+    gap: 50px;
+    padding-bottom: 35px;
+  }
+  .footer-brand p {
+    font-size: 15px;
+  }
+  .footer-nav ul {
+    gap: 25px;
+  }
+  .footer-nav a {
+    font-size: 14px;
+  }
+  .footer-bottom {
+    padding-top: 30px;
     font-size: 14px;
   }
 }
