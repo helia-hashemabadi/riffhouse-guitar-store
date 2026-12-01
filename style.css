@@ -13,6 +13,10 @@
   --color-white: #f5f1e9;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: Arial, sans-serif;
   background-color: var(--color-dark);
@@ -101,7 +105,7 @@ nav a:focus-visible {
 .hero-content p {
   font-size: 12px;
   line-height: 1.7;
-  max-width: 100%;
+  max-width: 50%;
   margin-bottom: 24px;
 }
 
@@ -151,11 +155,24 @@ nav a:focus-visible {
   padding: 20px;
   border-radius: 12px;
   text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.collection-grid article:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
 
 .collection-grid article h3 {
   font-size: 18px;
   margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+.collection-grid article:hover h3 {
+  color: var(--color-orange);
 }
 
 .category-image {
@@ -222,11 +239,6 @@ nav a:focus-visible {
   margin-bottom: 15px;
   border-radius: 10px;
   object-fit: cover;
-  transition: transform 0.4s ease;
-}
-
-.products-grid article:hover .product-image {
-  transform: scale(1.04);
 }
 
 /* Brand Showcase */
@@ -257,7 +269,9 @@ nav a:focus-visible {
   text-align: center;
   font-size: 16px;
   font-weight: 700;
-  transition: transform 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
 }
 
 .brands-grid article:hover {
@@ -610,6 +624,10 @@ footer {
   }
   .category-image {
     height: auto;
+    transition: transform 0.4s ease;
+  }
+  .collection-grid article:hover .category-image {
+    transform: scale(1.04);
   }
 
   /* Featured Products */
@@ -628,6 +646,10 @@ footer {
   }
   .product-image {
     height: auto;
+    transition: transform 0.4s ease;
+  }
+  .products-grid article:hover .product-image {
+    transform: scale(1.04);
   }
 
   /* Brand Showcase */
@@ -697,5 +719,20 @@ footer {
   .footer-bottom {
     padding-top: 30px;
     font-size: 14px;
+  }
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
   }
 }
