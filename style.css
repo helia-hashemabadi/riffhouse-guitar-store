@@ -135,14 +135,15 @@ nav a:focus-visible {
 }
 
 #shop h2 {
-  font-size: 28px;
-  margin-bottom: 24px;
+  font-size: 26px;
+  margin-bottom: 14px;
 }
 
 .collection-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 25px;
+  padding: 20px;
 }
 
 .collection-grid article {
@@ -159,11 +160,11 @@ nav a:focus-visible {
 
 .category-image {
   display: block;
-  max-width: 100%;
-  height: 190px;
-  object-fit: cover;
-  border-radius: 10px;
+  width: 100%;
+  height: auto;
   margin-bottom: 15px;
+  border-radius: 10px;
+  object-fit: cover;
 }
 
 /* Featured Products */
@@ -188,6 +189,14 @@ nav a:focus-visible {
   padding: 20px;
   border-radius: 12px;
   text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.products-grid article:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
 
 .products-grid h3 {
@@ -203,11 +212,11 @@ nav a:focus-visible {
 
 .product-image {
   display: block;
-  max-width: 100%;
-  height: 200px;
-  object-fit: contain;
+  width: 100%;
+  height: auto;
   margin-bottom: 15px;
   border-radius: 10px;
+  object-fit: cover;
 }
 
 /* Brand Showcase */
@@ -444,7 +453,8 @@ footer {
     padding: 25px;
   }
   .category-image {
-    height: 210px;
+    height: auto;
+    object-fit: contain;
   }
 
   /* Featured Products */
@@ -456,7 +466,8 @@ footer {
     padding: 25px;
   }
   .product-image {
-    height: 220px;
+    height: auto;
+    object-fit: contain;
   }
 
   /* Brand Showcase */
@@ -582,12 +593,13 @@ footer {
   .collection-grid {
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
+    padding: 0;
   }
   .collection-grid article {
     padding: 30px;
   }
   .category-image {
-    height: 230px;
+    height: auto;
   }
 
   /* Featured Products */
@@ -598,14 +610,14 @@ footer {
     font-size: 36px;
   }
   .products-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 25px;
   }
   .products-grid article {
     padding: 30px;
   }
   .product-image {
-    height: 250px;
+    height: auto;
   }
 
   /* Brand Showcase */
