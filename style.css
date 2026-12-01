@@ -366,3 +366,132 @@ footer {
    RESPONSIVE DESIGN
    Styles for tablets and mobile devices
 ======================================== */
+
+/* Tablet styles */
+@media (min-width: 768px) {
+  /* Header and Navigation */
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 5%;
+  }
+  nav ul {
+    gap: 16px;
+  }
+  nav a {
+    font-size: 14px;
+  }
+
+  /* Hero Section */
+  #home {
+    min-height: 650px;
+    padding: 60px 5%;
+    background-position: center center;
+  }
+  .hero-content {
+    width: 75%;
+    padding: 40px 0;
+  }
+  .hero-content h1 {
+    font-size: 40px;
+    max-width: 550px;
+  }
+  .hero-content p {
+    font-size: 15px;
+    max-width: 400px;
+  }
+  .hero-content a {
+    padding: 12px 26px;
+  }
+
+  /* Guitar Collection */
+  .collection-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .collection-grid article {
+    padding: 25px;
+  }
+  .category-image {
+    height: 210px;
+  }
+
+  /* Featured Products */
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .products-grid article {
+    padding: 25px;
+  }
+  .product-image {
+    height: 220px;
+  }
+
+  /* Brand Showcase */
+  #brands {
+    padding: 70px 5%;
+  }
+  .brands-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .brands-grid article {
+    min-height: 90px;
+    font-size: 18px;
+    padding: 25px 15px;
+  }
+
+  /* About Us Section */
+  #about-us {
+    padding: 80px 7%;
+  }
+  .about-content {
+    max-width: 750px;
+  }
+  .about-content h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+  }
+  .about-content p {
+    font-size: 16px;
+  }
+
+  /* Contact Section */
+  #contact {
+    padding: 80px 7%;
+  }
+  .contact-content {
+    max-width: 700px;
+  }
+  .contact-content h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+  }
+  .contact-content p {
+    font-size: 16px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 35px 5%;
+  }
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+  .footer-nav ul {
+    justify-content: flex-end;
+    gap: 15px;
+  }
+  .footer-nav a {
+    font-size: 13px;
+  }
+  .footer-bottom {
+    padding-top: 25px;
+    font-size: 14px;
+  }
+}
