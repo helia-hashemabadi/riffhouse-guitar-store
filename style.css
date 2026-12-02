@@ -18,7 +18,7 @@ html {
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   background-color: var(--color-dark);
   color: var(--color-white);
   line-height: 1.6;
@@ -43,7 +43,7 @@ header {
   text-decoration: none;
 }
 
-/* .menu-toggle {
+.menu-toggle {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -52,7 +52,7 @@ header {
   width: 44px;
   height: 44px;
   padding: 10px;
-  border: 1px solid var(--color-white);
+  border: 1px solid var(--color-orange);
   border-radius: 4px;
   background: transparent;
   cursor: pointer;
@@ -77,10 +77,21 @@ header {
 
 #main-navigation ul {
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  justify-content: center;
   gap: 12px;
   padding: 10px 0;
-} */
+}
+
+#main-navigation li {
+  width: 100%;
+  text-align: center;
+}
+
+#main-navigation li:not(:last-child) {
+  border-bottom: 1px solid rgba(245, 241, 233, 0.12);
+  padding-bottom: 12px;
+}
 
 nav ul {
   display: flex;
@@ -176,12 +187,14 @@ nav a:focus-visible {
 /* Guitar Collection */
 
 #shop {
-  padding: 60px 5%;
+  padding: 50px 5%;
 }
 
 #shop h2 {
   font-size: 26px;
   margin-bottom: 14px;
+  text-align: center;
+  border-bottom: 2px solid rgba(245, 241, 233, 0.12);
 }
 
 .collection-grid {
@@ -227,12 +240,14 @@ nav a:focus-visible {
 
 /* Featured Products */
 #featured-products {
-  padding: 50px 5% 60px;
+  padding: 50px 5%;
 }
 
 #featured-products h2 {
   font-size: 28px;
   margin-bottom: 24px;
+  text-align: center;
+  border-bottom: 2px solid rgba(245, 241, 233, 0.12);
 }
 
 .products-grid {
@@ -273,8 +288,8 @@ nav a:focus-visible {
 }
 
 .product-info h3 {
-  min-height: 3.2em;
-  font-size: 17px;
+  min-height: 2.2em;
+  font-size: 20px;
   line-height: 1.5;
   margin-bottom: 0;
   transition: color 0.3s ease;
@@ -358,25 +373,24 @@ nav a:focus-visible {
 #brands h2 {
   font-size: 28px;
   margin-bottom: 24px;
+  text-align: center;
+  border-bottom: 2px solid rgba(245, 241, 233, 0.12);
 }
 
 .brands-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: flex;
+  justify-content: center;
   gap: 12px;
 }
 
 .brands-grid article {
   background-color: var(--color-graphite);
-  min-height: 75px;
   display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px 10px;
-  border-radius: 12px;
+  padding: 8px 15px;
+  border-radius: 25px;
   text-align: center;
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 600;
   transition:
     transform 0.3s ease,
     color 0.3s ease;
@@ -547,7 +561,7 @@ footer {
     justify-content: space-between;
     padding: 20px 5%;
   }
-  /* .menu-toggle {
+  .menu-toggle {
     display: none;
   }
   #main-navigation {
@@ -558,8 +572,16 @@ footer {
   #main-navigation ul {
     flex-direction: row;
     align-items: center;
+    gap: 24px;
     padding: 0;
-  } */
+  }
+  #main-navigation li {
+    width: auto;
+  }
+  #main-navigation li:not(:last-child) {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
   nav ul {
     gap: 16px;
   }
@@ -590,6 +612,9 @@ footer {
   }
 
   /* Guitar Collection */
+  #shop {
+    padding: 30px 5%;
+  }
   .collection-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
@@ -604,7 +629,7 @@ footer {
 
   /* Featured Products */
   #featured-products {
-    padding: 60px 5%;
+    padding: 30px 5%;
   }
   .products-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -613,6 +638,10 @@ footer {
   .product-card {
     padding: 25px;
   }
+  .product-info h3 {
+    min-height: 3.2em;
+  }
+
   .product-actions {
     flex-direction: row;
   }
@@ -630,9 +659,10 @@ footer {
     gap: 20px;
   }
   .brands-grid article {
-    min-height: 90px;
     font-size: 18px;
-    padding: 25px 15px;
+    padding: 8px 15px;
+    width: 100%;
+    justify-content: center;
   }
 
   /* About Us Section */
@@ -774,6 +804,9 @@ footer {
   .product-image {
     transition: transform 0.4s ease;
   }
+  .product-info h3 {
+    min-height: 4.2em;
+  }
   .product-card:hover .product-image {
     transform: scale(1.04);
   }
@@ -798,9 +831,8 @@ footer {
     gap: 25px;
   }
   .brands-grid article {
-    min-height: 80px;
     font-size: 20px;
-    padding: 20px 14px;
+    padding: 10px 14px;
   }
 
   /* About Us Section */
