@@ -29,11 +29,16 @@ body {
 header {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 8px;
   padding: 20px 5%;
+}
+
+header > .logo {
+  order: 1;
+  margin-right: auto;
 }
 
 .logo {
@@ -45,6 +50,7 @@ header {
 
 /* Shopping Cart Icon */
 .cart-icon {
+  order: 2;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -74,6 +80,7 @@ header {
 
 /* Style the hamburger button that is shown on mobile screens. */
 .menu-toggle {
+  order: 3;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -98,6 +105,7 @@ header {
 
 /* Hide the navigation by default on mobile and let it take the full row when opened. */
 #main-navigation {
+  order: 4;
   display: none;
   flex-basis: 100%;
   width: 100%;
@@ -637,29 +645,33 @@ footer {
   /* Header and Navigation */
   header {
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: flex-start;
     padding: 20px 5%;
   }
   .menu-toggle {
-    display: none;
+    display: flex;
   }
   #main-navigation {
+    display: none;
+    flex-basis: 100%;
+    width: 100%;
+  }
+  #main-navigation.is-open {
     display: block;
-    flex-basis: auto;
-    width: auto;
   }
   #main-navigation ul {
-    flex-direction: row;
+    flex-direction: column;
     align-items: center;
-    gap: 24px;
-    padding: 0;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px 0;
   }
   #main-navigation li {
-    width: auto;
+    width: 100%;
   }
   #main-navigation li:not(:last-child) {
-    border-bottom: none;
-    padding-bottom: 0;
+    border-bottom: 1px solid rgba(245, 241, 233, 0.12);
+    padding-bottom: 12px;
   }
   nav ul {
     gap: 16px;
@@ -805,14 +817,46 @@ footer {
 @media (min-width: 1024px) {
   /* Header and Navigation */
   header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
     padding: 25px 7%;
+    gap: 0;
+  }
+  header > .logo {
+    grid-column: 1;
+    justify-self: start;
+    margin-right: 0;
+  }
+  #main-navigation {
+    display: block;
+    grid-column: 2;
+    grid-row: 1;
+    width: auto;
+    justify-self: center;
+  }
+  #main-navigation ul {
+    flex-direction: row;
+    gap: 30px;
+    padding: 0;
+  }
+  #main-navigation li {
+    width: auto;
+  }
+  #main-navigation li:not(:last-child) {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .cart-icon {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+  }
+  .menu-toggle {
+    display: none;
   }
   .logo {
     font-size: 30px;
-  }
-  nav ul {
-    gap: 30px;
-    flex-wrap: nowrap;
   }
   nav a {
     font-size: 14px;
