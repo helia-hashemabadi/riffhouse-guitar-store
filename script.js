@@ -4,8 +4,12 @@
 
 // Select the hamburger menu button.
 const menuToggle = document.querySelector(".menu-toggle");
+
 // Select the main navigation menu.
 const mainNavigation = document.querySelector("#main-navigation");
+
+// Select the main header.
+const header = document.querySelector("header");
 
 // ==========================================
 // Mobile Navigation Toggle
@@ -24,6 +28,22 @@ menuToggle.addEventListener("click", () => {
 
   // Add or remove the class that controls the mobile menu visibility.
   mainNavigation.classList.toggle("is-open");
+});
+
+// ==========================================
+// Sticky Header on Scroll
+// ==========================================
+
+// Listen for scroll events on the window.
+window.addEventListener("scroll", () => {
+  // Check if the user has scrolled down more than 50 pixels.
+  if (window.scrollY > 50) {
+    // Add a class to the header when scrolling down.
+    header.classList.add("is-scrolled");
+  } else {
+    // Remove the class when the user returns to the top.
+    header.classList.remove("is-scrolled");
+  }
 });
 
 // ==========================================
@@ -133,10 +153,12 @@ function displayCartItems() {
     const cartItem = document.createElement("div");
     cartItem.classList.add("cart-item");
 
-    // Display the product name and price.
+    // Display the product name and price inside a separate container.
     cartItem.innerHTML = `
-      <h3>${product.name}</h3>
-      <p>Price: ${product.price}</p>
+      <div class="cart-product-info">
+        <h3>${product.name}</h3>
+        <p>Price: ${product.price}</p>
+      </div>
     `;
 
     // Create a container for quantity controls.
@@ -177,6 +199,7 @@ function displayCartItems() {
         (total, item) => total + (item.quantity || 1),
         0,
       );
+
       cartCount.textContent = cartItemsCount;
 
       // Refresh the cart display.
@@ -201,6 +224,7 @@ function displayCartItems() {
         (total, item) => total + (item.quantity || 1),
         0,
       );
+
       cartCount.textContent = cartItemsCount;
 
       // Refresh the cart display.
