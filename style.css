@@ -43,6 +43,35 @@ header {
   text-decoration: none;
 }
 
+/* Shopping Cart Icon */
+.cart-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+/* Cart Symbol */
+.cart-symbol {
+  font-size: 22px;
+}
+
+/* Number of Items in Cart */
+.cart-count {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 50%;
+  background-color: var(--color-orange);
+  color: var(--color-dark);
+  font-size: 12px;
+  font-weight: bold;
+}
+
 /* Style the hamburger button that is shown on mobile screens. */
 .menu-toggle {
   display: flex;
@@ -494,6 +523,49 @@ nav a:focus-visible {
 .contact-content a:focus-visible {
   outline: 2px solid var(--color-orange);
   outline-offset: 4px;
+}
+
+/*  Shopping Cart Section */
+
+.cart-section {
+  padding: 60px 20px;
+  background-color: var(--color-graphite);
+  color: var(--color-white);
+}
+
+.cart-section h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+  text-align: center;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.empty-cart {
+  padding: 30px 20px;
+  color: #aaa;
+  text-align: center;
+  border: 1px dashed #555;
+  border-radius: 8px;
+}
+
+.cart-total {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #555;
+  text-align: right;
+}
+
+.cart-total h3 {
+  font-size: 20px;
+}
+
+.cart-total span {
+  color: var(--color-orange);
 }
 
 /* Footer */

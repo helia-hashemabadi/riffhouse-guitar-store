@@ -22,6 +22,13 @@
         <span></span>
         <span></span>
       </button>
+
+      <!-- Shopping Cart Icon -->
+      <a href="#cart" class="cart-icon" aria-label="Shopping cart">
+        <span class="cart-symbol">🛒</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+
       <!-- Main navigation-->
       <nav id="main-navigation" aria-label="Main navigation">
         <ul>
@@ -121,7 +128,7 @@
               <p class="product-price">$799</p>
             </div>
             <div class="product-actions">
-              <button type="button">Add to Cart</button>
+              <button type="button" class="add-to-cart">Add to Cart</button>
               <a href="#contact">View Details</a>
             </div>
           </article>
@@ -141,7 +148,7 @@
               <p class="product-price">$2,499</p>
             </div>
             <div class="product-actions">
-              <button type="button">Add to Cart</button>
+              <button type="button" class="add-to-cart">Add to Cart</button>
               <a href="#contact">View Details</a>
             </div>
           </article>
@@ -161,7 +168,7 @@
               <p class="product-price">$229</p>
             </div>
             <div class="product-actions">
-              <button type="button">Add to Cart</button>
+              <button type="button" class="add-to-cart">Add to Cart</button>
               <a href="#contact">View Details</a>
             </div>
           </article>
@@ -181,7 +188,7 @@
               <p class="product-price">$999</p>
             </div>
             <div class="product-actions">
-              <button type="button">Add to Cart</button>
+              <button type="button" class="add-to-cart">Add to Cart</button>
               <a href="#contact">View Details</a>
             </div>
           </article>
@@ -210,6 +217,21 @@
         </div>
       </section>
     </main>
+
+    <!-- Shopping Cart Section -->
+    <section id="cart" class="cart-section">
+      <div class="container">
+        <h2>Your Shopping Cart</h2>
+        <!-- Products added to the cart will appear here. -->
+        <div id="cart-items" class="cart-items">
+          <p class="empty-cart">Your cart is empty.</p>
+        </div>
+        <!-- Total price of all products. -->
+        <div class="cart-total">
+          <h3>Total: <span id="cart-total">$0</span></h3>
+        </div>
+      </div>
+    </section>
 
     <footer>
       <div class="footer-content">
