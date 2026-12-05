@@ -43,6 +43,7 @@ header {
   text-decoration: none;
 }
 
+/* Style the hamburger button that is shown on mobile screens. */
 .menu-toggle {
   display: flex;
   flex-direction: column;
@@ -58,6 +59,7 @@ header {
   cursor: pointer;
 }
 
+/* Style the three small lines inside the hamburger button. */
 .menu-toggle span {
   display: block;
   width: 100%;
@@ -65,16 +67,19 @@ header {
   background-color: var(--color-white);
 }
 
+/* Hide the navigation by default on mobile and let it take the full row when opened. */
 #main-navigation {
   display: none;
   flex-basis: 100%;
   width: 100%;
 }
 
+/* Show the mobile navigation when JavaScript adds the is-open class. */
 #main-navigation.is-open {
   display: block;
 }
 
+/* Arrange the mobile navigation links vertically and center them. */
 #main-navigation ul {
   flex-direction: column;
   align-items: center;
@@ -83,11 +88,13 @@ header {
   padding: 10px 0;
 }
 
+/* Make each mobile navigation item use the full available width. */
 #main-navigation li {
   width: 100%;
   text-align: center;
 }
 
+/* Add a subtle divider below every mobile navigation item except the last one. */
 #main-navigation li:not(:last-child) {
   border-bottom: 1px solid rgba(245, 241, 233, 0.12);
   padding-bottom: 12px;
@@ -889,6 +896,7 @@ footer {
 }
 
 /* Respect Reduced Motion Preferences */
+/* Accessibility: reduce animations for visitors who prefer less motion. */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
