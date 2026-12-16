@@ -353,3 +353,57 @@ if (brandsGrid && brandsPrev && brandsNext) {
     });
   });
 }
+
+// ==========================================
+// Shop Brand Filter
+// ==========================================
+const brandFilter = document.querySelector("#brand-filter");
+const stockFilter = document.querySelector("#stock-filter");
+const brandSections = document.querySelectorAll(".brand-section");
+
+// Check if all filter elements exist
+if (brandFilter && stockFilter && brandSections.length > 0) {
+  // Filter products whenever a filter changes
+  function filterProducts() {
+    // Get the selected brand and stock status
+    const selectedBrand = brandFilter.value;
+    const selectedStock = stockFilter.value;
+
+    // Loop through all brand sections
+    brandSections.forEach((section) => {
+      // Check if the current brand matches the selected brand
+      const matchesBrand =
+        selectedBrand === "all" || section.id === `brand-${selectedBrand}`;
+
+      // Get all product cards inside the current brand
+      const products = section.querySelectorAll(".product-card");
+
+      // Check each product's availability
+      products.forEach((product) => {
+        const stockStatus = product.querySelector(".product-stock");
+
+        // Check if the product matches the selected stock status
+        const matchesStock =
+          selectedStock === "all" ||
+          stockStatus.classList.contains(selectedStock);
+
+        // Show products that match both filters
+        product.style.display = matchesBrand && matchesStock ? "" : "none";
+      });
+
+      // Hide brand sections that have no visible products
+      const visibleProducts = section.querySelectorAll(
+        '.product-card:not([style*="display: none"])',
+      );
+
+      section.style.display =
+        matchesBrand && visibleProducts.length > 0 ? "" : "none";
+    });
+  }
+
+  // Listen for changes in the brand filter
+  brandFilter.addEventListener("change", filterProducts);
+
+  // Listen for changes in the stock filter
+  stockFilter.addEventListener("change", filterProducts);
+}

@@ -926,6 +926,84 @@ SHOP PAGE
   background-color: var(--color-orange);
 }
 
+/* Shop Filters */
+.shop-filters {
+  padding: 45px 20px;
+  background: linear-gradient(180deg, var(--color-dark), var(--color-graphite));
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.filter-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  align-items: end;
+}
+
+/* Filter Heading */
+.filter-heading h2 {
+  color: var(--color-white);
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.filter-heading p {
+  color: #999;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Filter Groups */
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-group label {
+  color: #ccc;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Filter Dropdowns */
+.filter-group select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 15px;
+  background-color: #202020;
+  color: var(--color-white);
+  border: 1px solid #444;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.filter-group select:hover {
+  border-color: var(--color-orange);
+}
+
+.filter-group select:focus {
+  outline: none;
+  border-color: var(--color-orange);
+  box-shadow: 0 0 0 3px rgba(244, 123, 53, 0.12);
+}
+
+.filter-group select option {
+  background-color: #202020;
+  color: var(--color-white);
+}
+
 /* Shop Products Container */
 .shop-products {
   width: 100%;
@@ -958,7 +1036,8 @@ SHOP PAGE
 
 /* Shop Product Grid */
 .shop-products .products-grid {
-  grid-template-columns: 1fr;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
 }
 
@@ -1156,6 +1235,15 @@ TABLET RESPONSIVE DESIGN
 
   .shop-hero p {
     font-size: 15px;
+  }
+
+  .filter-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .filter-heading {
+    grid-column: 1 / -1;
   }
 
   /* Shop Products */
@@ -1457,6 +1545,19 @@ LAPTOP RESPONSIVE DESIGN
 
   .shop-hero p {
     font-size: 17px;
+  }
+
+  .filter-container {
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 30px;
+  }
+
+  .filter-heading {
+    grid-column: auto;
+  }
+
+  .filter-heading h2 {
+    font-size: 26px;
   }
 
   /* Shop Products */
