@@ -5,12 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>RIFFHOUSE | Guitar Store</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <!-- The header contains the website logo and the main navigation menu. -->
     <header>
       <a href="#home" class="logo">RIFFHOUSE</a>
-      <!-- This button opens and closes the navigation menu on smaller screens.-->
       <button
         class="menu-toggle"
         type="button"
@@ -18,31 +17,23 @@
         aria-expanded="false"
         aria-controls="main-navigation"
       >
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </button>
-
-      <!-- Shopping Cart Icon -->
       <a href="#cart" class="cart-icon" aria-label="Shopping cart">
         <span class="cart-symbol">🛒</span>
         <span class="cart-count" id="cart-count">0</span>
       </a>
-
-      <!-- Main navigation-->
       <nav id="main-navigation" aria-label="Main navigation">
         <ul>
           <li><a href="#home">Home</a></li>
-          <li><a href="#shop">Shop</a></li>
+          <li><a href="shop.html">Shop</a></li>
           <li><a href="#brands">Brands</a></li>
           <li><a href="#about-us">About Us</a></li>
           <li><a href="#contact">Contact</a></li>
-          <!-- <li><a href="#shopping-bag-icon">Shopping Icon</a></li> -->
         </ul>
       </nav>
     </header>
 
-    <!-- The main element contains the main content of the website. -->
     <main>
       <section id="home">
         <div class="hero-content">
@@ -51,30 +42,142 @@
             Explore a world of electric and acoustic guitars, designed for every
             sound and every style.
           </p>
-          <a href="#shop">Shop Now!</a>
+          <a href="shop.html">Shop Now!</a>
         </div>
       </section>
 
-      <!-- This section introduces the guitar brands available in the store. -->
       <section id="brands">
         <h2>Shop by Brand</h2>
-        <div class="brands-grid">
-          <article>
-            <h3>Fender</h3>
-          </article>
-          <article>
-            <h3>Gibson</h3>
-          </article>
-          <article>
-            <h3>Yamaha</h3>
-          </article>
-          <article>
-            <h3>Ibanez</h3>
-          </article>
+
+        <div class="brands-slider">
+          <button
+            class="brands-arrow brands-prev"
+            type="button"
+            aria-label="Previous brands"
+          >
+            &#10094;
+          </button>
+
+          <div class="brands-grid">
+            <a href="shop.html#brand-fender" class="brand-card">
+              <img src="assets/images/brands/fender.svg" alt="Fender logo" />
+              <span>Fender</span>
+            </a>
+
+            <a href="shop.html#brand-squier" class="brand-card">
+              <img src="assets/images/brands/squier.svg" alt="Squier logo" />
+              <span>Squier</span>
+            </a>
+
+            <a href="shop.html#brand-gibson" class="brand-card">
+              <img src="assets/images/brands/gibson.svg" alt="Gibson logo" />
+              <span>Gibson</span>
+            </a>
+
+            <a href="shop.html#brand-epiphone" class="brand-card">
+              <img
+                src="assets/images/brands/epiphone.svg"
+                alt="Epiphone logo"
+              />
+              <span>Epiphone</span>
+            </a>
+
+            <a href="shop.html#brand-ibanez" class="brand-card">
+              <img src="assets/images/brands/ibanez.svg" alt="Ibanez logo" />
+              <span>Ibanez</span>
+            </a>
+
+            <a href="shop.html#brand-yamaha" class="brand-card">
+              <img src="assets/images/brands/yamaha.svg" alt="Yamaha logo" />
+              <span>Yamaha</span>
+            </a>
+
+            <a href="shop.html#brand-prs" class="brand-card">
+              <img src="assets/images/brands/prs.svg" alt="PRS logo" />
+              <span>PRS</span>
+            </a>
+
+            <a href="shop.html#brand-esp" class="brand-card">
+              <img src="assets/images/brands/esp.svg" alt="ESP logo" />
+              <span>ESP</span>
+            </a>
+
+            <a href="shop.html#brand-jackson" class="brand-card">
+              <img src="assets/images/brands/jackson.svg" alt="Jackson logo" />
+              <span>Jackson</span>
+            </a>
+
+            <a href="shop.html#brand-gretsch" class="brand-card">
+              <img src="assets/images/brands/gretsch.svg" alt="Gretsch logo" />
+              <span>Gretsch</span>
+            </a>
+
+            <a href="shop.html#brand-music-man" class="brand-card">
+              <img
+                src="assets/images/brands/music-man.svg"
+                alt="Music Man logo"
+              />
+              <span>Music Man</span>
+            </a>
+
+            <a href="shop.html#brand-schecter" class="brand-card">
+              <img
+                src="assets/images/brands/schecter.svg"
+                alt="Schecter logo"
+              />
+              <span>Schecter</span>
+            </a>
+
+            <a href="shop.html#brand-cort" class="brand-card">
+              <img src="assets/images/brands/cort.svg" alt="Cort logo" />
+              <span>Cort</span>
+            </a>
+
+            <a href="shop.html#brand-charvel" class="brand-card">
+              <img src="assets/images/brands/charvel.svg" alt="Charvel logo" />
+              <span>Charvel</span>
+            </a>
+
+            <a href="shop.html#brand-reverend" class="brand-card">
+              <img
+                src="assets/images/brands/reverend.svg"
+                alt="Reverend logo"
+              />
+              <span>Reverend</span>
+            </a>
+
+            <a href="shop.html#brand-kramer" class="brand-card">
+              <img src="assets/images/brands/kramer.svg" alt="Kramer logo" />
+              <span>Kramer</span>
+            </a>
+
+            <a href="shop.html#brand-solar-guitars" class="brand-card">
+              <img
+                src="assets/images/brands/solar-guitars.svg"
+                alt="Solar Guitars logo"
+              />
+              <span>Solar Guitars</span>
+            </a>
+
+            <a href="shop.html#brand-rickenbacker" class="brand-card">
+              <img
+                src="assets/images/brands/rickenbacker.svg"
+                alt="Rickenbacker logo"
+              />
+              <span>Rickenbacker</span>
+            </a>
+          </div>
+
+          <button
+            class="brands-arrow brands-next"
+            type="button"
+            aria-label="Next brands"
+          >
+            &#10095;
+          </button>
         </div>
       </section>
 
-      <!-- Visitors can explore the main guitar categories in this section. -->
       <section id="shop">
         <h2>Explore Our Collection</h2>
         <div class="collection-grid">
@@ -108,12 +211,12 @@
         </div>
       </section>
 
-      <!-- Featured products are displayed as individual product cards. -->
       <section id="featured-products">
         <h2>Featured Products</h2>
+
         <div class="products-grid">
-          <!-- Each product card contains an image, description, price and action links. -->
-          <article class="product-card">
+          <!-- Fender Player Stratocaster -->
+          <article class="product-card" data-product-id="1">
             <img
               src="assets/images/fender.jpg"
               alt="Fender Player Stratocaster"
@@ -121,59 +224,107 @@
               loading="lazy"
             />
             <div class="product-info">
-              <h3>Fender Player Stratocaster</h3>
+              <h3 class="product-name">Fender Player Stratocaster</h3>
               <p class="product-description">
                 Versatile tone with a timeless design.
               </p>
               <p class="product-price">$799</p>
+              <p class="product-stock in-stock">
+                <span class="stock-dot"></span>
+                In Stock <span class="stock-quantity">8 available</span>
+              </p>
             </div>
             <div class="product-actions">
               <button type="button" class="add-to-cart">Add to Cart</button>
-              <a href="#contact">View Details</a>
+              <a href="product-detail.html?id=1" class="view-details"
+                >View Details</a
+              >
             </div>
           </article>
 
-          <article class="product-card">
+          <!-- Squier Classic Vibe 50s Stratocaster -->
+          <article class="product-card" data-product-id="9">
             <img
-              src="assets/images/gibson.jpg"
-              alt="Gibson Les Paul Standard"
+              src="assets/images/squier-classic-vibe-50s-stratocaster.jpg"
+              alt="Squier Classic Vibe 50s Stratocaster"
               class="product-image"
               loading="lazy"
             />
             <div class="product-info">
-              <h3>Gibson Les Paul Standard</h3>
+              <h3 class="product-name">Squier Classic Vibe 50s Stratocaster</h3>
+              <p class="product-description">
+                Vintage-inspired Strat tone at an accessible price.
+              </p>
+              <p class="product-price">$449</p>
+              <p class="product-stock in-stock">
+                <span class="stock-dot"></span>
+                In Stock <span class="stock-quantity">7 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=9" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Gibson Les Paul Standard 50s -->
+          <article class="product-card" data-product-id="17">
+            <img
+              src="assets/images/gibson.jpg"
+              alt="Gibson Les Paul Standard 50s"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Gibson Les Paul Standard 50s</h3>
               <p class="product-description">
                 Rich sustain and iconic rock sound.
               </p>
-              <p class="product-price">$2,499</p>
+              <p class="product-price">$2,799</p>
+              <p class="product-stock in-stock">
+                <span class="stock-dot"></span>
+                In Stock <span class="stock-quantity">3 available</span>
+              </p>
             </div>
             <div class="product-actions">
               <button type="button" class="add-to-cart">Add to Cart</button>
-              <a href="#contact">View Details</a>
+              <a href="product-detail.html?id=17" class="view-details"
+                >View Details</a
+              >
             </div>
           </article>
 
-          <article class="product-card">
+          <!-- Epiphone Les Paul Standard 60s -->
+          <article class="product-card" data-product-id="25">
             <img
-              src="assets/images/yamaha.webp"
-              alt="Yamaha FG800"
+              src="assets/images/epiphone-les-paul-standard-60s.jpg"
+              alt="Epiphone Les Paul Standard 60s"
               class="product-image"
               loading="lazy"
             />
             <div class="product-info">
-              <h3>Yamaha FG800</h3>
+              <h3 class="product-name">Epiphone Les Paul Standard 60s</h3>
               <p class="product-description">
-                Warm acoustic tone for everyday playing.
+                Classic Les Paul looks and versatile humbucker tone.
               </p>
-              <p class="product-price">$229</p>
+              <p class="product-price">$699</p>
+              <p class="product-stock in-stock">
+                <span class="stock-dot"></span>
+                In Stock <span class="stock-quantity">6 available</span>
+              </p>
             </div>
             <div class="product-actions">
               <button type="button" class="add-to-cart">Add to Cart</button>
-              <a href="#contact">View Details</a>
+              <a href="product-detail.html?id=25" class="view-details"
+                >View Details</a
+              >
             </div>
           </article>
 
-          <article class="product-card">
+          <!-- Ibanez RG550 Genesis Collection -->
+          <article class="product-card" data-product-id="33">
             <img
               src="assets/images/ibanez.webp"
               alt="Ibanez RG550 Genesis Collection"
@@ -181,21 +332,381 @@
               loading="lazy"
             />
             <div class="product-info">
-              <h3>Ibanez RG550 Genesis Collection</h3>
+              <h3 class="product-name">Ibanez RG550 Genesis Collection</h3>
               <p class="product-description">
                 Built for speed, precision and shredding.
               </p>
               <p class="product-price">$999</p>
+              <p class="product-stock in-stock">
+                <span class="stock-dot"></span>
+                In Stock <span class="stock-quantity">3 available</span>
+              </p>
             </div>
             <div class="product-actions">
               <button type="button" class="add-to-cart">Add to Cart</button>
-              <a href="#contact">View Details</a>
+              <a href="product-detail.html?id=33" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Yamaha FG800 -->
+          <article class="product-card" data-product-id="41">
+            <img
+              src="assets/images/yamaha.webp"
+              alt="Yamaha FG800"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Yamaha FG800</h3>
+              <p class="product-description">
+                Warm acoustic tone for everyday playing.
+              </p>
+              <p class="product-price">$229</p>
+              <p class="product-stock in-stock">
+                <span class="stock-dot"></span>
+                In Stock <span class="stock-quantity">10 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=41" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- PRS SE Custom 24 -->
+          <article class="product-card" data-product-id="49">
+            <img
+              src="assets/images/prs-se-custom-24.jpg"
+              alt="PRS SE Custom 24"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">PRS SE Custom 24</h3>
+              <p class="product-description">
+                A versatile guitar with a wide range of tones.
+              </p>
+              <p class="product-price">$899</p>
+              <p class="product-stock in-stock">
+                <span class="stock-dot"></span>
+                In Stock <span class="stock-quantity">4 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=49" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- ESP E-II Eclipse -->
+          <article class="product-card" data-product-id="57">
+            <img
+              src="assets/images/esp-eii-eclipse.jpg"
+              alt="ESP E-II Eclipse"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">ESP E-II Eclipse</h3>
+              <p class="product-description">
+                Set-neck construction and powerful rock tones.
+              </p>
+              <p class="product-price">$2,299</p>
+              <p class="product-stock low-stock">
+                <span class="stock-dot"></span>
+                Limited Stock <span class="stock-quantity">2 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=57" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Jackson Pro Series Soloist SL2 -->
+          <article class="product-card" data-product-id="65">
+            <img
+              src="assets/images/jackson-soloist-sl2.jpg"
+              alt="Jackson Pro Series Soloist SL2"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Jackson Pro Series Soloist SL2</h3>
+              <p class="product-description">
+                Built for speed with a powerful modern voice.
+              </p>
+              <p class="product-price">$1,599</p>
+              <p class="product-stock low-stock">
+                <span class="stock-dot"></span>
+                Limited Stock <span class="stock-quantity">2 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=65" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Gretsch G2622 Streamliner Center Block -->
+          <article class="product-card" data-product-id="73">
+            <img
+              src="assets/images/gretsch-g2622.jpg"
+              alt="Gretsch G2622 Streamliner Center Block"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">
+                Gretsch G2622 Streamliner Center Block
+              </h3>
+              <p class="product-description">
+                A lively center-block semi-hollow guitar.
+              </p>
+              <p class="product-price">$599</p>
+              <p class="product-stock in-stock">
+                <span class="stock-dot"></span>
+                In Stock <span class="stock-quantity">3 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=73" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Music Man St. Vincent Goldie -->
+          <article class="product-card" data-product-id="81">
+            <img
+              src="assets/images/music-man-st-vincent-goldie.jpg"
+              alt="Music Man St. Vincent Goldie"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Music Man St. Vincent Goldie</h3>
+              <p class="product-description">
+                Distinctive ergonomics and a versatile pickup layout.
+              </p>
+              <p class="product-price">$2,799</p>
+              <p class="product-stock low-stock">
+                <span class="stock-dot"></span>
+                Limited Stock <span class="stock-quantity">1 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=81" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Schecter C-1 SLS Elite -->
+          <article class="product-card" data-product-id="89">
+            <img
+              src="assets/images/schecter-c1-sls-elite.jpg"
+              alt="Schecter C-1 SLS Elite"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Schecter C-1 SLS Elite</h3>
+              <p class="product-description">
+                Modern construction and articulate high-output tone.
+              </p>
+              <p class="product-price">$1,499</p>
+              <p class="product-stock in-stock">
+                <span class="stock-dot"></span>
+                In Stock <span class="stock-quantity">3 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=89" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Cort G250 SE -->
+          <article class="product-card" data-product-id="97">
+            <img
+              src="assets/images/cort-g250-se.jpg"
+              alt="Cort G250 SE"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Cort G250 SE</h3>
+              <p class="product-description">
+                A versatile electric guitar with a comfortable feel.
+              </p>
+              <p class="product-price">$499</p>
+              <p class="product-stock in-stock">
+                <span class="stock-dot"></span>
+                In Stock <span class="stock-quantity">4 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=97" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Charvel Pro-Mod So-Cal Style 1 HH -->
+          <article class="product-card" data-product-id="105">
+            <img
+              src="assets/images/charvel-socal-style1-hh.jpg"
+              alt="Charvel Pro-Mod So-Cal Style 1 HH"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Charvel Pro-Mod So-Cal Style 1 HH</h3>
+              <p class="product-description">
+                Fast playability and powerful humbucker tone.
+              </p>
+              <p class="product-price">$1,199</p>
+              <p class="product-stock low-stock">
+                <span class="stock-dot"></span>
+                Limited Stock <span class="stock-quantity">2 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=105" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Reverend Double Agent OG -->
+          <article class="product-card" data-product-id="113">
+            <img
+              src="assets/images/reverend-double-agent-og.jpg"
+              alt="Reverend Double Agent OG"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Reverend Double Agent OG</h3>
+              <p class="product-description">
+                A distinctive blend of pickup voices and feel.
+              </p>
+              <p class="product-price">$1,199</p>
+              <p class="product-stock low-stock">
+                <span class="stock-dot"></span>
+                Limited Stock <span class="stock-quantity">2 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=113" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Kramer Pacer Vintage -->
+          <article class="product-card" data-product-id="121">
+            <img
+              src="assets/images/kramer-pacer-vintage.jpg"
+              alt="Kramer Pacer Vintage"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Kramer Pacer Vintage</h3>
+              <p class="product-description">
+                A classic hot-rodded electric guitar design.
+              </p>
+              <p class="product-price">$999</p>
+              <p class="product-stock in-stock">
+                <span class="stock-dot"></span>
+                In Stock <span class="stock-quantity">3 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=121" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Solar Guitars A1.6 -->
+          <article class="product-card" data-product-id="129">
+            <img
+              src="assets/images/solar-a16.jpg"
+              alt="Solar Guitars A1.6"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Solar Guitars A1.6</h3>
+              <p class="product-description">
+                A modern instrument designed for precision and power.
+              </p>
+              <p class="product-price">$1,299</p>
+              <p class="product-stock low-stock">
+                <span class="stock-dot"></span>
+                Limited Stock <span class="stock-quantity">2 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=129" class="view-details"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Rickenbacker 330 -->
+          <article class="product-card" data-product-id="137">
+            <img
+              src="assets/images/rickenbacker-330.jpg"
+              alt="Rickenbacker 330"
+              class="product-image"
+              loading="lazy"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Rickenbacker 330</h3>
+              <p class="product-description">
+                A classic semi-hollow electric with a distinctive voice.
+              </p>
+              <p class="product-price">$2,299</p>
+              <p class="product-stock low-stock">
+                <span class="stock-dot"></span>
+                Limited Stock <span class="stock-quantity">1 available</span>
+              </p>
+            </div>
+            <div class="product-actions">
+              <button type="button" class="add-to-cart">Add to Cart</button>
+              <a href="product-detail.html?id=137" class="view-details"
+                >View Details</a
+              >
             </div>
           </article>
         </div>
+
+        <a href="shop.html" class="shop-all-link">Explore All Guitars</a>
       </section>
 
-      <!-- A short introduction to the RIFFHOUSE brand. -->
       <section id="about-us">
         <div class="about-content">
           <h2>About RIFFHOUSE</h2>
@@ -208,7 +719,6 @@
         </div>
       </section>
 
-      <!-- Contact information and the email link are displayed here. -->
       <section id="contact">
         <div class="contact-content">
           <h2>Get in Touch</h2>
@@ -218,15 +728,12 @@
       </section>
     </main>
 
-    <!-- Shopping Cart Section -->
     <section id="cart" class="cart-section">
       <div class="container">
         <h2>Your Shopping Cart</h2>
-        <!-- Products added to the cart will appear here. -->
         <div id="cart-items" class="cart-items">
           <p class="empty-cart">Your cart is empty.</p>
         </div>
-        <!-- Total price of all products. -->
         <div class="cart-total">
           <h3>Total: <span id="cart-total">$0</span></h3>
         </div>
@@ -239,24 +746,19 @@
           <a href="#home" class="logo">RIFFHOUSE</a>
           <p>Your sound. Your style. Your story.</p>
         </div>
-
         <nav class="footer-nav" aria-label="Footer navigation">
           <ul>
             <li><a href="#home">Home</a></li>
-            <li><a href="#shop">Shop</a></li>
+            <li><a href="shop.html">Shop</a></li>
             <li><a href="#brands">Brands</a></li>
             <li><a href="#about-us">About Us</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
       </div>
-
       <div class="footer-bottom">
         <p>&copy; 2026 RIFFHOUSE. All rights reserved.</p>
       </div>
     </footer>
-
-    <!-- Load JavaScript after the page content so the HTML elements are available to the script. -->
-    <script src="script.js"></script>
   </body>
 </html>

@@ -134,6 +134,11 @@ addToCartButtons.forEach((button) => {
 
 // Create a function to display all products in the cart.
 function displayCartItems() {
+  // Check if the cart elements exist on the current page.
+  if (!cartItemsContainer || !cartTotal) {
+    return;
+  }
+
   // Clear the current content of the cart container.
   cartItemsContainer.innerHTML = "";
 
@@ -322,3 +327,29 @@ document.addEventListener("keydown", (event) => {
     menuToggle.setAttribute("aria-label", "Open navigation menu");
   }
 });
+
+// ==========================================
+// Brands Slider
+// ==========================================
+const brandsGrid = document.querySelector(".brands-grid");
+const brandsPrev = document.querySelector(".brands-prev");
+const brandsNext = document.querySelector(".brands-next");
+
+// Check if all slider elements exist
+if (brandsGrid && brandsPrev && brandsNext) {
+  // Move the slider to the right
+  brandsNext.addEventListener("click", () => {
+    brandsGrid.scrollBy({
+      left: 300,
+      behavior: "smooth",
+    });
+  });
+
+  // Move the slider to the left
+  brandsPrev.addEventListener("click", () => {
+    brandsGrid.scrollBy({
+      left: -300,
+      behavior: "smooth",
+    });
+  });
+}
