@@ -67,6 +67,8 @@ riffhouse-guitar-store/
 ├── README.md            # Project documentation
 └── assets/
     └── images/          # Product, category, hero, and brand images
+        ├── main/
+        ├── fender/
 ```
 
 ## Project Status
