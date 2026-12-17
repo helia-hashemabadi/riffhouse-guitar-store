@@ -374,7 +374,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$799",
     // Relative path to this product's image file.
-    image: "assets/images/fender.jpg",
+    image: "assets/images/fender/fender-player-stratocaster.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -396,7 +396,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$799",
     // Relative path to this product's image file.
-    image: "assets/images/fender-telecaster.jpg",
+    image: "assets/images/fender/fender-player-telecaster.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -418,7 +418,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$899",
     // Relative path to this product's image file.
-    image: "assets/images/fender-jazzmaster.jpg",
+    image: "assets/images/fender/fender-player-jazzmaster.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -440,7 +440,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$829",
     // Relative path to this product's image file.
-    image: "assets/images/fender-mustang.jpg",
+    image: "assets/images/fender/fender-player-mustang.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -462,7 +462,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$1,699",
     // Relative path to this product's image file.
-    image: "assets/images/fender-american-pro-ii-stratocaster.jpg",
+    image: "assets/images/fender/fender-american-stratocaster.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -484,7 +484,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$1,699",
     // Relative path to this product's image file.
-    image: "assets/images/fender-american-pro-ii-telecaster.jpg",
+    image: "assets/images/fender/fender-american-telecaster.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -506,7 +506,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$1,149",
     // Relative path to this product's image file.
-    image: "assets/images/fender-vintera-ii-stratocaster.jpg",
+    image: "assets/images/fender/fender-vintera-stratocaster.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -528,7 +528,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$229",
     // Relative path to this product's image file.
-    image: "assets/images/fender-cd60s.jpg",
+    image: "assets/images/fender/fender-60s-acoustic.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "acoustic",
     // Availability status used by the stock label and filters.
