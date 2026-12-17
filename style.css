@@ -414,6 +414,37 @@ FEATURED PRODUCTS
   text-align: center;
 }
 
+/* Explore All Guitars Link */
+.shop-all-link {
+  display: block;
+  width: fit-content;
+  margin: 32px auto 0;
+  padding: 12px 28px;
+  border: 1px solid var(--color-orange);
+  border-radius: 4px;
+  background-color: var(--color-orange);
+  color: var(--color-dark);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.shop-all-link:hover {
+  background-color: transparent;
+  color: var(--color-orange);
+  transform: translateY(-2px);
+}
+
+.shop-all-link:focus-visible {
+  outline: 2px solid var(--color-orange);
+  outline-offset: 4px;
+}
+
 .products-grid {
   display: grid;
   grid-template-columns: 1fr;

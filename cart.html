@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart | RIFFHOUSE</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="index.html">RIFFHOUSE</a>
+
+      <button
+        aria-controls="main-navigation"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+        class="menu-toggle"
+        type="button"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a aria-label="Shopping cart" class="cart-icon" href="cart.html">
+        <span class="cart-symbol">🛒</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+
+      <nav aria-label="Main navigation" id="main-navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="index.html#brands">Brands</a></li>
+          <li><a href="index.html#about-us">About Us</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="cart-page">
+        <div class="cart-header">
+          <h1>Shopping Cart</h1>
+          <a href="shop.html" class="back-to-shop"> ← Continue Shopping </a>
+        </div>
+
+        <div class="cart-layout">
+          <div id="cart-items" class="cart-items">
+            <!-- JavaScript will display cart products here. -->
+          </div>
+
+          <aside id="cart-summary" class="cart-summary">
+            <h2>Order Summary</h2>
+
+            <div class="cart-subtotal">
+              <span>Subtotal</span>
+              <strong id="cart-total">$0.00</strong>
+            </div>
+
+            <a href="shop.html" class="continue-shopping">
+              Continue Shopping
+            </a>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">RIFFHOUSE</a>
+          <p>Your sound. Your style. Your story.</p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="footer-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="index.html#brands">Brands</a></li>
+            <li><a href="index.html#about-us">About Us</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 RIFFHOUSE. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
