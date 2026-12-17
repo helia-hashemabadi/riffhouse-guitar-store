@@ -69,15 +69,6 @@ riffhouse-guitar-store/
     └── images/          # Product, category, hero, and brand images
 ```
 
-## How to Run Locally
-
-1. Download or clone the repository.
-2. Open the project folder in your code editor.
-3. Run the project with a local development server (for example, the VS Code Live Server extension).
-4. Open the local URL provided by the development server.
-
-> The cart uses browser `localStorage`. Cart contents are stored per browser and are not shared between devices or browsers. This version does not yet include user accounts, online payments, or a server-side database.
-
 ## Project Status
 
 The front-end currently includes the homepage, product catalogue, product details, and shopping cart pages. Product data and cart behavior are handled on the client side. The cart persists locally through `localStorage`.
