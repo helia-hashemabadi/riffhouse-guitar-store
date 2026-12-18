@@ -540,182 +540,6 @@ const guitarProducts = [
     // Unique numeric identifier used to find this product.
     id: 9,
     // Brand slug used by filters and brand grouping.
-    brand: "squier",
-    // Human-readable brand name shown on the website.
-    brandName: "Squier",
-    // Full product name displayed on the product card and details page.
-    name: "Squier Classic Vibe 50s Stratocaster",
-    // Short product description shown to the customer.
-    description: "Vintage-inspired Strat tone at an accessible price.",
-    // Product price stored as a display string.
-    price: "$449",
-    // Relative path to this product's image file.
-    image: "assets/images/squier-classic-vibe-50s-stratocaster.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 7,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 10,
-    // Brand slug used by filters and brand grouping.
-    brand: "squier",
-    // Human-readable brand name shown on the website.
-    brandName: "Squier",
-    // Full product name displayed on the product card and details page.
-    name: "Squier Classic Vibe 60s Telecaster",
-    // Short product description shown to the customer.
-    description: "Bright, clear Telecaster character.",
-    // Product price stored as a display string.
-    price: "$449",
-    // Relative path to this product's image file.
-    image: "assets/images/squier-classic-vibe-60s-telecaster.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 11,
-    // Brand slug used by filters and brand grouping.
-    brand: "squier",
-    // Human-readable brand name shown on the website.
-    brandName: "Squier",
-    // Full product name displayed on the product card and details page.
-    name: "Squier Affinity Stratocaster",
-    // Short product description shown to the customer.
-    description: "A versatile starting point for electric guitar players.",
-    // Product price stored as a display string.
-    price: "$279",
-    // Relative path to this product's image file.
-    image: "assets/images/squier-affinity-stratocaster.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 6,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 12,
-    // Brand slug used by filters and brand grouping.
-    brand: "squier",
-    // Human-readable brand name shown on the website.
-    brandName: "Squier",
-    // Full product name displayed on the product card and details page.
-    name: "Squier Affinity Telecaster",
-    // Short product description shown to the customer.
-    description: "Iconic Tele style with comfortable playability.",
-    // Product price stored as a display string.
-    price: "$279",
-    // Relative path to this product's image file.
-    image: "assets/images/squier-affinity-telecaster.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 13,
-    // Brand slug used by filters and brand grouping.
-    brand: "squier",
-    // Human-readable brand name shown on the website.
-    brandName: "Squier",
-    // Full product name displayed on the product card and details page.
-    name: "Squier Sonic Stratocaster",
-    // Short product description shown to the customer.
-    description: "Lightweight and approachable for new players.",
-    // Product price stored as a display string.
-    price: "$199",
-    // Relative path to this product's image file.
-    image: "assets/images/squier-sonic-stratocaster.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 14,
-    // Brand slug used by filters and brand grouping.
-    brand: "squier",
-    // Human-readable brand name shown on the website.
-    brandName: "Squier",
-    // Full product name displayed on the product card and details page.
-    name: "Squier Classic Vibe 70s Jazz Bass",
-    // Short product description shown to the customer.
-    description: "Classic bass style with punchy low-end tone.",
-    // Product price stored as a display string.
-    price: "$479",
-    // Relative path to this product's image file.
-    image: "assets/images/squier-classic-vibe-jazz-bass.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 15,
-    // Brand slug used by filters and brand grouping.
-    brand: "squier",
-    // Human-readable brand name shown on the website.
-    brandName: "Squier",
-    // Full product name displayed on the product card and details page.
-    name: "Squier Paranormal Jazzmaster XII",
-    // Short product description shown to the customer.
-    description: "A distinctive twelve-string offset guitar.",
-    // Product price stored as a display string.
-    price: "$599",
-    // Relative path to this product's image file.
-    image: "assets/images/squier-paranormal-jazzmaster-xii.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 16,
-    // Brand slug used by filters and brand grouping.
-    brand: "squier",
-    // Human-readable brand name shown on the website.
-    brandName: "Squier",
-    // Full product name displayed on the product card and details page.
-    name: "Squier Contemporary Stratocaster",
-    // Short product description shown to the customer.
-    description: "Modern features and a powerful playing feel.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/squier-contemporary-stratocaster.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 4,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 17,
-    // Brand slug used by filters and brand grouping.
     brand: "gibson",
     // Human-readable brand name shown on the website.
     brandName: "Gibson",
@@ -736,7 +560,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 18,
+    id: 10,
     // Brand slug used by filters and brand grouping.
     brand: "gibson",
     // Human-readable brand name shown on the website.
@@ -758,7 +582,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 19,
+    id: 11,
     // Brand slug used by filters and brand grouping.
     brand: "gibson",
     // Human-readable brand name shown on the website.
@@ -780,7 +604,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 20,
+    id: 12,
     // Brand slug used by filters and brand grouping.
     brand: "gibson",
     // Human-readable brand name shown on the website.
@@ -802,7 +626,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 21,
+    id: 13,
     // Brand slug used by filters and brand grouping.
     brand: "gibson",
     // Human-readable brand name shown on the website.
@@ -824,7 +648,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 22,
+    id: 14,
     // Brand slug used by filters and brand grouping.
     brand: "gibson",
     // Human-readable brand name shown on the website.
@@ -846,7 +670,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 23,
+    id: 15,
     // Brand slug used by filters and brand grouping.
     brand: "gibson",
     // Human-readable brand name shown on the website.
@@ -868,7 +692,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 24,
+    id: 16,
     // Brand slug used by filters and brand grouping.
     brand: "gibson",
     // Human-readable brand name shown on the website.
@@ -890,7 +714,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 25,
+    id: 17,
     // Brand slug used by filters and brand grouping.
     brand: "epiphone",
     // Human-readable brand name shown on the website.
@@ -912,7 +736,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 26,
+    id: 18,
     // Brand slug used by filters and brand grouping.
     brand: "epiphone",
     // Human-readable brand name shown on the website.
@@ -934,7 +758,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 27,
+    id: 19,
     // Brand slug used by filters and brand grouping.
     brand: "epiphone",
     // Human-readable brand name shown on the website.
@@ -956,7 +780,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 28,
+    id: 20,
     // Brand slug used by filters and brand grouping.
     brand: "epiphone",
     // Human-readable brand name shown on the website.
@@ -978,7 +802,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 29,
+    id: 21,
     // Brand slug used by filters and brand grouping.
     brand: "epiphone",
     // Human-readable brand name shown on the website.
@@ -1000,7 +824,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 30,
+    id: 22,
     // Brand slug used by filters and brand grouping.
     brand: "epiphone",
     // Human-readable brand name shown on the website.
@@ -1022,7 +846,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 31,
+    id: 23,
     // Brand slug used by filters and brand grouping.
     brand: "epiphone",
     // Human-readable brand name shown on the website.
@@ -1044,7 +868,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 32,
+    id: 24,
     // Brand slug used by filters and brand grouping.
     brand: "epiphone",
     // Human-readable brand name shown on the website.
@@ -1066,7 +890,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 33,
+    id: 25,
     // Brand slug used by filters and brand grouping.
     brand: "ibanez",
     // Human-readable brand name shown on the website.
@@ -1088,7 +912,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 34,
+    id: 26,
     // Brand slug used by filters and brand grouping.
     brand: "ibanez",
     // Human-readable brand name shown on the website.
@@ -1110,7 +934,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 35,
+    id: 27,
     // Brand slug used by filters and brand grouping.
     brand: "ibanez",
     // Human-readable brand name shown on the website.
@@ -1132,7 +956,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 36,
+    id: 28,
     // Brand slug used by filters and brand grouping.
     brand: "ibanez",
     // Human-readable brand name shown on the website.
@@ -1154,7 +978,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 37,
+    id: 29,
     // Brand slug used by filters and brand grouping.
     brand: "ibanez",
     // Human-readable brand name shown on the website.
@@ -1176,7 +1000,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 38,
+    id: 30,
     // Brand slug used by filters and brand grouping.
     brand: "ibanez",
     // Human-readable brand name shown on the website.
@@ -1198,7 +1022,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 39,
+    id: 31,
     // Brand slug used by filters and brand grouping.
     brand: "ibanez",
     // Human-readable brand name shown on the website.
@@ -1220,7 +1044,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 40,
+    id: 32,
     // Brand slug used by filters and brand grouping.
     brand: "ibanez",
     // Human-readable brand name shown on the website.
@@ -1242,7 +1066,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 41,
+    id: 33,
     // Brand slug used by filters and brand grouping.
     brand: "yamaha",
     // Human-readable brand name shown on the website.
@@ -1264,7 +1088,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 42,
+    id: 34,
     // Brand slug used by filters and brand grouping.
     brand: "yamaha",
     // Human-readable brand name shown on the website.
@@ -1286,7 +1110,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 43,
+    id: 35,
     // Brand slug used by filters and brand grouping.
     brand: "yamaha",
     // Human-readable brand name shown on the website.
@@ -1308,7 +1132,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 44,
+    id: 36,
     // Brand slug used by filters and brand grouping.
     brand: "yamaha",
     // Human-readable brand name shown on the website.
@@ -1330,7 +1154,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 45,
+    id: 37,
     // Brand slug used by filters and brand grouping.
     brand: "yamaha",
     // Human-readable brand name shown on the website.
@@ -1352,7 +1176,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 46,
+    id: 38,
     // Brand slug used by filters and brand grouping.
     brand: "yamaha",
     // Human-readable brand name shown on the website.
@@ -1374,7 +1198,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 47,
+    id: 39,
     // Brand slug used by filters and brand grouping.
     brand: "yamaha",
     // Human-readable brand name shown on the website.
@@ -1396,7 +1220,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 48,
+    id: 40,
     // Brand slug used by filters and brand grouping.
     brand: "yamaha",
     // Human-readable brand name shown on the website.
@@ -1418,7 +1242,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 49,
+    id: 41,
     // Brand slug used by filters and brand grouping.
     brand: "prs",
     // Human-readable brand name shown on the website.
@@ -1440,7 +1264,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 50,
+    id: 42,
     // Brand slug used by filters and brand grouping.
     brand: "prs",
     // Human-readable brand name shown on the website.
@@ -1462,7 +1286,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 51,
+    id: 43,
     // Brand slug used by filters and brand grouping.
     brand: "prs",
     // Human-readable brand name shown on the website.
@@ -1484,7 +1308,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 52,
+    id: 44,
     // Brand slug used by filters and brand grouping.
     brand: "prs",
     // Human-readable brand name shown on the website.
@@ -1506,7 +1330,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 53,
+    id: 45,
     // Brand slug used by filters and brand grouping.
     brand: "prs",
     // Human-readable brand name shown on the website.
@@ -1528,7 +1352,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 54,
+    id: 46,
     // Brand slug used by filters and brand grouping.
     brand: "prs",
     // Human-readable brand name shown on the website.
@@ -1550,7 +1374,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 55,
+    id: 47,
     // Brand slug used by filters and brand grouping.
     brand: "prs",
     // Human-readable brand name shown on the website.
@@ -1572,7 +1396,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 56,
+    id: 48,
     // Brand slug used by filters and brand grouping.
     brand: "prs",
     // Human-readable brand name shown on the website.
@@ -1594,359 +1418,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 57,
-    // Brand slug used by filters and brand grouping.
-    brand: "esp",
-    // Human-readable brand name shown on the website.
-    brandName: "ESP",
-    // Full product name displayed on the product card and details page.
-    name: "ESP E-II Eclipse",
-    // Short product description shown to the customer.
-    description: "Set-neck construction and powerful rock tones.",
-    // Product price stored as a display string.
-    price: "$2,299",
-    // Relative path to this product's image file.
-    image: "assets/images/esp-eii-eclipse.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 58,
-    // Brand slug used by filters and brand grouping.
-    brand: "esp",
-    // Human-readable brand name shown on the website.
-    brandName: "ESP",
-    // Full product name displayed on the product card and details page.
-    name: "ESP LTD EC-1000",
-    // Short product description shown to the customer.
-    description: "A versatile single-cut electric for demanding players.",
-    // Product price stored as a display string.
-    price: "$1,199",
-    // Relative path to this product's image file.
-    image: "assets/images/esp-ltd-ec1000.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 59,
-    // Brand slug used by filters and brand grouping.
-    brand: "esp",
-    // Human-readable brand name shown on the website.
-    brandName: "ESP",
-    // Full product name displayed on the product card and details page.
-    name: "ESP LTD M-1000",
-    // Short product description shown to the customer.
-    description: "Fast neck feel and modern high-performance design.",
-    // Product price stored as a display string.
-    price: "$1,299",
-    // Relative path to this product's image file.
-    image: "assets/images/esp-ltd-m1000.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 60,
-    // Brand slug used by filters and brand grouping.
-    brand: "esp",
-    // Human-readable brand name shown on the website.
-    brandName: "ESP",
-    // Full product name displayed on the product card and details page.
-    name: "ESP LTD MH-1000",
-    // Short product description shown to the customer.
-    description: "A flexible design for a wide range of heavy styles.",
-    // Product price stored as a display string.
-    price: "$1,299",
-    // Relative path to this product's image file.
-    image: "assets/images/esp-ltd-mh1000.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 61,
-    // Brand slug used by filters and brand grouping.
-    brand: "esp",
-    // Human-readable brand name shown on the website.
-    brandName: "ESP",
-    // Full product name displayed on the product card and details page.
-    name: "ESP LTD TE-200",
-    // Short product description shown to the customer.
-    description: "A modern take on a familiar single-cut shape.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/esp-ltd-te200.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 62,
-    // Brand slug used by filters and brand grouping.
-    brand: "esp",
-    // Human-readable brand name shown on the website.
-    brandName: "ESP",
-    // Full product name displayed on the product card and details page.
-    name: "ESP LTD Viper-256",
-    // Short product description shown to the customer.
-    description: "Double-cut styling with a strong, focused sound.",
-    // Product price stored as a display string.
-    price: "$599",
-    // Relative path to this product's image file.
-    image: "assets/images/esp-ltd-viper256.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 63,
-    // Brand slug used by filters and brand grouping.
-    brand: "esp",
-    // Human-readable brand name shown on the website.
-    brandName: "ESP",
-    // Full product name displayed on the product card and details page.
-    name: "ESP LTD EC-256",
-    // Short product description shown to the customer.
-    description: "Accessible single-cut design with versatile tone.",
-    // Product price stored as a display string.
-    price: "$599",
-    // Relative path to this product's image file.
-    image: "assets/images/esp-ltd-ec256.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 4,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 64,
-    // Brand slug used by filters and brand grouping.
-    brand: "esp",
-    // Human-readable brand name shown on the website.
-    brandName: "ESP",
-    // Full product name displayed on the product card and details page.
-    name: "ESP LTD B-204SM Bass",
-    // Short product description shown to the customer.
-    description: "A modern bass with a striking figured top.",
-    // Product price stored as a display string.
-    price: "$699",
-    // Relative path to this product's image file.
-    image: "assets/images/esp-ltd-b204sm.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 65,
-    // Brand slug used by filters and brand grouping.
-    brand: "jackson",
-    // Human-readable brand name shown on the website.
-    brandName: "Jackson",
-    // Full product name displayed on the product card and details page.
-    name: "Jackson Pro Series Soloist SL2",
-    // Short product description shown to the customer.
-    description: "Built for speed with a powerful modern voice.",
-    // Product price stored as a display string.
-    price: "$1,599",
-    // Relative path to this product's image file.
-    image: "assets/images/jackson-soloist-sl2.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 66,
-    // Brand slug used by filters and brand grouping.
-    brand: "jackson",
-    // Human-readable brand name shown on the website.
-    brandName: "Jackson",
-    // Full product name displayed on the product card and details page.
-    name: "Jackson X Series Dinky DK3XR",
-    // Short product description shown to the customer.
-    description: "A fast-playing electric with versatile pickup options.",
-    // Product price stored as a display string.
-    price: "$699",
-    // Relative path to this product's image file.
-    image: "assets/images/jackson-dk3xr.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 4,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 67,
-    // Brand slug used by filters and brand grouping.
-    brand: "jackson",
-    // Human-readable brand name shown on the website.
-    brandName: "Jackson",
-    // Full product name displayed on the product card and details page.
-    name: "Jackson JS32 Dinky",
-    // Short product description shown to the customer.
-    description: "An accessible shred guitar with classic Jackson style.",
-    // Product price stored as a display string.
-    price: "$399",
-    // Relative path to this product's image file.
-    image: "assets/images/jackson-js32-dinky.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 68,
-    // Brand slug used by filters and brand grouping.
-    brand: "jackson",
-    // Human-readable brand name shown on the website.
-    brandName: "Jackson",
-    // Full product name displayed on the product card and details page.
-    name: "Jackson Pro Series Rhoads RR3",
-    // Short product description shown to the customer.
-    description: "An iconic angular design for high-energy playing.",
-    // Product price stored as a display string.
-    price: "$1,299",
-    // Relative path to this product's image file.
-    image: "assets/images/jackson-rhoads-rr3.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 69,
-    // Brand slug used by filters and brand grouping.
-    brand: "jackson",
-    // Human-readable brand name shown on the website.
-    brandName: "Jackson",
-    // Full product name displayed on the product card and details page.
-    name: "Jackson King V KVXMG",
-    // Short product description shown to the customer.
-    description: "A bold V shape with a focused high-gain sound.",
-    // Product price stored as a display string.
-    price: "$899",
-    // Relative path to this product's image file.
-    image: "assets/images/jackson-king-v-kvxmg.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 70,
-    // Brand slug used by filters and brand grouping.
-    brand: "jackson",
-    // Human-readable brand name shown on the website.
-    brandName: "Jackson",
-    // Full product name displayed on the product card and details page.
-    name: "Jackson Monarkh SC JS22",
-    // Short product description shown to the customer.
-    description: "Single-cut comfort with a modern rock character.",
-    // Product price stored as a display string.
-    price: "$399",
-    // Relative path to this product's image file.
-    image: "assets/images/jackson-monarkh-js22.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 71,
-    // Brand slug used by filters and brand grouping.
-    brand: "jackson",
-    // Human-readable brand name shown on the website.
-    brandName: "Jackson",
-    // Full product name displayed on the product card and details page.
-    name: "Jackson American Series Soloist SL3",
-    // Short product description shown to the customer.
-    description: "Premium performance and refined playability.",
-    // Product price stored as a display string.
-    price: "$2,499",
-    // Relative path to this product's image file.
-    image: "assets/images/jackson-american-soloist-sl3.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 72,
-    // Brand slug used by filters and brand grouping.
-    brand: "jackson",
-    // Human-readable brand name shown on the website.
-    brandName: "Jackson",
-    // Full product name displayed on the product card and details page.
-    name: "Jackson Spectra Bass JS3QV",
-    // Short product description shown to the customer.
-    description: "Ergonomic bass design with flexible tones.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/jackson-spectra-js3qv.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 73,
+    id: 49,
     // Brand slug used by filters and brand grouping.
     brand: "gretsch",
     // Human-readable brand name shown on the website.
@@ -1968,7 +1440,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 74,
+    id: 50,
     // Brand slug used by filters and brand grouping.
     brand: "gretsch",
     // Human-readable brand name shown on the website.
@@ -1990,7 +1462,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 75,
+    id: 51,
     // Brand slug used by filters and brand grouping.
     brand: "gretsch",
     // Human-readable brand name shown on the website.
@@ -2012,7 +1484,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 76,
+    id: 52,
     // Brand slug used by filters and brand grouping.
     brand: "gretsch",
     // Human-readable brand name shown on the website.
@@ -2034,7 +1506,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 77,
+    id: 53,
     // Brand slug used by filters and brand grouping.
     brand: "gretsch",
     // Human-readable brand name shown on the website.
@@ -2056,7 +1528,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 78,
+    id: 54,
     // Brand slug used by filters and brand grouping.
     brand: "gretsch",
     // Human-readable brand name shown on the website.
@@ -2078,7 +1550,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 79,
+    id: 55,
     // Brand slug used by filters and brand grouping.
     brand: "gretsch",
     // Human-readable brand name shown on the website.
@@ -2100,7 +1572,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 80,
+    id: 56,
     // Brand slug used by filters and brand grouping.
     brand: "gretsch",
     // Human-readable brand name shown on the website.
@@ -2122,1591 +1594,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 81,
-    // Brand slug used by filters and brand grouping.
-    brand: "music-man",
-    // Human-readable brand name shown on the website.
-    brandName: "Music Man",
-    // Full product name displayed on the product card and details page.
-    name: "Music Man St. Vincent Goldie",
-    // Short product description shown to the customer.
-    description: "Distinctive ergonomics and a versatile pickup layout.",
-    // Product price stored as a display string.
-    price: "$2,799",
-    // Relative path to this product's image file.
-    image: "assets/images/music-man-st-vincent-goldie.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 82,
-    // Brand slug used by filters and brand grouping.
-    brand: "music-man",
-    // Human-readable brand name shown on the website.
-    brandName: "Music Man",
-    // Full product name displayed on the product card and details page.
-    name: "Music Man Cutlass CT50",
-    // Short product description shown to the customer.
-    description: "A modern take on a familiar double-cut design.",
-    // Product price stored as a display string.
-    price: "$999",
-    // Relative path to this product's image file.
-    image: "assets/images/music-man-cutlass-ct50.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 83,
-    // Brand slug used by filters and brand grouping.
-    brand: "music-man",
-    // Human-readable brand name shown on the website.
-    brandName: "Music Man",
-    // Full product name displayed on the product card and details page.
-    name: "Music Man Mariposa",
-    // Short product description shown to the customer.
-    description: "A distinctive body shape with expressive tones.",
-    // Product price stored as a display string.
-    price: "$2,499",
-    // Relative path to this product's image file.
-    image: "assets/images/music-man-mariposa.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 84,
-    // Brand slug used by filters and brand grouping.
-    brand: "music-man",
-    // Human-readable brand name shown on the website.
-    brandName: "Music Man",
-    // Full product name displayed on the product card and details page.
-    name: "Music Man Axis",
-    // Short product description shown to the customer.
-    description: "A streamlined electric designed for precision.",
-    // Product price stored as a display string.
-    price: "$2,499",
-    // Relative path to this product's image file.
-    image: "assets/images/music-man-axis.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 85,
-    // Brand slug used by filters and brand grouping.
-    brand: "music-man",
-    // Human-readable brand name shown on the website.
-    brandName: "Music Man",
-    // Full product name displayed on the product card and details page.
-    name: "Music Man Luke III",
-    // Short product description shown to the customer.
-    description: "A refined signature-style instrument for expressive playing.",
-    // Product price stored as a display string.
-    price: "$2,999",
-    // Relative path to this product's image file.
-    image: "assets/images/music-man-luke-iii.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 86,
-    // Brand slug used by filters and brand grouping.
-    brand: "music-man",
-    // Human-readable brand name shown on the website.
-    brandName: "Music Man",
-    // Full product name displayed on the product card and details page.
-    name: "Music Man Silhouette Special",
-    // Short product description shown to the customer.
-    description: "Balanced feel and versatile electric tones.",
-    // Product price stored as a display string.
-    price: "$2,399",
-    // Relative path to this product's image file.
-    image: "assets/images/music-man-silhouette-special.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 87,
-    // Brand slug used by filters and brand grouping.
-    brand: "music-man",
-    // Human-readable brand name shown on the website.
-    brandName: "Music Man",
-    // Full product name displayed on the product card and details page.
-    name: "Music Man John Petrucci Majesty",
-    // Short product description shown to the customer.
-    description: "A high-performance instrument for technical playing.",
-    // Product price stored as a display string.
-    price: "$3,499",
-    // Relative path to this product's image file.
-    image: "assets/images/music-man-majesty.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 88,
-    // Brand slug used by filters and brand grouping.
-    brand: "music-man",
-    // Human-readable brand name shown on the website.
-    brandName: "Music Man",
-    // Full product name displayed on the product card and details page.
-    name: "Music Man StingRay Special Bass",
-    // Short product description shown to the customer.
-    description: "A powerful bass with unmistakable StingRay character.",
-    // Product price stored as a display string.
-    price: "$2,499",
-    // Relative path to this product's image file.
-    image: "assets/images/music-man-stingray-special-bass.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 4,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 89,
-    // Brand slug used by filters and brand grouping.
-    brand: "schecter",
-    // Human-readable brand name shown on the website.
-    brandName: "Schecter",
-    // Full product name displayed on the product card and details page.
-    name: "Schecter C-1 SLS Elite",
-    // Short product description shown to the customer.
-    description: "Modern construction and articulate high-output tone.",
-    // Product price stored as a display string.
-    price: "$1,499",
-    // Relative path to this product's image file.
-    image: "assets/images/schecter-c1-sls-elite.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 90,
-    // Brand slug used by filters and brand grouping.
-    brand: "schecter",
-    // Human-readable brand name shown on the website.
-    brandName: "Schecter",
-    // Full product name displayed on the product card and details page.
-    name: "Schecter Omen-6",
-    // Short product description shown to the customer.
-    description: "A versatile electric for rock and metal styles.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/schecter-omen-6.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 91,
-    // Brand slug used by filters and brand grouping.
-    brand: "schecter",
-    // Human-readable brand name shown on the website.
-    brandName: "Schecter",
-    // Full product name displayed on the product card and details page.
-    name: "Schecter Hellraiser C-1",
-    // Short product description shown to the customer.
-    description: "A stage-ready guitar with a bold, powerful voice.",
-    // Product price stored as a display string.
-    price: "$1,099",
-    // Relative path to this product's image file.
-    image: "assets/images/schecter-hellraiser-c1.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 92,
-    // Brand slug used by filters and brand grouping.
-    brand: "schecter",
-    // Human-readable brand name shown on the website.
-    brandName: "Schecter",
-    // Full product name displayed on the product card and details page.
-    name: "Schecter Nick Johnston Traditional",
-    // Short product description shown to the customer.
-    description: "Expressive single-coil tones and comfortable feel.",
-    // Product price stored as a display string.
-    price: "$999",
-    // Relative path to this product's image file.
-    image: "assets/images/schecter-nick-johnston-traditional.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 93,
-    // Brand slug used by filters and brand grouping.
-    brand: "schecter",
-    // Human-readable brand name shown on the website.
-    brandName: "Schecter",
-    // Full product name displayed on the product card and details page.
-    name: "Schecter Sun Valley Super Shredder",
-    // Short product description shown to the customer.
-    description: "Fast playability for modern lead guitar work.",
-    // Product price stored as a display string.
-    price: "$1,199",
-    // Relative path to this product's image file.
-    image: "assets/images/schecter-sun-valley-super-shredder.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 94,
-    // Brand slug used by filters and brand grouping.
-    brand: "schecter",
-    // Human-readable brand name shown on the website.
-    brandName: "Schecter",
-    // Full product name displayed on the product card and details page.
-    name: "Schecter Reaper-6",
-    // Short product description shown to the customer.
-    description: "A modern design with clear articulation and sustain.",
-    // Product price stored as a display string.
-    price: "$999",
-    // Relative path to this product's image file.
-    image: "assets/images/schecter-reaper-6.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 95,
-    // Brand slug used by filters and brand grouping.
-    brand: "schecter",
-    // Human-readable brand name shown on the website.
-    brandName: "Schecter",
-    // Full product name displayed on the product card and details page.
-    name: "Schecter C-7 Deluxe",
-    // Short product description shown to the customer.
-    description: "A seven-string platform for extended-range playing.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/schecter-c7-deluxe.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 4,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 96,
-    // Brand slug used by filters and brand grouping.
-    brand: "schecter",
-    // Human-readable brand name shown on the website.
-    brandName: "Schecter",
-    // Full product name displayed on the product card and details page.
-    name: "Schecter Stiletto Stealth Bass",
-    // Short product description shown to the customer.
-    description: "A sleek bass with a focused, punchy sound.",
-    // Product price stored as a display string.
-    price: "$599",
-    // Relative path to this product's image file.
-    image: "assets/images/schecter-stiletto-stealth-bass.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 97,
-    // Brand slug used by filters and brand grouping.
-    brand: "cort",
-    // Human-readable brand name shown on the website.
-    brandName: "Cort",
-    // Full product name displayed on the product card and details page.
-    name: "Cort G250 SE",
-    // Short product description shown to the customer.
-    description: "A versatile electric guitar with a comfortable feel.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/cort-g250-se.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 4,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 98,
-    // Brand slug used by filters and brand grouping.
-    brand: "cort",
-    // Human-readable brand name shown on the website.
-    brandName: "Cort",
-    // Full product name displayed on the product card and details page.
-    name: "Cort G290 FAT II",
-    // Short product description shown to the customer.
-    description: "A flexible electric with a modern feature set.",
-    // Product price stored as a display string.
-    price: "$799",
-    // Relative path to this product's image file.
-    image: "assets/images/cort-g290-fat-ii.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 99,
-    // Brand slug used by filters and brand grouping.
-    brand: "cort",
-    // Human-readable brand name shown on the website.
-    brandName: "Cort",
-    // Full product name displayed on the product card and details page.
-    name: "Cort KX300",
-    // Short product description shown to the customer.
-    description: "A modern double-cut guitar for heavier styles.",
-    // Product price stored as a display string.
-    price: "$599",
-    // Relative path to this product's image file.
-    image: "assets/images/cort-kx300.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 100,
-    // Brand slug used by filters and brand grouping.
-    brand: "cort",
-    // Human-readable brand name shown on the website.
-    brandName: "Cort",
-    // Full product name displayed on the product card and details page.
-    name: "Cort X100",
-    // Short product description shown to the customer.
-    description: "An accessible electric with a fast-playing feel.",
-    // Product price stored as a display string.
-    price: "$249",
-    // Relative path to this product's image file.
-    image: "assets/images/cort-x100.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 101,
-    // Brand slug used by filters and brand grouping.
-    brand: "cort",
-    // Human-readable brand name shown on the website.
-    brandName: "Cort",
-    // Full product name displayed on the product card and details page.
-    name: "Cort CR250",
-    // Short product description shown to the customer.
-    description: "Single-cut styling with warm, classic tones.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/cort-cr250.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 102,
-    // Brand slug used by filters and brand grouping.
-    brand: "cort",
-    // Human-readable brand name shown on the website.
-    brandName: "Cort",
-    // Full product name displayed on the product card and details page.
-    name: "Cort Earth 70",
-    // Short product description shown to the customer.
-    description: "A dependable acoustic guitar with a balanced voice.",
-    // Product price stored as a display string.
-    price: "$299",
-    // Relative path to this product's image file.
-    image: "assets/images/cort-earth-70.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 103,
-    // Brand slug used by filters and brand grouping.
-    brand: "cort",
-    // Human-readable brand name shown on the website.
-    brandName: "Cort",
-    // Full product name displayed on the product card and details page.
-    name: "Cort AD810",
-    // Short product description shown to the customer.
-    description: "A straightforward acoustic for everyday playing.",
-    // Product price stored as a display string.
-    price: "$179",
-    // Relative path to this product's image file.
-    image: "assets/images/cort-ad810.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 104,
-    // Brand slug used by filters and brand grouping.
-    brand: "cort",
-    // Human-readable brand name shown on the website.
-    brandName: "Cort",
-    // Full product name displayed on the product card and details page.
-    name: "Cort Action Bass Plus",
-    // Short product description shown to the customer.
-    description: "A comfortable and versatile electric bass.",
-    // Product price stored as a display string.
-    price: "$299",
-    // Relative path to this product's image file.
-    image: "assets/images/cort-action-bass-plus.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 105,
-    // Brand slug used by filters and brand grouping.
-    brand: "charvel",
-    // Human-readable brand name shown on the website.
-    brandName: "Charvel",
-    // Full product name displayed on the product card and details page.
-    name: "Charvel Pro-Mod So-Cal Style 1 HH",
-    // Short product description shown to the customer.
-    description: "Fast playability and powerful humbucker tone.",
-    // Product price stored as a display string.
-    price: "$1,199",
-    // Relative path to this product's image file.
-    image: "assets/images/charvel-socal-style1-hh.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 106,
-    // Brand slug used by filters and brand grouping.
-    brand: "charvel",
-    // Human-readable brand name shown on the website.
-    brandName: "Charvel",
-    // Full product name displayed on the product card and details page.
-    name: "Charvel Pro-Mod San Dimas Style 1 HSS",
-    // Short product description shown to the customer.
-    description: "A flexible pickup layout for many styles.",
-    // Product price stored as a display string.
-    price: "$1,199",
-    // Relative path to this product's image file.
-    image: "assets/images/charvel-san-dimas-hss.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 107,
-    // Brand slug used by filters and brand grouping.
-    brand: "charvel",
-    // Human-readable brand name shown on the website.
-    brandName: "Charvel",
-    // Full product name displayed on the product card and details page.
-    name: "Charvel Pro-Mod DK24 HH",
-    // Short product description shown to the customer.
-    description: "Modern performance with a comfortable body shape.",
-    // Product price stored as a display string.
-    price: "$1,399",
-    // Relative path to this product's image file.
-    image: "assets/images/charvel-dk24-hh.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 108,
-    // Brand slug used by filters and brand grouping.
-    brand: "charvel",
-    // Human-readable brand name shown on the website.
-    brandName: "Charvel",
-    // Full product name displayed on the product card and details page.
-    name: "Charvel Pro-Mod DK24 HSS",
-    // Short product description shown to the customer.
-    description: "Versatile tones and a smooth-playing neck.",
-    // Product price stored as a display string.
-    price: "$1,399",
-    // Relative path to this product's image file.
-    image: "assets/images/charvel-dk24-hss.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 109,
-    // Brand slug used by filters and brand grouping.
-    brand: "charvel",
-    // Human-readable brand name shown on the website.
-    brandName: "Charvel",
-    // Full product name displayed on the product card and details page.
-    name: "Charvel Pro-Mod So-Cal Style 1 HSS",
-    // Short product description shown to the customer.
-    description: "Classic hot-rod styling with broad tonal range.",
-    // Product price stored as a display string.
-    price: "$1,199",
-    // Relative path to this product's image file.
-    image: "assets/images/charvel-socal-hss.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 110,
-    // Brand slug used by filters and brand grouping.
-    brand: "charvel",
-    // Human-readable brand name shown on the website.
-    brandName: "Charvel",
-    // Full product name displayed on the product card and details page.
-    name: "Charvel MJ San Dimas Style 1",
-    // Short product description shown to the customer.
-    description: "Premium craftsmanship and high-performance feel.",
-    // Product price stored as a display string.
-    price: "$2,499",
-    // Relative path to this product's image file.
-    image: "assets/images/charvel-mj-san-dimas.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 111,
-    // Brand slug used by filters and brand grouping.
-    brand: "charvel",
-    // Human-readable brand name shown on the website.
-    brandName: "Charvel",
-    // Full product name displayed on the product card and details page.
-    name: "Charvel Pro-Mod Relic San Dimas",
-    // Short product description shown to the customer.
-    description: "Road-worn character with modern performance.",
-    // Product price stored as a display string.
-    price: "$1,499",
-    // Relative path to this product's image file.
-    image: "assets/images/charvel-relic-san-dimas.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 112,
-    // Brand slug used by filters and brand grouping.
-    brand: "charvel",
-    // Human-readable brand name shown on the website.
-    brandName: "Charvel",
-    // Full product name displayed on the product card and details page.
-    name: "Charvel Pro-Mod Bass",
-    // Short product description shown to the customer.
-    description: "A fast, comfortable bass for energetic playing.",
-    // Product price stored as a display string.
-    price: "$999",
-    // Relative path to this product's image file.
-    image: "assets/images/charvel-pro-mod-bass.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 113,
-    // Brand slug used by filters and brand grouping.
-    brand: "reverend",
-    // Human-readable brand name shown on the website.
-    brandName: "Reverend",
-    // Full product name displayed on the product card and details page.
-    name: "Reverend Double Agent OG",
-    // Short product description shown to the customer.
-    description: "A distinctive blend of pickup voices and feel.",
-    // Product price stored as a display string.
-    price: "$1,199",
-    // Relative path to this product's image file.
-    image: "assets/images/reverend-double-agent-og.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 114,
-    // Brand slug used by filters and brand grouping.
-    brand: "reverend",
-    // Human-readable brand name shown on the website.
-    brandName: "Reverend",
-    // Full product name displayed on the product card and details page.
-    name: "Reverend Dirtbike",
-    // Short product description shown to the customer.
-    description: "A bold design with a focused, punchy sound.",
-    // Product price stored as a display string.
-    price: "$1,199",
-    // Relative path to this product's image file.
-    image: "assets/images/reverend-dirtbike.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 115,
-    // Brand slug used by filters and brand grouping.
-    brand: "reverend",
-    // Human-readable brand name shown on the website.
-    brandName: "Reverend",
-    // Full product name displayed on the product card and details page.
-    name: "Reverend Six Gun HPP",
-    // Short product description shown to the customer.
-    description: "Flexible switching and classic single-coil character.",
-    // Product price stored as a display string.
-    price: "$1,299",
-    // Relative path to this product's image file.
-    image: "assets/images/reverend-six-gun-hpp.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 116,
-    // Brand slug used by filters and brand grouping.
-    brand: "reverend",
-    // Human-readable brand name shown on the website.
-    brandName: "Reverend",
-    // Full product name displayed on the product card and details page.
-    name: "Reverend Charger 290",
-    // Short product description shown to the customer.
-    description: "A streamlined guitar with expressive P-90 tones.",
-    // Product price stored as a display string.
-    price: "$1,199",
-    // Relative path to this product's image file.
-    image: "assets/images/reverend-charger-290.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 117,
-    // Brand slug used by filters and brand grouping.
-    brand: "reverend",
-    // Human-readable brand name shown on the website.
-    brandName: "Reverend",
-    // Full product name displayed on the product card and details page.
-    name: "Reverend Sensei RA",
-    // Short product description shown to the customer.
-    description: "A distinctive double-cut with powerful, clear response.",
-    // Product price stored as a display string.
-    price: "$1,399",
-    // Relative path to this product's image file.
-    image: "assets/images/reverend-sensei-ra.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 118,
-    // Brand slug used by filters and brand grouping.
-    brand: "reverend",
-    // Human-readable brand name shown on the website.
-    brandName: "Reverend",
-    // Full product name displayed on the product card and details page.
-    name: "Reverend Jetstream 390",
-    // Short product description shown to the customer.
-    description: "Three-pickup versatility with a lively feel.",
-    // Product price stored as a display string.
-    price: "$1,299",
-    // Relative path to this product's image file.
-    image: "assets/images/reverend-jetstream-390.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 119,
-    // Brand slug used by filters and brand grouping.
-    brand: "reverend",
-    // Human-readable brand name shown on the website.
-    brandName: "Reverend",
-    // Full product name displayed on the product card and details page.
-    name: "Reverend Roundhouse",
-    // Short product description shown to the customer.
-    description: "Single-cut styling with a modern Reverend voice.",
-    // Product price stored as a display string.
-    price: "$1,399",
-    // Relative path to this product's image file.
-    image: "assets/images/reverend-roundhouse.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 120,
-    // Brand slug used by filters and brand grouping.
-    brand: "reverend",
-    // Human-readable brand name shown on the website.
-    brandName: "Reverend",
-    // Full product name displayed on the product card and details page.
-    name: "Reverend Mercalli 5 Bass",
-    // Short product description shown to the customer.
-    description: "A modern bass with a comfortable, balanced design.",
-    // Product price stored as a display string.
-    price: "$1,499",
-    // Relative path to this product's image file.
-    image: "assets/images/reverend-mercalli-5.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 121,
-    // Brand slug used by filters and brand grouping.
-    brand: "kramer",
-    // Human-readable brand name shown on the website.
-    brandName: "Kramer",
-    // Full product name displayed on the product card and details page.
-    name: "Kramer Pacer Vintage",
-    // Short product description shown to the customer.
-    description: "A classic hot-rodded electric guitar design.",
-    // Product price stored as a display string.
-    price: "$999",
-    // Relative path to this product's image file.
-    image: "assets/images/kramer-pacer-vintage.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 122,
-    // Brand slug used by filters and brand grouping.
-    brand: "kramer",
-    // Human-readable brand name shown on the website.
-    brandName: "Kramer",
-    // Full product name displayed on the product card and details page.
-    name: "Kramer Baretta Special",
-    // Short product description shown to the customer.
-    description: "A straightforward rock guitar with bold character.",
-    // Product price stored as a display string.
-    price: "$249",
-    // Relative path to this product's image file.
-    image: "assets/images/kramer-baretta-special.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 123,
-    // Brand slug used by filters and brand grouping.
-    brand: "kramer",
-    // Human-readable brand name shown on the website.
-    brandName: "Kramer",
-    // Full product name displayed on the product card and details page.
-    name: "Kramer The 84",
-    // Short product description shown to the customer.
-    description: "A modern take on a classic Kramer style.",
-    // Product price stored as a display string.
-    price: "$899",
-    // Relative path to this product's image file.
-    image: "assets/images/kramer-the-84.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 124,
-    // Brand slug used by filters and brand grouping.
-    brand: "kramer",
-    // Human-readable brand name shown on the website.
-    brandName: "Kramer",
-    // Full product name displayed on the product card and details page.
-    name: "Kramer SM-1",
-    // Short product description shown to the customer.
-    description: "A fast-playing instrument for high-energy styles.",
-    // Product price stored as a display string.
-    price: "$1,199",
-    // Relative path to this product's image file.
-    image: "assets/images/kramer-sm1.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 125,
-    // Brand slug used by filters and brand grouping.
-    brand: "kramer",
-    // Human-readable brand name shown on the website.
-    brandName: "Kramer",
-    // Full product name displayed on the product card and details page.
-    name: "Kramer Jersey Star",
-    // Short product description shown to the customer.
-    description: "A distinctive body shape with a powerful voice.",
-    // Product price stored as a display string.
-    price: "$1,299",
-    // Relative path to this product's image file.
-    image: "assets/images/kramer-jersey-star.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 126,
-    // Brand slug used by filters and brand grouping.
-    brand: "kramer",
-    // Human-readable brand name shown on the website.
-    brandName: "Kramer",
-    // Full product name displayed on the product card and details page.
-    name: "Kramer Nite-V",
-    // Short product description shown to the customer.
-    description: "An angular V design made for the stage.",
-    // Product price stored as a display string.
-    price: "$899",
-    // Relative path to this product's image file.
-    image: "assets/images/kramer-nite-v.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 127,
-    // Brand slug used by filters and brand grouping.
-    brand: "kramer",
-    // Human-readable brand name shown on the website.
-    brandName: "Kramer",
-    // Full product name displayed on the product card and details page.
-    name: "Kramer Assault 220",
-    // Short product description shown to the customer.
-    description: "Single-cut styling with a modern rock feel.",
-    // Product price stored as a display string.
-    price: "$399",
-    // Relative path to this product's image file.
-    image: "assets/images/kramer-assault-220.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 128,
-    // Brand slug used by filters and brand grouping.
-    brand: "kramer",
-    // Human-readable brand name shown on the website.
-    brandName: "Kramer",
-    // Full product name displayed on the product card and details page.
-    name: "Kramer Focus VT-211S",
-    // Short product description shown to the customer.
-    description: "An accessible vintage-inspired electric guitar.",
-    // Product price stored as a display string.
-    price: "$299",
-    // Relative path to this product's image file.
-    image: "assets/images/kramer-focus-vt211s.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 129,
-    // Brand slug used by filters and brand grouping.
-    brand: "solar-guitars",
-    // Human-readable brand name shown on the website.
-    brandName: "Solar Guitars",
-    // Full product name displayed on the product card and details page.
-    name: "Solar Guitars A1.6",
-    // Short product description shown to the customer.
-    description: "A modern instrument designed for precision and power.",
-    // Product price stored as a display string.
-    price: "$1,299",
-    // Relative path to this product's image file.
-    image: "assets/images/solar-a16.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 130,
-    // Brand slug used by filters and brand grouping.
-    brand: "solar-guitars",
-    // Human-readable brand name shown on the website.
-    brandName: "Solar Guitars",
-    // Full product name displayed on the product card and details page.
-    name: "Solar Guitars A2.6",
-    // Short product description shown to the customer.
-    description: "A streamlined electric with a focused high-gain voice.",
-    // Product price stored as a display string.
-    price: "$999",
-    // Relative path to this product's image file.
-    image: "assets/images/solar-a26.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 131,
-    // Brand slug used by filters and brand grouping.
-    brand: "solar-guitars",
-    // Human-readable brand name shown on the website.
-    brandName: "Solar Guitars",
-    // Full product name displayed on the product card and details page.
-    name: "Solar Guitars S1.6",
-    // Short product description shown to the customer.
-    description: "A sharp, modern shape with performance-oriented features.",
-    // Product price stored as a display string.
-    price: "$1,399",
-    // Relative path to this product's image file.
-    image: "assets/images/solar-s16.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 132,
-    // Brand slug used by filters and brand grouping.
-    brand: "solar-guitars",
-    // Human-readable brand name shown on the website.
-    brandName: "Solar Guitars",
-    // Full product name displayed on the product card and details page.
-    name: "Solar Guitars V1.6",
-    // Short product description shown to the customer.
-    description: "A V-style guitar built for aggressive playing.",
-    // Product price stored as a display string.
-    price: "$1,299",
-    // Relative path to this product's image file.
-    image: "assets/images/solar-v16.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 133,
-    // Brand slug used by filters and brand grouping.
-    brand: "solar-guitars",
-    // Human-readable brand name shown on the website.
-    brandName: "Solar Guitars",
-    // Full product name displayed on the product card and details page.
-    name: "Solar Guitars E1.6",
-    // Short product description shown to the customer.
-    description: "An ergonomic single-cut design for modern players.",
-    // Product price stored as a display string.
-    price: "$1,299",
-    // Relative path to this product's image file.
-    image: "assets/images/solar-e16.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 134,
-    // Brand slug used by filters and brand grouping.
-    brand: "solar-guitars",
-    // Human-readable brand name shown on the website.
-    brandName: "Solar Guitars",
-    // Full product name displayed on the product card and details page.
-    name: "Solar Guitars GC1.6",
-    // Short product description shown to the customer.
-    description: "A modern double-cut with versatile performance.",
-    // Product price stored as a display string.
-    price: "$1,199",
-    // Relative path to this product's image file.
-    image: "assets/images/solar-gc16.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 135,
-    // Brand slug used by filters and brand grouping.
-    brand: "solar-guitars",
-    // Human-readable brand name shown on the website.
-    brandName: "Solar Guitars",
-    // Full product name displayed on the product card and details page.
-    name: "Solar Guitars AB1.6BOP",
-    // Short product description shown to the customer.
-    description: "A baritone platform for extended-range tones.",
-    // Product price stored as a display string.
-    price: "$1,399",
-    // Relative path to this product's image file.
-    image: "assets/images/solar-ab16bop.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 136,
-    // Brand slug used by filters and brand grouping.
-    brand: "solar-guitars",
-    // Human-readable brand name shown on the website.
-    brandName: "Solar Guitars",
-    // Full product name displayed on the product card and details page.
-    name: "Solar Guitars Type AB Bass",
-    // Short product description shown to the customer.
-    description: "A modern bass with a focused, powerful sound.",
-    // Product price stored as a display string.
-    price: "$1,099",
-    // Relative path to this product's image file.
-    image: "assets/images/solar-type-ab-bass.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 137,
-    // Brand slug used by filters and brand grouping.
-    brand: "rickenbacker",
-    // Human-readable brand name shown on the website.
-    brandName: "Rickenbacker",
-    // Full product name displayed on the product card and details page.
-    name: "Rickenbacker 330",
-    // Short product description shown to the customer.
-    description: "A classic semi-hollow electric with a distinctive voice.",
-    // Product price stored as a display string.
-    price: "$2,299",
-    // Relative path to this product's image file.
-    image: "assets/images/rickenbacker-330.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 138,
-    // Brand slug used by filters and brand grouping.
-    brand: "rickenbacker",
-    // Human-readable brand name shown on the website.
-    brandName: "Rickenbacker",
-    // Full product name displayed on the product card and details page.
-    name: "Rickenbacker 360",
-    // Short product description shown to the customer.
-    description: "Iconic styling and jangly, articulate tones.",
-    // Product price stored as a display string.
-    price: "$2,599",
-    // Relative path to this product's image file.
-    image: "assets/images/rickenbacker-360.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 139,
-    // Brand slug used by filters and brand grouping.
-    brand: "rickenbacker",
-    // Human-readable brand name shown on the website.
-    brandName: "Rickenbacker",
-    // Full product name displayed on the product card and details page.
-    name: "Rickenbacker 620",
-    // Short product description shown to the customer.
-    description: "A compact solidbody with unmistakable character.",
-    // Product price stored as a display string.
-    price: "$2,399",
-    // Relative path to this product's image file.
-    image: "assets/images/rickenbacker-620.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 140,
-    // Brand slug used by filters and brand grouping.
-    brand: "rickenbacker",
-    // Human-readable brand name shown on the website.
-    brandName: "Rickenbacker",
-    // Full product name displayed on the product card and details page.
-    name: "Rickenbacker 4003 Bass",
-    // Short product description shown to the customer.
-    description: "A legendary bass design with a bold, clear sound.",
-    // Product price stored as a display string.
-    price: "$2,399",
-    // Relative path to this product's image file.
-    image: "assets/images/rickenbacker-4003.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 141,
-    // Brand slug used by filters and brand grouping.
-    brand: "rickenbacker",
-    // Human-readable brand name shown on the website.
-    brandName: "Rickenbacker",
-    // Full product name displayed on the product card and details page.
-    name: "Rickenbacker 4003S Bass",
-    // Short product description shown to the customer.
-    description: "A streamlined take on a classic Rickenbacker bass.",
-    // Product price stored as a display string.
-    price: "$2,299",
-    // Relative path to this product's image file.
-    image: "assets/images/rickenbacker-4003s.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 142,
-    // Brand slug used by filters and brand grouping.
-    brand: "rickenbacker",
-    // Human-readable brand name shown on the website.
-    brandName: "Rickenbacker",
-    // Full product name displayed on the product card and details page.
-    name: "Rickenbacker 330/12",
-    // Short product description shown to the customer.
-    description: "A twelve-string electric with classic shimmer.",
-    // Product price stored as a display string.
-    price: "$2,599",
-    // Relative path to this product's image file.
-    image: "assets/images/rickenbacker-330-12.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 143,
-    // Brand slug used by filters and brand grouping.
-    brand: "rickenbacker",
-    // Human-readable brand name shown on the website.
-    brandName: "Rickenbacker",
-    // Full product name displayed on the product card and details page.
-    name: "Rickenbacker 360/12",
-    // Short product description shown to the customer.
-    description: "A distinctive twelve-string with rich, chiming tone.",
-    // Product price stored as a display string.
-    price: "$2,899",
-    // Relative path to this product's image file.
-    image: "assets/images/rickenbacker-360-12.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 144,
-    // Brand slug used by filters and brand grouping.
-    brand: "rickenbacker",
-    // Human-readable brand name shown on the website.
-    brandName: "Rickenbacker",
-    // Full product name displayed on the product card and details page.
-    name: "Rickenbacker 660",
-    // Short product description shown to the customer.
-    description: "A compact classic with a bright, articulate voice.",
-    // Product price stored as a display string.
-    price: "$2,499",
-    // Relative path to this product's image file.
-    image: "assets/images/rickenbacker-660.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "electric",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 145,
-    // Brand slug used by filters and brand grouping.
-    brand: "martin",
-    // Human-readable brand name shown on the website.
-    brandName: "Martin",
-    // Full product name displayed on the product card and details page.
-    name: "Martin D-28",
-    // Short product description shown to the customer.
-    description: "Iconic dreadnought tone with rich projection.",
-    // Product price stored as a display string.
-    price: "$3,199",
-    // Relative path to this product's image file.
-    image: "assets/images/products/martin-1.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 146,
-    // Brand slug used by filters and brand grouping.
-    brand: "martin",
-    // Human-readable brand name shown on the website.
-    brandName: "Martin",
-    // Full product name displayed on the product card and details page.
-    name: "Martin D-18",
-    // Short product description shown to the customer.
-    description: "A balanced acoustic voice with a classic feel.",
-    // Product price stored as a display string.
-    price: "$2,799",
-    // Relative path to this product's image file.
-    image: "assets/images/products/martin-2.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 7,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 147,
-    // Brand slug used by filters and brand grouping.
-    brand: "martin",
-    // Human-readable brand name shown on the website.
-    brandName: "Martin",
-    // Full product name displayed on the product card and details page.
-    name: "Martin 000-15M",
-    // Short product description shown to the customer.
-    description: "Warm mahogany tone in a comfortable 000 body.",
-    // Product price stored as a display string.
-    price: "$1,699",
-    // Relative path to this product's image file.
-    image: "assets/images/products/martin-3.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 148,
-    // Brand slug used by filters and brand grouping.
-    brand: "martin",
-    // Human-readable brand name shown on the website.
-    brandName: "Martin",
-    // Full product name displayed on the product card and details page.
-    name: "Martin 000-18",
-    // Short product description shown to the customer.
-    description: "Clear, articulate tone with a responsive feel.",
-    // Product price stored as a display string.
-    price: "$2,799",
-    // Relative path to this product's image file.
-    image: "assets/images/products/martin-4.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 6,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 149,
-    // Brand slug used by filters and brand grouping.
-    brand: "martin",
-    // Human-readable brand name shown on the website.
-    brandName: "Martin",
-    // Full product name displayed on the product card and details page.
-    name: "Martin D-10E",
-    // Short product description shown to the customer.
-    description: "A versatile solid-wood acoustic-electric guitar.",
-    // Product price stored as a display string.
-    price: "$999",
-    // Relative path to this product's image file.
-    image: "assets/images/products/martin-5.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 150,
-    // Brand slug used by filters and brand grouping.
-    brand: "martin",
-    // Human-readable brand name shown on the website.
-    brandName: "Martin",
-    // Full product name displayed on the product card and details page.
-    name: "Martin 000-X2E",
-    // Short product description shown to the customer.
-    description: "Comfortable body with a versatile acoustic-electric voice.",
-    // Product price stored as a display string.
-    price: "$699",
-    // Relative path to this product's image file.
-    image: "assets/images/products/martin-6.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 151,
-    // Brand slug used by filters and brand grouping.
-    brand: "martin",
-    // Human-readable brand name shown on the website.
-    brandName: "Martin",
-    // Full product name displayed on the product card and details page.
-    name: "Martin 000C Jr-10E",
-    // Short product description shown to the customer.
-    description: "Compact acoustic-electric design for easy playability.",
-    // Product price stored as a display string.
-    price: "$599",
-    // Relative path to this product's image file.
-    image: "assets/images/products/martin-7.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 152,
-    // Brand slug used by filters and brand grouping.
-    brand: "martin",
-    // Human-readable brand name shown on the website.
-    brandName: "Martin",
-    // Full product name displayed on the product card and details page.
-    name: "Martin LX1 Little Martin",
-    // Short product description shown to the customer.
-    description: "Compact travel guitar with a surprisingly full sound.",
-    // Product price stored as a display string.
-    price: "$399",
-    // Relative path to this product's image file.
-    image: "assets/images/products/martin-8.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 8,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 153,
+    id: 57,
     // Brand slug used by filters and brand grouping.
     brand: "taylor",
     // Human-readable brand name shown on the website.
@@ -3728,7 +1616,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 154,
+    id: 58,
     // Brand slug used by filters and brand grouping.
     brand: "taylor",
     // Human-readable brand name shown on the website.
@@ -3750,7 +1638,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 155,
+    id: 59,
     // Brand slug used by filters and brand grouping.
     brand: "taylor",
     // Human-readable brand name shown on the website.
@@ -3772,7 +1660,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 156,
+    id: 60,
     // Brand slug used by filters and brand grouping.
     brand: "taylor",
     // Human-readable brand name shown on the website.
@@ -3794,7 +1682,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 157,
+    id: 61,
     // Brand slug used by filters and brand grouping.
     brand: "taylor",
     // Human-readable brand name shown on the website.
@@ -3816,7 +1704,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 158,
+    id: 62,
     // Brand slug used by filters and brand grouping.
     brand: "taylor",
     // Human-readable brand name shown on the website.
@@ -3838,7 +1726,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 159,
+    id: 63,
     // Brand slug used by filters and brand grouping.
     brand: "taylor",
     // Human-readable brand name shown on the website.
@@ -3860,7 +1748,7 @@ const guitarProducts = [
   },
   {
     // Unique numeric identifier used to find this product.
-    id: 160,
+    id: 64,
     // Brand slug used by filters and brand grouping.
     brand: "taylor",
     // Human-readable brand name shown on the website.
@@ -3880,1414 +1768,6 @@ const guitarProducts = [
     // Number of units currently available in inventory.
     quantity: 8,
   },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 161,
-    // Brand slug used by filters and brand grouping.
-    brand: "takamine",
-    // Human-readable brand name shown on the website.
-    brandName: "Takamine",
-    // Full product name displayed on the product card and details page.
-    name: "Takamine GD20",
-    // Short product description shown to the customer.
-    description: "Dreadnought body with a warm cedar-top voice.",
-    // Product price stored as a display string.
-    price: "$399",
-    // Relative path to this product's image file.
-    image: "assets/images/products/takamine-1.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 162,
-    // Brand slug used by filters and brand grouping.
-    brand: "takamine",
-    // Human-readable brand name shown on the website.
-    brandName: "Takamine",
-    // Full product name displayed on the product card and details page.
-    name: "Takamine GD30CE",
-    // Short product description shown to the customer.
-    description: "Cutaway acoustic-electric built for live performance.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/takamine-2.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 7,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 163,
-    // Brand slug used by filters and brand grouping.
-    brand: "takamine",
-    // Human-readable brand name shown on the website.
-    brandName: "Takamine",
-    // Full product name displayed on the product card and details page.
-    name: "Takamine GN93CE",
-    // Short product description shown to the customer.
-    description: "NEX body with a balanced acoustic-electric tone.",
-    // Product price stored as a display string.
-    price: "$799",
-    // Relative path to this product's image file.
-    image: "assets/images/products/takamine-3.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 164,
-    // Brand slug used by filters and brand grouping.
-    brand: "takamine",
-    // Human-readable brand name shown on the website.
-    brandName: "Takamine",
-    // Full product name displayed on the product card and details page.
-    name: "Takamine EF341SC",
-    // Short product description shown to the customer.
-    description: "Stage-ready acoustic-electric with a rich, focused sound.",
-    // Product price stored as a display string.
-    price: "$1,299",
-    // Relative path to this product's image file.
-    image: "assets/images/products/takamine-4.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 6,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 165,
-    // Brand slug used by filters and brand grouping.
-    brand: "takamine",
-    // Human-readable brand name shown on the website.
-    brandName: "Takamine",
-    // Full product name displayed on the product card and details page.
-    name: "Takamine P3DC",
-    // Short product description shown to the customer.
-    description: "Solid-wood dreadnought with detailed projection.",
-    // Product price stored as a display string.
-    price: "$1,499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/takamine-5.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 166,
-    // Brand slug used by filters and brand grouping.
-    brand: "takamine",
-    // Human-readable brand name shown on the website.
-    brandName: "Takamine",
-    // Full product name displayed on the product card and details page.
-    name: "Takamine GN11MCE",
-    // Short product description shown to the customer.
-    description: "Comfortable NEX body with onboard electronics.",
-    // Product price stored as a display string.
-    price: "$299",
-    // Relative path to this product's image file.
-    image: "assets/images/products/takamine-6.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 167,
-    // Brand slug used by filters and brand grouping.
-    brand: "takamine",
-    // Human-readable brand name shown on the website.
-    brandName: "Takamine",
-    // Full product name displayed on the product card and details page.
-    name: "Takamine GD51",
-    // Short product description shown to the customer.
-    description: "Classic dreadnought with a full-bodied voice.",
-    // Product price stored as a display string.
-    price: "$599",
-    // Relative path to this product's image file.
-    image: "assets/images/products/takamine-7.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 168,
-    // Brand slug used by filters and brand grouping.
-    brand: "takamine",
-    // Human-readable brand name shown on the website.
-    brandName: "Takamine",
-    // Full product name displayed on the product card and details page.
-    name: "Takamine GC5",
-    // Short product description shown to the customer.
-    description: "Classical guitar with a warm nylon-string response.",
-    // Product price stored as a display string.
-    price: "$399",
-    // Relative path to this product's image file.
-    image: "assets/images/products/takamine-8.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 8,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 169,
-    // Brand slug used by filters and brand grouping.
-    brand: "alvarez",
-    // Human-readable brand name shown on the website.
-    brandName: "Alvarez",
-    // Full product name displayed on the product card and details page.
-    name: "Alvarez AD60",
-    // Short product description shown to the customer.
-    description: "Dreadnought acoustic with a balanced, resonant voice.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/alvarez-1.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 170,
-    // Brand slug used by filters and brand grouping.
-    brand: "alvarez",
-    // Human-readable brand name shown on the website.
-    brandName: "Alvarez",
-    // Full product name displayed on the product card and details page.
-    name: "Alvarez AF60",
-    // Short product description shown to the customer.
-    description: "Folk-style body with clear mids and comfortable feel.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/alvarez-2.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 7,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 171,
-    // Brand slug used by filters and brand grouping.
-    brand: "alvarez",
-    // Human-readable brand name shown on the website.
-    brandName: "Alvarez",
-    // Full product name displayed on the product card and details page.
-    name: "Alvarez AG60",
-    // Short product description shown to the customer.
-    description: "Grand Auditorium body for versatile playing.",
-    // Product price stored as a display string.
-    price: "$549",
-    // Relative path to this product's image file.
-    image: "assets/images/products/alvarez-3.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 172,
-    // Brand slug used by filters and brand grouping.
-    brand: "alvarez",
-    // Human-readable brand name shown on the website.
-    brandName: "Alvarez",
-    // Full product name displayed on the product card and details page.
-    name: "Alvarez MD60BG",
-    // Short product description shown to the customer.
-    description: "Bluegrass-ready dreadnought with strong projection.",
-    // Product price stored as a display string.
-    price: "$699",
-    // Relative path to this product's image file.
-    image: "assets/images/products/alvarez-4.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 6,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 173,
-    // Brand slug used by filters and brand grouping.
-    brand: "alvarez",
-    // Human-readable brand name shown on the website.
-    brandName: "Alvarez",
-    // Full product name displayed on the product card and details page.
-    name: "Alvarez Artist Series AF30",
-    // Short product description shown to the customer.
-    description: "Compact folk body with a warm acoustic sound.",
-    // Product price stored as a display string.
-    price: "$299",
-    // Relative path to this product's image file.
-    image: "assets/images/products/alvarez-5.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 174,
-    // Brand slug used by filters and brand grouping.
-    brand: "alvarez",
-    // Human-readable brand name shown on the website.
-    brandName: "Alvarez",
-    // Full product name displayed on the product card and details page.
-    name: "Alvarez MFA66CESHB",
-    // Short product description shown to the customer.
-    description: "Acoustic-electric guitar with a comfortable cutaway body.",
-    // Product price stored as a display string.
-    price: "$899",
-    // Relative path to this product's image file.
-    image: "assets/images/products/alvarez-6.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 175,
-    // Brand slug used by filters and brand grouping.
-    brand: "alvarez",
-    // Human-readable brand name shown on the website.
-    brandName: "Alvarez",
-    // Full product name displayed on the product card and details page.
-    name: "Alvarez Masterworks MD70",
-    // Short product description shown to the customer.
-    description: "Solid-wood dreadnought with rich tonal detail.",
-    // Product price stored as a display string.
-    price: "$1,099",
-    // Relative path to this product's image file.
-    image: "assets/images/products/alvarez-7.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 176,
-    // Brand slug used by filters and brand grouping.
-    brand: "alvarez",
-    // Human-readable brand name shown on the website.
-    brandName: "Alvarez",
-    // Full product name displayed on the product card and details page.
-    name: "Alvarez AP70E",
-    // Short product description shown to the customer.
-    description: "Parlor acoustic-electric with a focused, intimate voice.",
-    // Product price stored as a display string.
-    price: "$699",
-    // Relative path to this product's image file.
-    image: "assets/images/products/alvarez-8.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 8,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 177,
-    // Brand slug used by filters and brand grouping.
-    brand: "guild",
-    // Human-readable brand name shown on the website.
-    brandName: "Guild",
-    // Full product name displayed on the product card and details page.
-    name: "Guild D-20",
-    // Short product description shown to the customer.
-    description: "Solid mahogany dreadnought with a warm, woody voice.",
-    // Product price stored as a display string.
-    price: "$1,299",
-    // Relative path to this product's image file.
-    image: "assets/images/products/guild-1.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 178,
-    // Brand slug used by filters and brand grouping.
-    brand: "guild",
-    // Human-readable brand name shown on the website.
-    brandName: "Guild",
-    // Full product name displayed on the product card and details page.
-    name: "Guild D-40 Traditional",
-    // Short product description shown to the customer.
-    description: "Classic dreadnought projection and rich low end.",
-    // Product price stored as a display string.
-    price: "$2,199",
-    // Relative path to this product's image file.
-    image: "assets/images/products/guild-2.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 7,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 179,
-    // Brand slug used by filters and brand grouping.
-    brand: "guild",
-    // Human-readable brand name shown on the website.
-    brandName: "Guild",
-    // Full product name displayed on the product card and details page.
-    name: "Guild OM-240E",
-    // Short product description shown to the customer.
-    description: "Orchestra body acoustic-electric with balanced response.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/guild-3.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 180,
-    // Brand slug used by filters and brand grouping.
-    brand: "guild",
-    // Human-readable brand name shown on the website.
-    brandName: "Guild",
-    // Full product name displayed on the product card and details page.
-    name: "Guild M-240E Troubadour",
-    // Short product description shown to the customer.
-    description: "Compact mahogany guitar with a warm, direct sound.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/guild-4.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 6,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 181,
-    // Brand slug used by filters and brand grouping.
-    brand: "guild",
-    // Human-readable brand name shown on the website.
-    brandName: "Guild",
-    // Full product name displayed on the product card and details page.
-    name: "Guild F-55E",
-    // Short product description shown to the customer.
-    description: "Jumbo acoustic-electric with powerful projection.",
-    // Product price stored as a display string.
-    price: "$3,499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/guild-5.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 182,
-    // Brand slug used by filters and brand grouping.
-    brand: "guild",
-    // Human-readable brand name shown on the website.
-    brandName: "Guild",
-    // Full product name displayed on the product card and details page.
-    name: "Guild D-260E Deluxe",
-    // Short product description shown to the customer.
-    description: "Dreadnought acoustic-electric with a full-bodied tone.",
-    // Product price stored as a display string.
-    price: "$899",
-    // Relative path to this product's image file.
-    image: "assets/images/products/guild-6.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 183,
-    // Brand slug used by filters and brand grouping.
-    brand: "guild",
-    // Human-readable brand name shown on the website.
-    brandName: "Guild",
-    // Full product name displayed on the product card and details page.
-    name: "Guild F-512",
-    // Short product description shown to the customer.
-    description: "Twelve-string jumbo with shimmering acoustic texture.",
-    // Product price stored as a display string.
-    price: "$4,499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/guild-7.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 184,
-    // Brand slug used by filters and brand grouping.
-    brand: "guild",
-    // Human-readable brand name shown on the website.
-    brandName: "Guild",
-    // Full product name displayed on the product card and details page.
-    name: "Guild Jumbo Junior",
-    // Short product description shown to the customer.
-    description: "Compact jumbo design with a surprisingly big sound.",
-    // Product price stored as a display string.
-    price: "$399",
-    // Relative path to this product's image file.
-    image: "assets/images/products/guild-8.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "acoustic",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 8,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 185,
-    // Brand slug used by filters and brand grouping.
-    brand: "sire",
-    // Human-readable brand name shown on the website.
-    brandName: "Sire",
-    // Full product name displayed on the product card and details page.
-    name: "Sire Marcus Miller V3 4-String",
-    // Short product description shown to the customer.
-    description: "Versatile active bass with a comfortable modern neck.",
-    // Product price stored as a display string.
-    price: "$399",
-    // Relative path to this product's image file.
-    image: "assets/images/products/sire-1.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 186,
-    // Brand slug used by filters and brand grouping.
-    brand: "sire",
-    // Human-readable brand name shown on the website.
-    brandName: "Sire",
-    // Full product name displayed on the product card and details page.
-    name: "Sire Marcus Miller V5 4-String",
-    // Short product description shown to the customer.
-    description: "Vintage-inspired passive bass with a clear, punchy voice.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/sire-2.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 7,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 187,
-    // Brand slug used by filters and brand grouping.
-    brand: "sire",
-    // Human-readable brand name shown on the website.
-    brandName: "Sire",
-    // Full product name displayed on the product card and details page.
-    name: "Sire Marcus Miller V7 5-String",
-    // Short product description shown to the customer.
-    description: "Five-string bass with flexible tonal controls.",
-    // Product price stored as a display string.
-    price: "$699",
-    // Relative path to this product's image file.
-    image: "assets/images/products/sire-3.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 188,
-    // Brand slug used by filters and brand grouping.
-    brand: "sire",
-    // Human-readable brand name shown on the website.
-    brandName: "Sire",
-    // Full product name displayed on the product card and details page.
-    name: "Sire Marcus Miller P5",
-    // Short product description shown to the customer.
-    description: "Precision-style bass with a focused, powerful tone.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/sire-4.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 6,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 189,
-    // Brand slug used by filters and brand grouping.
-    brand: "sire",
-    // Human-readable brand name shown on the website.
-    brandName: "Sire",
-    // Full product name displayed on the product card and details page.
-    name: "Sire Marcus Miller M7 5-String",
-    // Short product description shown to the customer.
-    description: "Modern multi-voice bass for a wide range of styles.",
-    // Product price stored as a display string.
-    price: "$799",
-    // Relative path to this product's image file.
-    image: "assets/images/products/sire-5.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 190,
-    // Brand slug used by filters and brand grouping.
-    brand: "sire",
-    // Human-readable brand name shown on the website.
-    brandName: "Sire",
-    // Full product name displayed on the product card and details page.
-    name: "Sire Marcus Miller U5",
-    // Short product description shown to the customer.
-    description: "Short-scale bass with a compact, comfortable feel.",
-    // Product price stored as a display string.
-    price: "$399",
-    // Relative path to this product's image file.
-    image: "assets/images/products/sire-6.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 191,
-    // Brand slug used by filters and brand grouping.
-    brand: "sire",
-    // Human-readable brand name shown on the website.
-    brandName: "Sire",
-    // Full product name displayed on the product card and details page.
-    name: "Sire Larry Carlton D5",
-    // Short product description shown to the customer.
-    description: "Classic-style bass with a balanced, familiar response.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/sire-7.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 192,
-    // Brand slug used by filters and brand grouping.
-    brand: "sire",
-    // Human-readable brand name shown on the website.
-    brandName: "Sire",
-    // Full product name displayed on the product card and details page.
-    name: "Sire Marcus Miller V8 4-String",
-    // Short product description shown to the customer.
-    description: "Premium active bass with detailed tonal shaping.",
-    // Product price stored as a display string.
-    price: "$899",
-    // Relative path to this product's image file.
-    image: "assets/images/products/sire-8.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 8,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 193,
-    // Brand slug used by filters and brand grouping.
-    brand: "warwick",
-    // Human-readable brand name shown on the website.
-    brandName: "Warwick",
-    // Full product name displayed on the product card and details page.
-    name: "Warwick RockBass Corvette Basic 4",
-    // Short product description shown to the customer.
-    description: "Ergonomic bass with a punchy, defined midrange.",
-    // Product price stored as a display string.
-    price: "$899",
-    // Relative path to this product's image file.
-    image: "assets/images/products/warwick-1.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 194,
-    // Brand slug used by filters and brand grouping.
-    brand: "warwick",
-    // Human-readable brand name shown on the website.
-    brandName: "Warwick",
-    // Full product name displayed on the product card and details page.
-    name: "Warwick RockBass Corvette Basic 5",
-    // Short product description shown to the customer.
-    description: "Five-string version with extended low-end range.",
-    // Product price stored as a display string.
-    price: "$999",
-    // Relative path to this product's image file.
-    image: "assets/images/products/warwick-2.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 7,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 195,
-    // Brand slug used by filters and brand grouping.
-    brand: "warwick",
-    // Human-readable brand name shown on the website.
-    brandName: "Warwick",
-    // Full product name displayed on the product card and details page.
-    name: "Warwick RockBass Streamer LX 4",
-    // Short product description shown to the customer.
-    description: "Comfortable double-cut body with a versatile voice.",
-    // Product price stored as a display string.
-    price: "$1,099",
-    // Relative path to this product's image file.
-    image: "assets/images/products/warwick-3.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 196,
-    // Brand slug used by filters and brand grouping.
-    brand: "warwick",
-    // Human-readable brand name shown on the website.
-    brandName: "Warwick",
-    // Full product name displayed on the product card and details page.
-    name: "Warwick RockBass Streamer LX 5",
-    // Short product description shown to the customer.
-    description: "Five-string Streamer with a powerful, balanced response.",
-    // Product price stored as a display string.
-    price: "$1,199",
-    // Relative path to this product's image file.
-    image: "assets/images/products/warwick-4.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 6,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 197,
-    // Brand slug used by filters and brand grouping.
-    brand: "warwick",
-    // Human-readable brand name shown on the website.
-    brandName: "Warwick",
-    // Full product name displayed on the product card and details page.
-    name: "Warwick Thumb BO 4",
-    // Short product description shown to the customer.
-    description: "Distinctive body shape and focused, articulate tone.",
-    // Product price stored as a display string.
-    price: "$2,499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/warwick-5.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 198,
-    // Brand slug used by filters and brand grouping.
-    brand: "warwick",
-    // Human-readable brand name shown on the website.
-    brandName: "Warwick",
-    // Full product name displayed on the product card and details page.
-    name: "Warwick German Pro Series Corvette $$ 4",
-    // Short product description shown to the customer.
-    description: "Dual-humbucker bass with broad tonal flexibility.",
-    // Product price stored as a display string.
-    price: "$2,199",
-    // Relative path to this product's image file.
-    image: "assets/images/products/warwick-6.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 199,
-    // Brand slug used by filters and brand grouping.
-    brand: "warwick",
-    // Human-readable brand name shown on the website.
-    brandName: "Warwick",
-    // Full product name displayed on the product card and details page.
-    name: "Warwick Streamer Stage I 4",
-    // Short product description shown to the customer.
-    description: "Premium bass with detailed dynamics and sustain.",
-    // Product price stored as a display string.
-    price: "$4,499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/warwick-7.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 200,
-    // Brand slug used by filters and brand grouping.
-    brand: "warwick",
-    // Human-readable brand name shown on the website.
-    brandName: "Warwick",
-    // Full product name displayed on the product card and details page.
-    name: "Warwick RockBass Alien Standard",
-    // Short product description shown to the customer.
-    description: "Acoustic bass with a warm, resonant unplugged voice.",
-    // Product price stored as a display string.
-    price: "$799",
-    // Relative path to this product's image file.
-    image: "assets/images/products/warwick-8.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 8,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 201,
-    // Brand slug used by filters and brand grouping.
-    brand: "dingwall",
-    // Human-readable brand name shown on the website.
-    brandName: "Dingwall",
-    // Full product name displayed on the product card and details page.
-    name: "Dingwall Combustion 4",
-    // Short product description shown to the customer.
-    description: "Multi-scale bass with clear articulation and tight lows.",
-    // Product price stored as a display string.
-    price: "$2,699",
-    // Relative path to this product's image file.
-    image: "assets/images/products/dingwall-1.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 202,
-    // Brand slug used by filters and brand grouping.
-    brand: "dingwall",
-    // Human-readable brand name shown on the website.
-    brandName: "Dingwall",
-    // Full product name displayed on the product card and details page.
-    name: "Dingwall Combustion 5",
-    // Short product description shown to the customer.
-    description: "Five-string multi-scale bass with extended range.",
-    // Product price stored as a display string.
-    price: "$2,899",
-    // Relative path to this product's image file.
-    image: "assets/images/products/dingwall-2.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 7,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 203,
-    // Brand slug used by filters and brand grouping.
-    brand: "dingwall",
-    // Human-readable brand name shown on the website.
-    brandName: "Dingwall",
-    // Full product name displayed on the product card and details page.
-    name: "Dingwall NG-2 4",
-    // Short product description shown to the customer.
-    description: "Modern bass with powerful tone and ergonomic design.",
-    // Product price stored as a display string.
-    price: "$2,499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/dingwall-3.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 204,
-    // Brand slug used by filters and brand grouping.
-    brand: "dingwall",
-    // Human-readable brand name shown on the website.
-    brandName: "Dingwall",
-    // Full product name displayed on the product card and details page.
-    name: "Dingwall NG-2 5",
-    // Short product description shown to the customer.
-    description: "Five-string signature model with focused low B response.",
-    // Product price stored as a display string.
-    price: "$2,699",
-    // Relative path to this product's image file.
-    image: "assets/images/products/dingwall-4.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 6,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 205,
-    // Brand slug used by filters and brand grouping.
-    brand: "dingwall",
-    // Human-readable brand name shown on the website.
-    brandName: "Dingwall",
-    // Full product name displayed on the product card and details page.
-    name: "Dingwall D-Roc 4",
-    // Short product description shown to the customer.
-    description: "Compact modern bass with a punchy, defined voice.",
-    // Product price stored as a display string.
-    price: "$2,799",
-    // Relative path to this product's image file.
-    image: "assets/images/products/dingwall-5.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 206,
-    // Brand slug used by filters and brand grouping.
-    brand: "dingwall",
-    // Human-readable brand name shown on the website.
-    brandName: "Dingwall",
-    // Full product name displayed on the product card and details page.
-    name: "Dingwall D-Roc 5",
-    // Short product description shown to the customer.
-    description: "Five-string D-Roc with extended low-end range.",
-    // Product price stored as a display string.
-    price: "$2,999",
-    // Relative path to this product's image file.
-    image: "assets/images/products/dingwall-6.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 207,
-    // Brand slug used by filters and brand grouping.
-    brand: "dingwall",
-    // Human-readable brand name shown on the website.
-    brandName: "Dingwall",
-    // Full product name displayed on the product card and details page.
-    name: "Dingwall Afterburner I 5",
-    // Short product description shown to the customer.
-    description: "Premium multi-scale bass with detailed tonal response.",
-    // Product price stored as a display string.
-    price: "$4,999",
-    // Relative path to this product's image file.
-    image: "assets/images/products/dingwall-7.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 208,
-    // Brand slug used by filters and brand grouping.
-    brand: "dingwall",
-    // Human-readable brand name shown on the website.
-    brandName: "Dingwall",
-    // Full product name displayed on the product card and details page.
-    name: "Dingwall Super P 4",
-    // Short product description shown to the customer.
-    description: "Modern P-style bass with a powerful, clear voice.",
-    // Product price stored as a display string.
-    price: "$2,899",
-    // Relative path to this product's image file.
-    image: "assets/images/products/dingwall-8.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 8,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 209,
-    // Brand slug used by filters and brand grouping.
-    brand: "lakland",
-    // Human-readable brand name shown on the website.
-    brandName: "Lakland",
-    // Full product name displayed on the product card and details page.
-    name: "Lakland Skyline 44-64 Custom",
-    // Short product description shown to the customer.
-    description: "Classic passive bass with articulate vintage character.",
-    // Product price stored as a display string.
-    price: "$1,799",
-    // Relative path to this product's image file.
-    image: "assets/images/products/lakland-1.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 210,
-    // Brand slug used by filters and brand grouping.
-    brand: "lakland",
-    // Human-readable brand name shown on the website.
-    brandName: "Lakland",
-    // Full product name displayed on the product card and details page.
-    name: "Lakland Skyline 44-60",
-    // Short product description shown to the customer.
-    description: "J-style bass with a balanced, expressive sound.",
-    // Product price stored as a display string.
-    price: "$1,699",
-    // Relative path to this product's image file.
-    image: "assets/images/products/lakland-2.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 7,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 211,
-    // Brand slug used by filters and brand grouping.
-    brand: "lakland",
-    // Human-readable brand name shown on the website.
-    brandName: "Lakland",
-    // Full product name displayed on the product card and details page.
-    name: "Lakland Skyline 55-02 5-String",
-    // Short product description shown to the customer.
-    description: "Versatile five-string bass with active electronics.",
-    // Product price stored as a display string.
-    price: "$2,199",
-    // Relative path to this product's image file.
-    image: "assets/images/products/lakland-3.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 212,
-    // Brand slug used by filters and brand grouping.
-    brand: "lakland",
-    // Human-readable brand name shown on the website.
-    brandName: "Lakland",
-    // Full product name displayed on the product card and details page.
-    name: "Lakland Skyline 44-02",
-    // Short product description shown to the customer.
-    description: "Modern bass with flexible pickup combinations.",
-    // Product price stored as a display string.
-    price: "$1,999",
-    // Relative path to this product's image file.
-    image: "assets/images/products/lakland-4.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 6,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 213,
-    // Brand slug used by filters and brand grouping.
-    brand: "lakland",
-    // Human-readable brand name shown on the website.
-    brandName: "Lakland",
-    // Full product name displayed on the product card and details page.
-    name: "Lakland USA 44-64",
-    // Short product description shown to the customer.
-    description: "Premium vintage-inspired bass with refined construction.",
-    // Product price stored as a display string.
-    price: "$4,499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/lakland-5.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 214,
-    // Brand slug used by filters and brand grouping.
-    brand: "lakland",
-    // Human-readable brand name shown on the website.
-    brandName: "Lakland",
-    // Full product name displayed on the product card and details page.
-    name: "Lakland Skyline 44-AJ",
-    // Short product description shown to the customer.
-    description: "Jazz-style bass with clear attack and comfortable feel.",
-    // Product price stored as a display string.
-    price: "$1,899",
-    // Relative path to this product's image file.
-    image: "assets/images/products/lakland-6.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 215,
-    // Brand slug used by filters and brand grouping.
-    brand: "lakland",
-    // Human-readable brand name shown on the website.
-    brandName: "Lakland",
-    // Full product name displayed on the product card and details page.
-    name: "Lakland Skyline 55-60",
-    // Short product description shown to the customer.
-    description: "Five-string J-style bass with extended range.",
-    // Product price stored as a display string.
-    price: "$1,899",
-    // Relative path to this product's image file.
-    image: "assets/images/products/lakland-7.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 216,
-    // Brand slug used by filters and brand grouping.
-    brand: "lakland",
-    // Human-readable brand name shown on the website.
-    brandName: "Lakland",
-    // Full product name displayed on the product card and details page.
-    name: "Lakland Hollowbody 30th Anniversary",
-    // Short product description shown to the customer.
-    description: "Distinctive semi-hollow bass with a warm, woody voice.",
-    // Product price stored as a display string.
-    price: "$3,499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/lakland-8.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 8,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 217,
-    // Brand slug used by filters and brand grouping.
-    brand: "spector",
-    // Human-readable brand name shown on the website.
-    brandName: "Spector",
-    // Full product name displayed on the product card and details page.
-    name: "Spector Euro4 LX",
-    // Short product description shown to the customer.
-    description: "Ergonomic bass with a rich, powerful low end.",
-    // Product price stored as a display string.
-    price: "$2,999",
-    // Relative path to this product's image file.
-    image: "assets/images/products/spector-1.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 5,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 218,
-    // Brand slug used by filters and brand grouping.
-    brand: "spector",
-    // Human-readable brand name shown on the website.
-    brandName: "Spector",
-    // Full product name displayed on the product card and details page.
-    name: "Spector Euro5 LX",
-    // Short product description shown to the customer.
-    description: "Five-string bass with articulate low-B response.",
-    // Product price stored as a display string.
-    price: "$3,299",
-    // Relative path to this product's image file.
-    image: "assets/images/products/spector-2.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 7,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 219,
-    // Brand slug used by filters and brand grouping.
-    brand: "spector",
-    // Human-readable brand name shown on the website.
-    brandName: "Spector",
-    // Full product name displayed on the product card and details page.
-    name: "Spector Legend 4 Standard",
-    // Short product description shown to the customer.
-    description: "Accessible bass with a balanced, modern voice.",
-    // Product price stored as a display string.
-    price: "$699",
-    // Relative path to this product's image file.
-    image: "assets/images/products/spector-3.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 2,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 220,
-    // Brand slug used by filters and brand grouping.
-    brand: "spector",
-    // Human-readable brand name shown on the website.
-    brandName: "Spector",
-    // Full product name displayed on the product card and details page.
-    name: "Spector Legend 5 Standard",
-    // Short product description shown to the customer.
-    description: "Five-string model with comfortable playability.",
-    // Product price stored as a display string.
-    price: "$799",
-    // Relative path to this product's image file.
-    image: "assets/images/products/spector-4.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 6,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 221,
-    // Brand slug used by filters and brand grouping.
-    brand: "spector",
-    // Human-readable brand name shown on the website.
-    brandName: "Spector",
-    // Full product name displayed on the product card and details page.
-    name: "Spector NS Pulse II 4",
-    // Short product description shown to the customer.
-    description: "Modern bass with active electronics and clear attack.",
-    // Product price stored as a display string.
-    price: "$1,399",
-    // Relative path to this product's image file.
-    image: "assets/images/products/spector-5.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "out-of-stock",
-    // Number of units currently available in inventory.
-    quantity: 0,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 222,
-    // Brand slug used by filters and brand grouping.
-    brand: "spector",
-    // Human-readable brand name shown on the website.
-    brandName: "Spector",
-    // Full product name displayed on the product card and details page.
-    name: "Spector NS Pulse II 5",
-    // Short product description shown to the customer.
-    description: "Five-string bass with versatile modern tone.",
-    // Product price stored as a display string.
-    price: "$1,599",
-    // Relative path to this product's image file.
-    image: "assets/images/products/spector-6.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "low-stock",
-    // Number of units currently available in inventory.
-    quantity: 1,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 223,
-    // Brand slug used by filters and brand grouping.
-    brand: "spector",
-    // Human-readable brand name shown on the website.
-    brandName: "Spector",
-    // Full product name displayed on the product card and details page.
-    name: "Spector Performer 4",
-    // Short product description shown to the customer.
-    description: "Straightforward bass with a focused, punchy sound.",
-    // Product price stored as a display string.
-    price: "$499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/spector-7.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 3,
-  },
-  {
-    // Unique numeric identifier used to find this product.
-    id: 224,
-    // Brand slug used by filters and brand grouping.
-    brand: "spector",
-    // Human-readable brand name shown on the website.
-    brandName: "Spector",
-    // Full product name displayed on the product card and details page.
-    name: "Spector Euro RST 4",
-    // Short product description shown to the customer.
-    description: "Premium bass with detailed response and sustain.",
-    // Product price stored as a display string.
-    price: "$3,499",
-    // Relative path to this product's image file.
-    image: "assets/images/products/spector-8.jpg",
-    // Guitar category: electric, acoustic, or bass.
-    type: "bass",
-    // Availability status used by the stock label and filters.
-    stock: "in-stock",
-    // Number of units currently available in inventory.
-    quantity: 8,
-  },
 ];
 
 const guitarBrands = [
@@ -5297,12 +1777,6 @@ const guitarBrands = [
     slug: "fender",
     // Brand name displayed to customers.
     name: "Fender",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "squier",
-    // Brand name displayed to customers.
-    name: "Squier",
   },
   {
     // URL/filter-friendly identifier for this guitar brand.
@@ -5336,129 +1810,15 @@ const guitarBrands = [
   },
   {
     // URL/filter-friendly identifier for this guitar brand.
-    slug: "esp",
-    // Brand name displayed to customers.
-    name: "ESP",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "jackson",
-    // Brand name displayed to customers.
-    name: "Jackson",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
     slug: "gretsch",
     // Brand name displayed to customers.
     name: "Gretsch",
   },
   {
     // URL/filter-friendly identifier for this guitar brand.
-    slug: "music-man",
-    // Brand name displayed to customers.
-    name: "Music Man",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "schecter",
-    // Brand name displayed to customers.
-    name: "Schecter",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "cort",
-    // Brand name displayed to customers.
-    name: "Cort",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "charvel",
-    // Brand name displayed to customers.
-    name: "Charvel",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "reverend",
-    // Brand name displayed to customers.
-    name: "Reverend",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "kramer",
-    // Brand name displayed to customers.
-    name: "Kramer",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "solar-guitars",
-    // Brand name displayed to customers.
-    name: "Solar Guitars",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "rickenbacker",
-    // Brand name displayed to customers.
-    name: "Rickenbacker",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "martin",
-    // Brand name displayed to customers.
-    name: "Martin",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
     slug: "taylor",
     // Brand name displayed to customers.
     name: "Taylor",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "takamine",
-    // Brand name displayed to customers.
-    name: "Takamine",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "alvarez",
-    // Brand name displayed to customers.
-    name: "Alvarez",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "guild",
-    // Brand name displayed to customers.
-    name: "Guild",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "sire",
-    // Brand name displayed to customers.
-    name: "Sire",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "warwick",
-    // Brand name displayed to customers.
-    name: "Warwick",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "dingwall",
-    // Brand name displayed to customers.
-    name: "Dingwall",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "lakland",
-    // Brand name displayed to customers.
-    name: "Lakland",
-  },
-  {
-    // URL/filter-friendly identifier for this guitar brand.
-    slug: "spector",
-    // Brand name displayed to customers.
-    name: "Spector",
   },
 ];
 
