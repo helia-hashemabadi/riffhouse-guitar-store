@@ -1,6 +1,6 @@
 # RIFFHOUSE — Guitar Store
 
-RIFFHOUSE is a responsive guitar-store front end built with **HTML5, CSS3, and vanilla JavaScript**. It uses a dark, modern visual style with orange accents and the tagline **“Find Your Sound. Play Your Story.”**
+RIFFHOUSE is a responsive guitar-store front end built with **HTML5, CSS3, and vanilla JavaScript**. It features a dark, modern visual style with orange accents and the tagline **“Find Your Sound. Play Your Story.”**
 
 ## Live Demo
 
@@ -12,14 +12,14 @@ RIFFHOUSE is a responsive guitar-store front end built with **HTML5, CSS3, and v
 
 - Hero section with a call-to-action linking to the shop.
 - Guitar category links for electric, acoustic, and bass guitars.
-- Brand showcase with 28 guitar and bass brands.
+- Brand showcase featuring **8 guitar brands**.
 - Horizontally scrollable brand and featured-product sections with arrow controls.
 - Featured product cards with descriptions, prices, stock labels, and product actions.
 - About and contact sections.
 
 ### Shop
 
-- Dedicated product catalogue page.
+- Dedicated product catalogue page featuring **64 products from 8 brands**.
 - Product catalogue grouped by brand.
 - Filters for guitar type, brand, and stock availability.
 - Product count, clear-filters action, and no-results message.
@@ -69,16 +69,17 @@ riffhouse-guitar-store/
     └── images/          # Product, category, hero, and brand images
         ├── main/
         ├── fender/
+        └── ...
 ```
 
 ## Project Status
 
-The front-end currently includes the homepage, product catalogue, product details, and shopping cart pages. Product data and cart behavior are handled on the client side. The cart persists locally through `localStorage`.
+The front end currently includes the homepage, product catalogue, product details, and shopping cart pages. The catalogue contains 64 products across 8 brands. Product data and cart behavior are handled on the client side, and cart contents persist locally through `localStorage`.
 
 ## Planned Improvements
 
 - Refine the shopping cart interface and product-row presentation.
-- Add checkout flow and order confirmation.
+- Add a checkout flow and order confirmation.
 - Build a backend with Django and Django REST Framework.
 - Move product data and inventory management to a database/API.
 - Add user accounts and server-side order persistence.
@@ -89,5 +90,5 @@ The front-end currently includes the homepage, product catalogue, product detail
 **Helia Hashemabadi**
 
 - [GitHub](https://github.com/helia-hashemabadi)
-- [LinkedIn](https://www.linkedin.com/in/helia-hashemabadi/)
+- [LinkedIn](https://www.linkedin.com/in/heliahashemabadi/)
 - Email: heliahashemabadi@gmail.com
