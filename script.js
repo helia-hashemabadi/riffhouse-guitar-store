@@ -1838,6 +1838,14 @@ const stockFilter = document.querySelector("#stock-filter");
 const sortFilter = document.querySelector("#sort-filter");
 // Find the product search input.
 const productSearch = document.querySelector("#product-search");
+// Find the minimum and maximum price range slider controls.
+const minPriceFilter = document.querySelector("#min-price-filter");
+const maxPriceFilter = document.querySelector("#max-price-filter");
+// Find the labels that display the selected minimum and maximum prices.
+const minPriceValue = document.querySelector("#min-price-value");
+const maxPriceValue = document.querySelector("#max-price-value");
+// Find the colored part of the price range track.
+const priceRangeProgress = document.querySelector("#price-range-progress");
 // Find the element that reports how many products are visible.
 const productCount = document.querySelector("#product-count");
 // Find the message shown when no products match the filters.
@@ -2078,6 +2086,10 @@ function filterProducts() {
   const selectedStock = stockFilter.value;
   const selectedSort = sortFilter?.value || "default";
   const searchTerm = productSearch?.value.trim().toLowerCase() || "";
+  const minPrice =
+    minPriceFilter?.value.trim() === "" ? null : Number(minPriceFilter.value);
+  const maxPrice =
+    maxPriceFilter?.value.trim() === "" ? null : Number(maxPriceFilter.value);
 
   // Return true when a product matches every active filter.
   function matchesFilters(product) {
@@ -2085,11 +2097,15 @@ function filterProducts() {
       guitarBrands.find((brand) => brand.slug === product.brand)?.name ||
       product.brand;
     const searchableText = `${product.name} ${brandName}`.toLowerCase();
+    const productPrice =
+      Number(String(product.price).replace(/[$,]/g, "")) || 0;
 
     return (
       (selectedType === "all" || product.type === selectedType) &&
       (selectedBrand === "all" || product.brand === selectedBrand) &&
       (selectedStock === "all" || product.stock === selectedStock) &&
+      (minPrice === null || productPrice >= minPrice) &&
+      (maxPrice === null || productPrice <= maxPrice) &&
       searchableText.includes(searchTerm)
     );
   }
@@ -2205,6 +2221,65 @@ if (shopContainer && typeFilter && brandFilter && stockFilter) {
   // Render all product cards grouped by brand.
   renderShopProducts();
 
+  // Set the slider's upper limit to the highest guitar price.
+  const highestProductPrice = Math.max(
+    ...guitarProducts.map(
+      (product) => Number(String(product.price).replace(/[$,]/g, "")) || 0,
+    ),
+  );
+  if (minPriceFilter && maxPriceFilter) {
+    minPriceFilter.max = highestProductPrice;
+    maxPriceFilter.max = highestProductPrice;
+    minPriceFilter.value = 0;
+    maxPriceFilter.value = highestProductPrice;
+  }
+
+  // Update the price labels and orange track between the two handles.
+  function updatePriceRangeUI() {
+    if (!minPriceFilter || !maxPriceFilter) return;
+
+    const minimum = Number(minPriceFilter.value);
+    const maximum = Number(maxPriceFilter.value);
+    const range = highestProductPrice || 1;
+    const startPercent = (minimum / range) * 100;
+    const endPercent = (maximum / range) * 100;
+
+    if (minPriceValue) {
+      minPriceValue.textContent = `$${minimum.toLocaleString("en-US")}`;
+      minPriceValue.style.left = `${startPercent}%`;
+    }
+    if (maxPriceValue) {
+      maxPriceValue.textContent = `$${maximum.toLocaleString("en-US")}`;
+      maxPriceValue.style.left = `${endPercent}%`;
+    }
+    if (priceRangeProgress) {
+      priceRangeProgress.style.left = `${startPercent}%`;
+      priceRangeProgress.style.right = `${100 - endPercent}%`;
+    }
+
+    // Keep the active handle above the other one when they overlap.
+    minPriceFilter.style.zIndex = minimum >= highestProductPrice ? "3" : "2";
+    maxPriceFilter.style.zIndex = maximum <= 0 ? "3" : "2";
+  }
+
+  // Keep the two handles from crossing each other.
+  function handlePriceRangeChange(changedFilter) {
+    if (!minPriceFilter || !maxPriceFilter) return;
+
+    if (Number(minPriceFilter.value) > Number(maxPriceFilter.value)) {
+      if (changedFilter === minPriceFilter) {
+        minPriceFilter.value = maxPriceFilter.value;
+      } else {
+        maxPriceFilter.value = minPriceFilter.value;
+      }
+    }
+
+    updatePriceRangeUI();
+    filterProducts();
+  }
+
+  updatePriceRangeUI();
+
   // Read the requested guitar type from homepage category links.
   // Read the requested guitar type from homepage category links.
   // Get the type value from the current page's URL query string.
@@ -2225,6 +2300,14 @@ if (shopContainer && typeFilter && brandFilter && stockFilter) {
   sortFilter?.addEventListener("change", filterProducts);
   // Update visible products while the user types in the search field.
   productSearch?.addEventListener("input", filterProducts);
+  // Update the selected minimum price while dragging the first handle.
+  minPriceFilter?.addEventListener("input", () =>
+    handlePriceRangeChange(minPriceFilter),
+  );
+  // Update the selected maximum price while dragging the second handle.
+  maxPriceFilter?.addEventListener("input", () =>
+    handlePriceRangeChange(maxPriceFilter),
+  );
   // Reset all filters when the Clear Filters button is clicked.
   clearFiltersButton?.addEventListener("click", () => {
     // Set the guitar type filter back to All.
@@ -2237,6 +2320,11 @@ if (shopContainer && typeFilter && brandFilter && stockFilter) {
     if (sortFilter) sortFilter.value = "default";
     // Clear the product search field.
     if (productSearch) productSearch.value = "";
+    // Reset the price range to include every product.
+    if (minPriceFilter) minPriceFilter.value = 0;
+    if (maxPriceFilter) maxPriceFilter.value = highestProductPrice;
+    // Refresh the price labels and selected track.
+    updatePriceRangeUI();
     // Refresh the product visibility and count after resetting.
     filterProducts();
   });

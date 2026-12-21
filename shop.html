@@ -92,6 +92,35 @@
               <option value="out-of-stock">Out of Stock</option>
             </select>
           </div>
+          <div class="filter-group price-filter-group">
+            <label>Price Range ($)</label>
+            <div class="price-range-values" aria-live="polite">
+              <span id="min-price-value">$0</span>
+              <span id="max-price-value">$0</span>
+            </div>
+            <div class="price-range-slider">
+              <div class="price-range-track"></div>
+              <div class="price-range-progress" id="price-range-progress"></div>
+              <input
+                type="range"
+                id="min-price-filter"
+                min="0"
+                max="5000"
+                value="0"
+                step="1"
+                aria-label="Minimum price in dollars"
+              />
+              <input
+                type="range"
+                id="max-price-filter"
+                min="0"
+                max="5000"
+                value="5000"
+                step="1"
+                aria-label="Maximum price in dollars"
+              />
+            </div>
+          </div>
           <div class="filter-group">
             <label for="sort-filter">Sort By</label>
             <select id="sort-filter">
