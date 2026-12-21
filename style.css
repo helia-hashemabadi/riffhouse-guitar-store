@@ -2164,7 +2164,7 @@ footer {
   }
 
   .filter-container {
-    grid-template-columns: 1.35fr repeat(4, minmax(0, 1fr));
+    grid-template-columns: 1.35fr repeat(5, minmax(0, 1fr));
     gap: 22px;
   }
 

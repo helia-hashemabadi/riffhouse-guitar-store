@@ -1834,6 +1834,8 @@ const typeFilter = document.querySelector("#type-filter");
 const brandFilter = document.querySelector("#brand-filter");
 // Find the stock-status filter control.
 const stockFilter = document.querySelector("#stock-filter");
+// Find the product sorting control.
+const sortFilter = document.querySelector("#sort-filter");
 // Find the product search input.
 const productSearch = document.querySelector("#product-search");
 // Find the element that reports how many products are visible.
@@ -2065,74 +2067,135 @@ function renderShopProducts() {
   });
 }
 
-// Apply the selected type, brand, and stock filters to the shop.
+// Apply the selected filters and sorting option to the shop.
 function filterProducts() {
   // Stop if the shop container or any required filter is missing.
   if (!shopContainer || !typeFilter || !brandFilter || !stockFilter) return;
-  // Read the selected guitar category.
-  const selectedType = typeFilter.value;
-  // Read the selected brand slug.
-  const selectedBrand = brandFilter.value;
-  // Read the selected stock status.
-  const selectedStock = stockFilter.value;
-  // Read the search text and make it case-insensitive.
-  const searchTerm = productSearch?.value.trim().toLowerCase() || "";
-  // Start counting the products that pass all filters.
-  let visibleCount = 0;
 
-  // Check each brand section separately.
-  shopContainer.querySelectorAll(".brand-section").forEach((section) => {
-    // Count how many products remain visible in this brand section.
-    let visibleInSection = 0;
-    // Check every product card inside the current brand section.
-    section.querySelectorAll(".product-card").forEach((card) => {
-      // Find the matching product record using the card's stored ID.
-      const product = guitarProducts.find(
-        // Compare IDs as strings to avoid number/string mismatches.
-        (item) => String(item.id) === card.dataset.productId,
-      );
-      // Check whether the product matches the selected guitar type.
-      const matchesType =
-        // Accept every type when the user selected All.
-        selectedType === "all" || product.type === selectedType;
-      // Check whether the product matches the selected brand.
-      const matchesBrand =
-        // Accept every brand when the user selected All.
-        selectedBrand === "all" || product.brand === selectedBrand;
-      // Check whether the product matches the selected stock status.
-      const matchesStock =
-        // Accept every stock status when the user selected All.
-        selectedStock === "all" || product.stock === selectedStock;
-      // Get the readable brand name for product searches.
-      const brandName =
-        guitarBrands.find((brand) => brand.slug === product.brand)?.name ||
-        product.brand;
-      // Search in both the product name and its brand name.
-      const searchableText = `${product.name} ${brandName}`.toLowerCase();
-      const matchesSearch = searchableText.includes(searchTerm);
-      // A product is visible only when it passes every active filter.
-      const isVisible =
-        matchesType && matchesBrand && matchesStock && matchesSearch;
-      // Hide the card when it does not match the selected filters.
-      card.hidden = !isVisible;
-      // Update counts only for products that remain visible.
-      if (isVisible) {
-        // Increase the visible count for this brand section.
-        visibleInSection++;
-        // Increase the overall visible product count.
-        visibleCount++;
+  // Read the selected filter values.
+  const selectedType = typeFilter.value;
+  const selectedBrand = brandFilter.value;
+  const selectedStock = stockFilter.value;
+  const selectedSort = sortFilter?.value || "default";
+  const searchTerm = productSearch?.value.trim().toLowerCase() || "";
+
+  // Return true when a product matches every active filter.
+  function matchesFilters(product) {
+    const brandName =
+      guitarBrands.find((brand) => brand.slug === product.brand)?.name ||
+      product.brand;
+    const searchableText = `${product.name} ${brandName}`.toLowerCase();
+
+    return (
+      (selectedType === "all" || product.type === selectedType) &&
+      (selectedBrand === "all" || product.brand === selectedBrand) &&
+      (selectedStock === "all" || product.stock === selectedStock) &&
+      searchableText.includes(searchTerm)
+    );
+  }
+
+  // Collect all products that match the active filters.
+  const matchingProducts = guitarProducts.filter(matchesFilters);
+  const visibleCount = matchingProducts.length;
+
+  // When a sorting option is selected, show one combined list across brands.
+  if (selectedSort !== "default") {
+    // Hide the original brand-by-brand sections.
+    shopContainer.querySelectorAll(".brand-section").forEach((section) => {
+      if (!section.classList.contains("sorted-products-section")) {
+        section.hidden = true;
       }
     });
-    // Hide a brand section if none of its products are visible.
-    section.hidden = visibleInSection === 0;
-  });
 
-  // Update the product count if that element exists.
-  if (productCount)
-    // Show the number of matching products and the catalogue size.
+    // Find or create the combined sorted-results section.
+    let sortedSection = shopContainer.querySelector(".sorted-products-section");
+
+    if (!sortedSection) {
+      sortedSection = document.createElement("section");
+      sortedSection.className = "brand-section sorted-products-section";
+
+      const heading = document.createElement("h2");
+      const grid = document.createElement("div");
+      grid.className = "products-grid";
+
+      sortedSection.append(heading, grid);
+      shopContainer.appendChild(sortedSection);
+    }
+
+    // Update the heading to reflect the selected brand, when applicable.
+    const heading = sortedSection.querySelector("h2");
+    if (heading) {
+      const selectedBrandName = guitarBrands.find(
+        (brand) => brand.slug === selectedBrand,
+      )?.name;
+      heading.textContent = selectedBrandName
+        ? `${selectedBrandName} Collection`
+        : "All Guitars";
+    }
+
+    // Sort matching products together, regardless of their brand.
+    const sortedProducts = [...matchingProducts].sort((productA, productB) => {
+      const priceA = Number(String(productA.price).replace(/[$,]/g, "")) || 0;
+      const priceB = Number(String(productB.price).replace(/[$,]/g, "")) || 0;
+
+      if (selectedSort === "price-low-high") return priceA - priceB;
+      if (selectedSort === "price-high-low") return priceB - priceA;
+      if (selectedSort === "name-a-z") {
+        return productA.name.localeCompare(productB.name);
+      }
+
+      return (
+        guitarProducts.indexOf(productA) - guitarProducts.indexOf(productB)
+      );
+    });
+
+    // Rebuild the combined grid in the newly sorted order.
+    const sortedGrid = sortedSection.querySelector(".products-grid");
+    if (sortedGrid) {
+      sortedGrid.innerHTML = "";
+      sortedProducts.forEach((product) => {
+        sortedGrid.appendChild(createProductCard(product));
+      });
+    }
+
+    // Hide the combined section when no products match.
+    sortedSection.hidden = visibleCount === 0;
+  } else {
+    // Remove the combined sorted view and restore the original brand sections.
+    shopContainer.querySelector(".sorted-products-section")?.remove();
+
+    shopContainer.querySelectorAll(".brand-section").forEach((section) => {
+      const brandSlug = section.id.replace("brand-", "");
+      const sectionProducts = guitarProducts.filter(
+        (product) => product.brand === brandSlug,
+      );
+      let visibleInSection = 0;
+
+      // Apply the active search and filters to each product card.
+      section.querySelectorAll(".product-card").forEach((card) => {
+        const product = sectionProducts.find(
+          (item) => String(item.id) === card.dataset.productId,
+        );
+        const isVisible = product ? matchesFilters(product) : false;
+
+        card.hidden = !isVisible;
+        if (isVisible) visibleInSection++;
+      });
+
+      // Hide brand sections with no matching products.
+      section.hidden = visibleInSection === 0;
+    });
+  }
+
+  // Update the product count.
+  if (productCount) {
     productCount.textContent = `Showing ${visibleCount} of ${guitarProducts.length} products`;
-  // Show the no-results message only when no products are visible.
-  if (noProductsMessage) noProductsMessage.hidden = visibleCount !== 0;
+  }
+
+  // Show the no-results message only when no products match.
+  if (noProductsMessage) {
+    noProductsMessage.hidden = visibleCount !== 0;
+  }
 }
 
 // Initialize shop rendering and filtering only on the shop page.
@@ -2158,6 +2221,8 @@ if (shopContainer && typeFilter && brandFilter && stockFilter) {
   brandFilter.addEventListener("change", filterProducts);
   // Reapply filters whenever the stock status changes.
   stockFilter.addEventListener("change", filterProducts);
+  // Reorder products whenever the sorting option changes.
+  sortFilter?.addEventListener("change", filterProducts);
   // Update visible products while the user types in the search field.
   productSearch?.addEventListener("input", filterProducts);
   // Reset all filters when the Clear Filters button is clicked.
@@ -2168,6 +2233,8 @@ if (shopContainer && typeFilter && brandFilter && stockFilter) {
     brandFilter.value = "all";
     // Set the stock filter back to All.
     stockFilter.value = "all";
+    // Restore the original product order.
+    if (sortFilter) sortFilter.value = "default";
     // Clear the product search field.
     if (productSearch) productSearch.value = "";
     // Refresh the product visibility and count after resetting.
