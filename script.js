@@ -550,7 +550,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$2,799",
     // Relative path to this product's image file.
-    image: "assets/images/gibson.jpg",
+    image: "assets/images/gibson/gibson-les-paul-standard-50s.we",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -1834,6 +1834,8 @@ const typeFilter = document.querySelector("#type-filter");
 const brandFilter = document.querySelector("#brand-filter");
 // Find the stock-status filter control.
 const stockFilter = document.querySelector("#stock-filter");
+// Find the product search input.
+const productSearch = document.querySelector("#product-search");
 // Find the element that reports how many products are visible.
 const productCount = document.querySelector("#product-count");
 // Find the message shown when no products match the filters.
@@ -2073,6 +2075,8 @@ function filterProducts() {
   const selectedBrand = brandFilter.value;
   // Read the selected stock status.
   const selectedStock = stockFilter.value;
+  // Read the search text and make it case-insensitive.
+  const searchTerm = productSearch?.value.trim().toLowerCase() || "";
   // Start counting the products that pass all filters.
   let visibleCount = 0;
 
@@ -2099,8 +2103,16 @@ function filterProducts() {
       const matchesStock =
         // Accept every stock status when the user selected All.
         selectedStock === "all" || product.stock === selectedStock;
-      // A product is visible only when it passes all three filters.
-      const isVisible = matchesType && matchesBrand && matchesStock;
+      // Get the readable brand name for product searches.
+      const brandName =
+        guitarBrands.find((brand) => brand.slug === product.brand)?.name ||
+        product.brand;
+      // Search in both the product name and its brand name.
+      const searchableText = `${product.name} ${brandName}`.toLowerCase();
+      const matchesSearch = searchableText.includes(searchTerm);
+      // A product is visible only when it passes every active filter.
+      const isVisible =
+        matchesType && matchesBrand && matchesStock && matchesSearch;
       // Hide the card when it does not match the selected filters.
       card.hidden = !isVisible;
       // Update counts only for products that remain visible.
@@ -2146,6 +2158,8 @@ if (shopContainer && typeFilter && brandFilter && stockFilter) {
   brandFilter.addEventListener("change", filterProducts);
   // Reapply filters whenever the stock status changes.
   stockFilter.addEventListener("change", filterProducts);
+  // Update visible products while the user types in the search field.
+  productSearch?.addEventListener("input", filterProducts);
   // Reset all filters when the Clear Filters button is clicked.
   clearFiltersButton?.addEventListener("click", () => {
     // Set the guitar type filter back to All.
@@ -2154,6 +2168,8 @@ if (shopContainer && typeFilter && brandFilter && stockFilter) {
     brandFilter.value = "all";
     // Set the stock filter back to All.
     stockFilter.value = "all";
+    // Clear the product search field.
+    if (productSearch) productSearch.value = "";
     // Refresh the product visibility and count after resetting.
     filterProducts();
   });
