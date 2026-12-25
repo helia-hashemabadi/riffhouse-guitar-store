@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="View your RIFFHOUSE demo order confirmation and order details."
+    />
+    <title>Order Confirmation | RIFFHOUSE</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Shared site header and primary navigation. -->
+    <header>
+      <a href="index.html" class="logo">RIFFHOUSE</a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="cart.html" class="cart-icon" aria-label="Shopping cart">
+        <span class="cart-symbol">🛒</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+
+      <nav id="main-navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="index.html#brands">Brands</a></li>
+          <li><a href="index.html#about-us">About Us</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="order-confirmation-page">
+      <section class="confirmation-card">
+        <div class="confirmation-icon" aria-hidden="true">✓</div>
+
+        <p class="confirmation-label">ORDER CONFIRMED</p>
+
+        <h1>Thank You for Your Order!</h1>
+
+        <p class="confirmation-message">
+          Your demo order has been successfully placed. This is a demonstration
+          only. No payment has been processed.
+        </p>
+
+        <div class="order-number-box">
+          <span>Order Number</span>
+          <strong id="confirmation-order-number">—</strong>
+        </div>
+
+        <!-- Customer information. -->
+        <section class="confirmation-section">
+          <h2>Customer Information</h2>
+
+          <div class="confirmation-details">
+            <p>
+              <span>Name</span>
+              <strong id="confirmation-name">—</strong>
+            </p>
+
+            <p>
+              <span>Email</span>
+              <strong id="confirmation-email">—</strong>
+            </p>
+
+            <p>
+              <span>Phone</span>
+              <strong id="confirmation-phone">—</strong>
+            </p>
+
+            <p>
+              <span>City</span>
+              <strong id="confirmation-city">—</strong>
+            </p>
+
+            <p>
+              <span>Address</span>
+              <strong id="confirmation-address">—</strong>
+            </p>
+          </div>
+        </section>
+
+        <!-- Ordered products. -->
+        <section class="confirmation-section">
+          <h2>Order Summary</h2>
+
+          <div id="confirmation-items"></div>
+
+          <div class="confirmation-total">
+            <span>Total</span>
+            <strong id="confirmation-total">$0</strong>
+          </div>
+        </section>
+
+        <p class="demo-order-status">Demo Order · No Real Payment</p>
+
+        <a href="shop.html" class="confirmation-shop-btn">
+          Continue Shopping
+        </a>
+      </section>
+    </main>
+
+    <!-- Shared site footer. -->
+    <footer>
+      <p>&copy; 2026 RIFFHOUSE. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
