@@ -22,6 +22,13 @@ RIFFHOUSE is a responsive guitar-store front end built with **HTML5, CSS3, and v
 - Dedicated product catalogue page featuring **64 products from 8 brands**.
 - Product catalogue grouped by brand.
 - Filters for guitar type, brand, and stock availability.
+- Product search by name and brand.
+- Global product sorting options:
+  - Default
+  - Price: Low to High
+  - Price: High to Low
+  - Name: A to Z
+- Dual-handle price range slider.
 - Product count, clear-filters action, and no-results message.
 - URL query parameters can preselect a guitar category; brand hashes can navigate to a brand section.
 
@@ -39,6 +46,14 @@ RIFFHOUSE is a responsive guitar-store front end built with **HTML5, CSS3, and v
 - Increase or decrease product quantities and remove products.
 - Automatically calculated cart subtotal and header item count.
 - Cart data saved in browser `localStorage` under the `cartItems` key, so it remains available after a page refresh in the same browser.
+
+### Checkout
+
+- Dedicated checkout page with a customer information form.
+- Fields for customer name, email, phone number, city, and address.
+- Optional order notes.
+- Order summary displaying selected products and prices.
+- Clear indication that the checkout is a demo and does not process real payments.
 
 ### Responsive Design and Accessibility
 
@@ -58,15 +73,16 @@ RIFFHOUSE is a responsive guitar-store front end built with **HTML5, CSS3, and v
 
 ```text
 riffhouse-guitar-store/
-├── index.html           # Homepage
-├── shop.html            # Product catalogue and filters
-├── product-detail.html  # Individual product details
-├── cart.html            # Shopping cart and order summary
-├── style.css            # Shared styles and responsive layouts
-├── script.js            # Navigation, catalogue, filters, and cart logic
-├── README.md            # Project documentation
+├── index.html              # Homepage
+├── shop.html               # Product catalogue, search, filters, and sorting
+├── product-detail.html     # Individual product details
+├── cart.html               # Shopping cart and order summary
+├── checkout.html           # Customer information and checkout form
+├── style.css               # Shared styles and responsive layouts
+├── script.js               # Navigation, catalogue, filters, and cart logic
+├── README.md               # Project documentation
 └── assets/
-    └── images/          # Product, category, hero, and brand images
+    └── images/             # Product, category, hero, and brand images
         ├── main/
         ├── fender/
         └── ...
@@ -74,12 +90,14 @@ riffhouse-guitar-store/
 
 ## Project Status
 
-The front end currently includes the homepage, product catalogue, product details, and shopping cart pages. The catalogue contains 64 products across 8 brands. Product data and cart behavior are handled on the client side, and cart contents persist locally through `localStorage`.
+The front end currently includes the homepage, product catalogue, product details, shopping cart, and checkout page. The catalogue contains 64 products across 8 brands.
+
+Product data and cart behavior are handled on the client side, and cart contents persist locally through `localStorage`. The checkout page is designed for a demo shopping experience and does not connect to a real payment gateway.
 
 ## Planned Improvements
 
-- Refine the shopping cart interface and product-row presentation.
-- Add a checkout flow and order confirmation.
+- Implement client-side demo order processing.
+- Add an order confirmation page.
 - Build a backend with Django and Django REST Framework.
 - Move product data and inventory management to a database/API.
 - Add user accounts and server-side order persistence.
