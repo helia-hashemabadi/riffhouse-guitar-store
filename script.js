@@ -550,7 +550,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$2,799",
     // Relative path to this product's image file.
-    image: "assets/images/gibson/gibson-les-paul-standard-50s.we",
+    image: "assets/images/gibson/gibson-les-paul-standard-50s.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -572,7 +572,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$1,799",
     // Relative path to this product's image file.
-    image: "assets/images/gibson-sg.jpg",
+    image: "assets/images/gibson/gibson-sg-standard.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -594,7 +594,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$3,499",
     // Relative path to this product's image file.
-    image: "assets/images/gibson-es335.jpg",
+    image: "assets/images/gibson/gibson-es-335.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -616,7 +616,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$1,599",
     // Relative path to this product's image file.
-    image: "assets/images/gibson-studio.jpg",
+    image: "assets/images/gibson/gibson-les-paul-studio.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -638,7 +638,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$2,999",
     // Relative path to this product's image file.
-    image: "assets/images/gibson-j45.jpg",
+    image: "assets/images/gibson/gibson-j-45-standard.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "acoustic",
     // Availability status used by the stock label and filters.
@@ -660,7 +660,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$4,999",
     // Relative path to this product's image file.
-    image: "assets/images/gibson-les-paul-custom.jpg",
+    image: "assets/images/gibson/gibson-les-paul-custom.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -682,7 +682,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$1,999",
     // Relative path to this product's image file.
-    image: "assets/images/gibson-explorer.jpg",
+    image: "assets/images/gibson/gibson-explorer.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -704,7 +704,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$1,999",
     // Relative path to this product's image file.
-    image: "assets/images/gibson-flying-v.jpg",
+    image: "assets/images/gibson/gibson-flying-v.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.

@@ -11,10 +11,12 @@
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
+
   <body>
     <!-- Shared site header and primary navigation. -->
     <header>
       <a class="logo" href="index.html">RIFFHOUSE</a>
+
       <button
         aria-controls="main-navigation"
         aria-expanded="false"
@@ -22,12 +24,16 @@
         class="menu-toggle"
         type="button"
       >
-        <span></span><span></span><span></span>
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
+
       <a aria-label="Shopping cart" class="cart-icon" href="cart.html">
         <span class="cart-symbol">🛒</span>
         <span class="cart-count" id="cart-count">0</span>
       </a>
+
       <nav aria-label="Main navigation" id="main-navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -38,16 +44,20 @@
         </ul>
       </nav>
     </header>
+
     <main>
       <!-- Shop introduction and collection tagline. -->
       <section class="shop-hero">
         <div class="shop-hero-content">
           <span class="shop-hero-label">THE RIFFHOUSE COLLECTION</span>
+
           <h1>Find Your Sound.<span>Play Your Story.</span></h1>
+
           <p>
             Explore electric, acoustic, and bass guitars from the world's
             leading guitar brands.
           </p>
+
           <div class="shop-hero-line"></div>
         </div>
       </section>
@@ -59,6 +69,7 @@
             <h2>Explore Our Guitars</h2>
             <p>Find the perfect guitar for your sound.</p>
           </div>
+
           <div class="filter-group">
             <label for="product-search">Search Products</label>
             <input
@@ -68,6 +79,7 @@
               autocomplete="off"
             />
           </div>
+
           <div class="filter-group">
             <label for="type-filter">Guitar Type</label>
             <select id="type-filter">
@@ -77,12 +89,14 @@
               <option value="bass">Bass Guitars</option>
             </select>
           </div>
+
           <div class="filter-group">
             <label for="brand-filter">Brand</label>
             <select id="brand-filter">
               <option value="all">All Brands</option>
             </select>
           </div>
+
           <div class="filter-group">
             <label for="stock-filter">Availability</label>
             <select id="stock-filter">
@@ -92,15 +106,19 @@
               <option value="out-of-stock">Out of Stock</option>
             </select>
           </div>
+
           <div class="filter-group price-filter-group">
             <label>Price Range ($)</label>
+
             <div class="price-range-values" aria-live="polite">
               <span id="min-price-value">$0</span>
               <span id="max-price-value">$0</span>
             </div>
+
             <div class="price-range-slider">
               <div class="price-range-track"></div>
               <div class="price-range-progress" id="price-range-progress"></div>
+
               <input
                 type="range"
                 id="min-price-filter"
@@ -110,6 +128,7 @@
                 step="1"
                 aria-label="Minimum price in dollars"
               />
+
               <input
                 type="range"
                 id="max-price-filter"
@@ -121,6 +140,7 @@
               />
             </div>
           </div>
+
           <div class="filter-group">
             <label for="sort-filter">Sort By</label>
             <select id="sort-filter">
@@ -137,16 +157,20 @@
       <section class="shop-products" aria-label="Guitar products">
         <div class="shop-results">
           <p id="product-count" aria-live="polite">Showing 64 products</p>
+
           <button type="button" id="clear-filters" class="clear-filters">
             Clear filters
           </button>
         </div>
+
         <div id="shop-products-container"></div>
+
         <p id="no-products-message" class="no-products-message" hidden>
           No products match your selected filters.
         </p>
       </section>
     </main>
+
     <!-- Shared site footer and secondary navigation. -->
     <footer>
       <div class="footer-content">
@@ -154,6 +178,7 @@
           <a class="logo" href="index.html">RIFFHOUSE</a>
           <p>Your sound. Your style. Your story.</p>
         </div>
+
         <nav aria-label="Footer navigation" class="footer-nav">
           <ul>
             <li><a href="index.html">Home</a></li>
@@ -164,6 +189,7 @@
           </ul>
         </nav>
       </div>
+
       <div class="footer-bottom">
         <p>&copy; 2026 RIFFHOUSE. All rights reserved.</p>
       </div>
