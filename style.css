@@ -575,19 +575,23 @@ header > .logo {
 /* Product image spacing and hover zoom */
 
 #featured-products .product-image {
-  display: block;
   width: 100%;
-  height: 220px;
-  margin: 0 0 15px;
-  padding: 24px 14px 8px;
+  height: 230px;
+  margin: 0;
+  padding: 18px;
+  display: block;
   object-fit: contain;
   object-position: center;
-  transform-origin: center center;
-  transition: transform 0.4s ease;
+  background: linear-gradient(145deg, #303030 0%, #252525 55%, #202020 100%);
+  border-bottom: 1px solid rgba(245, 241, 233, 0.06);
+  transition:
+    transform 0.4s ease,
+    filter 0.4s ease;
 }
 
 #featured-products .product-card:hover .product-image {
-  transform: scale(1.015);
+  transform: scale(1.04);
+  filter: brightness(1.08);
 }
 
 #featured-products .product-info {
@@ -1194,24 +1198,31 @@ footer > p {
 
 .shop-products .product-image {
   width: 100%;
-  height: 150px;
-  margin-bottom: 12px;
-  padding: 8px 5px 0;
+  height: 190px;
+  margin-bottom: 14px;
+  padding: 14px;
   overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  background-color: transparent;
+  background: linear-gradient(145deg, #303030 0%, #252525 55%, #202020 100%);
+  border-radius: 5px;
 }
 
 .shop-products .product-image img {
   width: 100%;
   height: 100%;
-  max-width: 100%;
-  max-height: 100%;
   object-fit: contain;
   object-position: center;
+  transition:
+    transform 0.4s ease,
+    filter 0.4s ease;
+}
+
+.shop-products .product-card:hover .product-image img {
+  transform: scale(1.06);
+  filter: brightness(1.08);
 }
 
 .image-placeholder {
@@ -1371,12 +1382,13 @@ footer > p {
 
 .product-detail-content img {
   width: 100%;
-  max-height: 380px;
-  padding: 20px;
+  height: 450px;
+  padding: 30px;
   object-fit: contain;
-  background-color: var(--color-graphite);
+  object-position: center;
+  background: linear-gradient(145deg, #303030 0%, #252525 55%, #202020 100%);
   border: 1px solid var(--color-border);
-  border-radius: 7px;
+  border-radius: 9px;
 }
 
 .product-detail-content h1 {
@@ -2821,8 +2833,7 @@ footer > p {
   }
 
   .product-detail-content img {
-    max-height: 480px;
-    padding: 25px;
+    height: 500px;
   }
 
   /* CART */

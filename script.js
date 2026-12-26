@@ -726,7 +726,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$699",
     // Relative path to this product's image file.
-    image: "assets/images/epiphone-les-paul-standard-60s.jpg",
+    image: "assets/images/epiphone/epiphone-les-paul-standard-60s.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -748,7 +748,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$599",
     // Relative path to this product's image file.
-    image: "assets/images/epiphone-sg-standard.jpg",
+    image: "assets/images/epiphone/epiphone-sg-standard.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -770,7 +770,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$699",
     // Relative path to this product's image file.
-    image: "assets/images/epiphone-casino.jpg",
+    image: "assets/images/epiphone/epiphone-casino.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -792,7 +792,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$599",
     // Relative path to this product's image file.
-    image: "assets/images/epiphone-es335.jpg",
+    image: "assets/images/epiphone/epiphone-es-335.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -814,7 +814,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$449",
     // Relative path to this product's image file.
-    image: "assets/images/epiphone-les-paul-special.jpg",
+    image: "assets/images/epiphone/epiphone-les-paul-special.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
@@ -836,7 +836,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$899",
     // Relative path to this product's image file.
-    image: "assets/images/epiphone-hummingbird.jpg",
+    image: "assets/images/epiphone/epiphone-hummingbird.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "acoustic",
     // Availability status used by the stock label and filters.
@@ -858,7 +858,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$799",
     // Relative path to this product's image file.
-    image: "assets/images/epiphone-j45.jpg",
+    image: "assets/images/epiphone/epiphone-inspired-by-gibson-j-45.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "acoustic",
     // Availability status used by the stock label and filters.
@@ -880,7 +880,7 @@ const guitarProducts = [
     // Product price stored as a display string.
     price: "$699",
     // Relative path to this product's image file.
-    image: "assets/images/epiphone-flying-v.jpg",
+    image: "assets/images/epiphone/epiphone-flying-v.webp",
     // Guitar category: electric, acoustic, or bass.
     type: "electric",
     // Availability status used by the stock label and filters.
