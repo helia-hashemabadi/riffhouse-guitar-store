@@ -96,6 +96,7 @@ riffhouse-guitar-store/
         ├── main/
         ├── fender/
         ├── gibson/
+        ├── epiphone/
         └── ...
 ```
 
