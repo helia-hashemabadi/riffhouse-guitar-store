@@ -91,6 +91,10 @@ textarea:focus-visible {
   color: var(--color-dark);
 }
 
+[hidden] {
+  display: none !important;
+}
+
 /* ========================================
    HEADER AND NAVIGATION
    MOBILE FIRST
@@ -499,6 +503,7 @@ header > .logo {
   color: var(--color-orange);
   font-size: 0.85rem;
   font-weight: 600;
+  display: block;
 }
 
 /* ========================================
@@ -803,7 +808,7 @@ header > .logo {
       rgba(23, 23, 23, 0.85) 45%,
       rgba(23, 23, 23, 0.35) 100%
     ),
-    url("assets/images/main/contact.jfif") center / cover no-repeat,
+    url("assets/images/main/contact.webp") center / cover no-repeat,
     var(--color-graphite);
   background-attachment: fixed;
 }
