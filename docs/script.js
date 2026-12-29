@@ -2,22 +2,11 @@
 // 1. Utility Helpers
 // ==========================================
 
-/**
- * Turn a price string like "$1,699" into a real number (1699).
- * We need a real number so JavaScript can do math like adding prices together.
- */
 function parsePrice(priceString) {
-  // Convert to text, remove every "$" and ",", then turn it into a number (use 0 if invalid).
   return Number(String(priceString).replace(/[$,]/g, "")) || 0;
 }
 
-/**
- * Make text safe before putting it inside HTML with innerHTML.
- * This stops special characters like < or > from breaking the page
- * or accidentally acting like real HTML code.
- */
 function escapeHTML(value) {
-  // Find any &, <, >, ", or ' character and replace it with a safe HTML entity.
   return String(value).replace(/[&<>"']/g, (character) => {
     const map = {
       "&": "&amp;",
@@ -30,21 +19,13 @@ function escapeHTML(value) {
   });
 }
 
-/**
- * Turn a plain number like 1699 into a nice price string like "$1,699".
- */
 function formatPrice(amount) {
-  // .toLocaleString("en-US") adds commas for thousands (1000 -> "1,000").
   return `$${Number(amount).toLocaleString("en-US")}`;
 }
 
-/**
- * Convert a short stock code (like "low-stock") into text a customer can read.
- */
 function getStockLabel(stockStatus) {
   if (stockStatus === "in-stock") return "In Stock";
   if (stockStatus === "low-stock") return "Limited Stock";
-  // Any other value is treated as out of stock.
   return "Out of Stock";
 }
 
@@ -52,49 +33,35 @@ function getStockLabel(stockStatus) {
 // 2. Global Navigation & Header
 // ==========================================
 
-// Find the menu button, nav panel, and header in the HTML.
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNavigation = document.querySelector("#main-navigation");
 const header = document.querySelector("header");
 
-/**
- * Close the mobile navigation menu and reset its accessibility attributes.
- */
 function closeMobileMenu() {
-  // Stop early if these elements do not exist on the current page.
   if (!menuToggle || !mainNavigation) return;
 
-  // Removing "is-open" hides the menu with CSS.
   mainNavigation.classList.remove("is-open");
-  // Tell screen readers the menu is closed.
   menuToggle.setAttribute("aria-expanded", "false");
   menuToggle.setAttribute("aria-label", "Open navigation menu");
 }
 
-// Run only when both the menu button and navigation exist.
 if (menuToggle && mainNavigation) {
   menuToggle.addEventListener("click", () => {
-    // Check if the menu is currently open.
     const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
 
-    // Flip the expanded state to the opposite value (true <-> false).
     menuToggle.setAttribute("aria-expanded", String(!isExpanded));
-    // Update the button label for screen readers.
     menuToggle.setAttribute(
       "aria-label",
       isExpanded ? "Open navigation menu" : "Close navigation menu",
     );
 
-    // Add "is-open" if missing, or remove it if already there.
     mainNavigation.classList.toggle("is-open");
   });
 
-  // Close the mobile menu after the user clicks any navigation link.
   mainNavigation.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", closeMobileMenu);
   });
 
-  // Close the mobile menu when the user presses the Escape key.
   document.addEventListener("keydown", (event) => {
     if (
       event.key === "Escape" &&
@@ -105,10 +72,8 @@ if (menuToggle && mainNavigation) {
   });
 }
 
-// Add the "is-scrolled" class to the header after scrolling down more than 50px.
 if (header) {
   window.addEventListener("scroll", () => {
-    // window.scrollY is how many pixels the page has scrolled from the top.
     header.classList.toggle("is-scrolled", window.scrollY > 50);
   });
 }
@@ -117,8 +82,6 @@ if (header) {
 // 3. Product Catalogue Data
 // ==========================================
 
-// This array stores every guitar in the store as an object.
-// Each object has: id, brand, brandName, name, description, price, image, type, stock, quantity.
 const guitarProducts = [
   {
     id: 1,
@@ -216,6 +179,7 @@ const guitarProducts = [
     stock: "in-stock",
     quantity: 4,
   },
+
   {
     id: 9,
     brand: "gibson",
@@ -312,6 +276,7 @@ const guitarProducts = [
     stock: "low-stock",
     quantity: 1,
   },
+
   {
     id: 17,
     brand: "epiphone",
@@ -408,6 +373,7 @@ const guitarProducts = [
     stock: "low-stock",
     quantity: 2,
   },
+
   {
     id: 25,
     brand: "ibanez",
@@ -504,6 +470,7 @@ const guitarProducts = [
     stock: "out-of-stock",
     quantity: 0,
   },
+
   {
     id: 33,
     brand: "yamaha",
@@ -600,6 +567,7 @@ const guitarProducts = [
     stock: "out-of-stock",
     quantity: 0,
   },
+
   {
     id: 41,
     brand: "prs",
@@ -696,6 +664,7 @@ const guitarProducts = [
     stock: "low-stock",
     quantity: 1,
   },
+
   {
     id: 49,
     brand: "gretsch",
@@ -794,6 +763,7 @@ const guitarProducts = [
     stock: "low-stock",
     quantity: 2,
   },
+
   {
     id: 57,
     brand: "taylor",
@@ -892,7 +862,6 @@ const guitarProducts = [
   },
 ];
 
-// A list of all brands used to build the Brand filter dropdown and brand sections.
 const guitarBrands = [
   { slug: "fender", name: "Fender" },
   { slug: "gibson", name: "Gibson" },
@@ -904,12 +873,61 @@ const guitarBrands = [
   { slug: "taylor", name: "Taylor" },
 ];
 
-/**
- * Search guitarProducts and return the one product with a matching ID.
- * Returns undefined if no product matches.
- */
+// ==========================================
+// 3.1 Product Stock API
+// ==========================================
+
+const PRODUCTS_API_URL = "http://127.0.0.1:8000/api/products/";
+
+// Fetch the latest stock quantities from Django.
+async function syncProductStock() {
+  try {
+    const response = await fetch(PRODUCTS_API_URL);
+
+    if (!response.ok) {
+      throw new Error("Unable to fetch product stock.");
+    }
+
+    const apiProducts = await response.json();
+
+    if (!Array.isArray(apiProducts)) {
+      throw new Error("The products API did not return an array.");
+    }
+
+    const stockById = new Map(
+      apiProducts.map((product) => [Number(product.id), Number(product.stock)]),
+    );
+
+    guitarProducts.forEach((product) => {
+      const currentStock = stockById.get(Number(product.id));
+
+      if (currentStock === undefined || !Number.isFinite(currentStock)) {
+        product.quantity = 0;
+        product.stock = "out-of-stock";
+        return;
+      }
+
+      product.quantity = Math.max(0, currentStock);
+
+      if (product.quantity === 0) {
+        product.stock = "out-of-stock";
+      } else if (product.quantity <= 2) {
+        product.stock = "low-stock";
+      } else {
+        product.stock = "in-stock";
+      }
+    });
+
+    console.log("Product stock successfully synchronized.");
+  } catch (error) {
+    console.error("Product stock synchronization failed:", error);
+  }
+}
+
+// Start synchronizing stock as soon as the script loads.
+const productStockReady = syncProductStock();
+
 function findProductById(productId) {
-  // Convert both IDs to strings so "5" (from HTML/URL) matches 5 (number in JS).
   return guitarProducts.find((item) => String(item.id) === String(productId));
 }
 
@@ -921,79 +939,59 @@ const cartCount = document.querySelector("#cart-count");
 const cartItemsContainer = document.querySelector("#cart-items");
 const cartTotal = document.querySelector("#cart-total");
 
-// Start with an empty cart array.
 let cartItems = [];
 
-// Load any cart saved earlier in localStorage.
-// try / catch stops the script from crashing if the saved data is broken.
 try {
   cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+  if (!Array.isArray(cartItems)) cartItems = [];
 } catch (error) {
   cartItems = [];
 }
 
-/**
- * Save the current cart to localStorage, then refresh the header badge and cart page.
- */
 function saveCart() {
-  // localStorage only stores text, so JSON.stringify converts the array into text.
   localStorage.setItem("cartItems", JSON.stringify(cartItems));
   updateCartCount();
   displayCartItems();
 }
 
-/**
- * Count the total number of guitar units in the cart and show it in the header badge.
- */
 function updateCartCount() {
   if (!cartCount) return;
 
-  // reduce() adds every item's quantity to a running total (starting at 0).
   const totalUnits = cartItems.reduce(
     (sum, item) => sum + (Number(item.quantity) || 1),
     0,
   );
-  // Display the total number inside the header badge.
+
   cartCount.textContent = totalUnits;
 }
 
-/**
- * Calculate the total price of all items in the cart.
- */
 function calculateCartTotal(items = cartItems) {
-  return items.reduce((sum, item) => {
-    // Convert the price string to a number, multiply by quantity, and add to sum.
-    return sum + parsePrice(item.price) * (Number(item.quantity) || 1);
-  }, 0);
+  return items.reduce(
+    (sum, item) => sum + parsePrice(item.price) * (Number(item.quantity) || 1),
+    0,
+  );
 }
 
-/**
- * Add 1 unit of a product to the cart, using its ID.
- * Checks stock limits so users cannot add more guitars than are available.
- */
 function addToCartById(productId) {
   const product = findProductById(productId);
 
-  // Stop if the product does not exist or is out of stock.
   if (!product || product.stock === "out-of-stock" || product.quantity <= 0) {
     return false;
   }
 
-  // Check if this product is already in the cart.
   const existingItem = cartItems.find(
     (item) => String(item.id) === String(product.id),
   );
 
   if (existingItem) {
     const currentQty = Number(existingItem.quantity) || 1;
-    // Stop if the cart already has the maximum available stock.
+
     if (currentQty >= product.quantity) {
       return false;
     }
-    // Increase quantity by 1.
+
     existingItem.quantity = currentQty + 1;
   } else {
-    // Add a new product object to the cart starting at quantity 1.
     cartItems.push({
       id: String(product.id),
       name: product.name,
@@ -1007,37 +1005,41 @@ function addToCartById(productId) {
   return true;
 }
 
-/**
- * Temporarily change a button's text (e.g., "Added to Cart"), then restore it.
- */
 function showButtonFeedback(button, tempText, duration = 1200) {
-  // Save the original label so fast double-clicks do not overwrite it.
   const originalText = button.dataset.originalText || button.textContent;
   button.dataset.originalText = originalText;
   button.textContent = tempText;
 
-  // Wait "duration" milliseconds (1200ms = 1.2s) before restoring the text.
   window.setTimeout(() => {
     button.textContent = originalText;
   }, duration);
 }
 
-// Event delegation: one listener on document handles ALL .add-to-cart buttons,
-// including product cards created later by JavaScript.
-document.addEventListener("click", (event) => {
-  // Find the clicked .add-to-cart button, if any.
+// Wait for Django stock data before checking whether an item can be added.
+document.addEventListener("click", async (event) => {
   const button = event.target.closest(".add-to-cart");
-  if (!button || button.disabled) return;
+  if (!button) return;
 
-  // Read the product ID from the button itself or its parent .product-card.
   const productId =
     button.dataset.productId ||
     button.closest(".product-card")?.dataset.productId;
 
   if (!productId) return;
 
-  // Add the product and show feedback based on whether stock allowed it.
+  await productStockReady;
+
+  const product = findProductById(productId);
+
+  if (!product || product.quantity <= 0) {
+    button.disabled = true;
+    showButtonFeedback(button, "Out of Stock");
+    return;
+  }
+
+  button.disabled = false;
+
   const added = addToCartById(productId);
+
   if (added) {
     showButtonFeedback(button, "Added to Cart");
   } else {
@@ -1045,17 +1047,11 @@ document.addEventListener("click", (event) => {
   }
 });
 
-/**
- * Draw every item in the cart and the subtotal price on cart.html.
- */
 function displayCartItems() {
-  // Stop if this page does not have the cart container or total element.
   if (!cartItemsContainer || !cartTotal) return;
 
-  // Clear old HTML before rendering the updated cart.
   cartItemsContainer.innerHTML = "";
 
-  // Show an empty message and $0 if the cart has no items.
   if (cartItems.length === 0) {
     cartItemsContainer.innerHTML =
       '<p class="empty-cart-message">Your cart is empty.</p>';
@@ -1063,11 +1059,9 @@ function displayCartItems() {
     return;
   }
 
-  // Loop through each item in cartItems. "index" is its position (0, 1, 2, ...).
   cartItems.forEach((item, index) => {
     const catalogProduct = findProductById(item.id);
-    // Use the real stock limit from guitarProducts if found.
-    const maxStock = catalogProduct ? catalogProduct.quantity : Infinity;
+    const maxStock = catalogProduct ? catalogProduct.quantity : 0;
     const currentQty = Number(item.quantity) || 1;
 
     const row = document.createElement("div");
@@ -1078,6 +1072,11 @@ function displayCartItems() {
     info.innerHTML = `
       <h3>${escapeHTML(item.name)}</h3>
       <p>Price: ${escapeHTML(item.price)}</p>
+      ${
+        catalogProduct && maxStock < currentQty
+          ? `<p class="cart-stock-warning">Only ${maxStock} available. Please adjust the quantity.</p>`
+          : ""
+      }
     `;
 
     const controls = document.createElement("div");
@@ -1097,24 +1096,30 @@ function displayCartItems() {
     increaseBtn.className = "quantity-btn";
     increaseBtn.textContent = "+";
     increaseBtn.setAttribute("aria-label", `Increase ${item.name} quantity`);
-    // Disable the "+" button when the cart reaches available stock.
     increaseBtn.disabled = currentQty >= maxStock;
 
-    // Lower quantity by 1; if it hits 0, remove the item from cartItems.
     decreaseBtn.addEventListener("click", () => {
       const nextQty = currentQty - 1;
+
       if (nextQty <= 0) {
         cartItems.splice(index, 1);
       } else {
         item.quantity = nextQty;
       }
+
       saveCart();
     });
 
-    // Raise quantity by 1, stopping at maxStock.
-    increaseBtn.addEventListener("click", () => {
-      if (currentQty >= maxStock) return;
-      item.quantity = currentQty + 1;
+    increaseBtn.addEventListener("click", async () => {
+      await productStockReady;
+
+      const latestProduct = findProductById(item.id);
+      const latestMaxStock = latestProduct ? latestProduct.quantity : 0;
+      const latestQty = Number(item.quantity) || 1;
+
+      if (latestQty >= latestMaxStock) return;
+
+      item.quantity = latestQty + 1;
       saveCart();
     });
 
@@ -1124,8 +1129,8 @@ function displayCartItems() {
     removeBtn.type = "button";
     removeBtn.className = "remove-item";
     removeBtn.textContent = "Remove";
+
     removeBtn.addEventListener("click", () => {
-      // splice(index, 1) removes 1 item at position "index".
       cartItems.splice(index, 1);
       saveCart();
     });
@@ -1134,11 +1139,9 @@ function displayCartItems() {
     cartItemsContainer.appendChild(row);
   });
 
-  // Show the formatted total price in the cart summary.
   cartTotal.textContent = formatPrice(calculateCartTotal());
 }
 
-// Run once when the script loads so the header badge and cart page are up to date.
 updateCartCount();
 displayCartItems();
 
@@ -1151,7 +1154,6 @@ const brandsPrev = document.querySelector(".brands-prev");
 const brandsNext = document.querySelector(".brands-next");
 
 if (brandsGrid && brandsPrev && brandsNext) {
-  // scrollBy moves the horizontal scrollbar smoothly left or right by 300px.
   brandsNext.addEventListener("click", () =>
     brandsGrid.scrollBy({ left: 300, behavior: "smooth" }),
   );
@@ -1167,12 +1169,12 @@ const featuredPrev = document.querySelector(".featured-prev");
 const featuredNext = document.querySelector(".featured-next");
 
 if (featuredGrid && featuredPrev && featuredNext) {
-  // Scroll by 80% of the visible grid width, or at least 240px.
   const getScrollAmount = () => Math.max(featuredGrid.clientWidth * 0.8, 240);
 
   featuredNext.addEventListener("click", () => {
     featuredGrid.scrollBy({ left: getScrollAmount(), behavior: "smooth" });
   });
+
   featuredPrev.addEventListener("click", () => {
     featuredGrid.scrollBy({ left: -getScrollAmount(), behavior: "smooth" });
   });
@@ -1197,11 +1199,9 @@ const productCount = document.querySelector("#product-count");
 const noProductsMessage = document.querySelector("#no-products-message");
 const clearFiltersButton = document.querySelector("#clear-filters");
 
-/**
- * Add an <option> tag to the Brand filter dropdown for every brand in guitarBrands.
- */
 function renderBrandOptions() {
   if (!brandFilter) return;
+
   guitarBrands.forEach((brand) => {
     const option = document.createElement("option");
     option.value = brand.slug;
@@ -1210,13 +1210,9 @@ function renderBrandOptions() {
   });
 }
 
-/**
- * Build and return one complete HTML product card (<article>) for a guitar.
- */
 function createProductCard(product) {
   const card = document.createElement("article");
   card.className = "product-card";
-  // Store the ID and type on the card so JS can identify it later.
   card.dataset.productId = product.id;
   card.dataset.type = product.type;
 
@@ -1226,7 +1222,6 @@ function createProductCard(product) {
   const image = document.createElement("img");
   image.src = product.image;
   image.alt = product.name;
-  // Delay downloading off-screen images until the user scrolls near them.
   image.loading = "lazy";
 
   const fallback = document.createElement("span");
@@ -1234,7 +1229,6 @@ function createProductCard(product) {
   fallback.textContent = `${product.type.toUpperCase()} GUITAR`;
   fallback.hidden = true;
 
-  // If the image fails to load, hide it and reveal the fallback text.
   image.addEventListener(
     "error",
     () => {
@@ -1248,7 +1242,6 @@ function createProductCard(product) {
 
   const info = document.createElement("div");
   info.className = "product-info";
-  // Insert escaped text so special characters cannot break the HTML.
   info.innerHTML = `
     <h3 class="product-name">${escapeHTML(product.name)}</h3>
     <p class="product-description">${escapeHTML(product.description)}</p>
@@ -1257,17 +1250,18 @@ function createProductCard(product) {
 
   const stock = document.createElement("p");
   stock.className = `product-stock ${product.stock}`;
+
   const dot = document.createElement("span");
   dot.className = "stock-dot";
   stock.append(dot, document.createTextNode(getStockLabel(product.stock)));
 
-  // Show the exact count only when the product is available.
   if (product.quantity > 0 && product.stock !== "out-of-stock") {
     const qty = document.createElement("span");
     qty.className = "stock-quantity";
     qty.textContent = `${product.quantity} available`;
     stock.appendChild(qty);
   }
+
   info.appendChild(stock);
 
   const actions = document.createElement("div");
@@ -1278,29 +1272,25 @@ function createProductCard(product) {
   addButton.className = "add-to-cart";
   addButton.dataset.productId = product.id;
   addButton.textContent = "Add to Cart";
-  // Disable adding when stock status is "out-of-stock".
   addButton.disabled = product.stock === "out-of-stock";
 
   const detailsLink = document.createElement("a");
   detailsLink.className = "view-details";
-  // Pass the product ID in the URL query string (?id=...).
   detailsLink.href = `product-detail.html?id=${product.id}`;
   detailsLink.textContent = "View Details";
 
   actions.append(addButton, detailsLink);
   card.append(imageWrap, info, actions);
+
   return card;
 }
 
-/**
- * Draw all products on the shop page, grouped into sections by brand.
- */
 function renderShopProducts() {
   if (!shopContainer) return;
+
   shopContainer.innerHTML = "";
 
   guitarBrands.forEach((brand) => {
-    // Keep only guitars that match the current brand.
     const brandProducts = guitarProducts.filter(
       (product) => product.brand === brand.slug,
     );
@@ -1314,34 +1304,30 @@ function renderShopProducts() {
 
     const grid = document.createElement("div");
     grid.className = "products-grid";
-    brandProducts.forEach((product) =>
-      grid.appendChild(createProductCard(product)),
-    );
+
+    brandProducts.forEach((product) => {
+      grid.appendChild(createProductCard(product));
+    });
 
     section.append(heading, grid);
     shopContainer.appendChild(section);
   });
 }
 
-/**
- * Read every filter input (type, brand, stock, price, search, sort)
- * and update which guitars are visible on screen.
- */
 function filterProducts() {
   if (!shopContainer || !typeFilter || !brandFilter || !stockFilter) return;
 
-  // Read current values from all filter controls.
   const selectedType = typeFilter.value;
   const selectedBrand = brandFilter.value;
   const selectedStock = stockFilter.value;
   const selectedSort = sortFilter?.value || "default";
   const searchTerm = productSearch?.value.trim().toLowerCase() || "";
+
   const minPrice =
     minPriceFilter?.value.trim() === "" ? null : Number(minPriceFilter.value);
   const maxPrice =
     maxPriceFilter?.value.trim() === "" ? null : Number(maxPriceFilter.value);
 
-  // Returns true only when a product passes every active filter.
   const matchesFilters = (product) => {
     const searchable =
       `${product.name} ${product.brandName} ${product.type} ${product.description}`.toLowerCase();
@@ -1357,11 +1343,9 @@ function filterProducts() {
     );
   };
 
-  // Get the array of guitars that match the filters.
   const matchingProducts = guitarProducts.filter(matchesFilters);
   const visibleCount = matchingProducts.length;
 
-  // When sorting is active, hide brand sections and render one combined sorted grid.
   if (selectedSort !== "default") {
     shopContainer.querySelectorAll(".brand-section").forEach((section) => {
       if (!section.classList.contains("sorted-products-section")) {
@@ -1370,6 +1354,7 @@ function filterProducts() {
     });
 
     let sortedSection = shopContainer.querySelector(".sorted-products-section");
+
     if (!sortedSection) {
       sortedSection = document.createElement("section");
       sortedSection.className = "brand-section sorted-products-section";
@@ -1386,37 +1371,39 @@ function filterProducts() {
       const selectedBrandName = guitarBrands.find(
         (brand) => brand.slug === selectedBrand,
       )?.name;
+
       heading.textContent = selectedBrandName
         ? `${selectedBrandName} Collection`
         : "All Guitars";
     }
 
-    // [...matchingProducts] copies the array so sorting does not alter the original list.
     const sortedProducts = [...matchingProducts].sort((a, b) => {
       if (selectedSort === "price-low-high") {
         return parsePrice(a.price) - parsePrice(b.price);
       }
+
       if (selectedSort === "price-high-low") {
         return parsePrice(b.price) - parsePrice(a.price);
       }
+
       if (selectedSort === "name-a-z") {
-        // localeCompare sorts text alphabetically.
         return a.name.localeCompare(b.name);
       }
+
       return guitarProducts.indexOf(a) - guitarProducts.indexOf(b);
     });
 
     const sortedGrid = sortedSection.querySelector(".products-grid");
+
     if (sortedGrid) {
       sortedGrid.innerHTML = "";
-      sortedProducts.forEach((product) =>
-        sortedGrid.appendChild(createProductCard(product)),
-      );
+      sortedProducts.forEach((product) => {
+        sortedGrid.appendChild(createProductCard(product));
+      });
     }
 
     sortedSection.hidden = visibleCount === 0;
   } else {
-    // When sorting is "default", remove the sorted grid and show brand sections again.
     shopContainer.querySelector(".sorted-products-section")?.remove();
 
     shopContainer.querySelectorAll(".brand-section").forEach((section) => {
@@ -1434,30 +1421,63 @@ function filterProducts() {
         if (isVisible) visibleInSection++;
       });
 
-      // Hide the brand heading if zero guitars in that brand match.
       section.hidden = visibleInSection === 0;
     });
   }
 
-  // Update the result counter text.
   if (productCount) {
     productCount.textContent = `Showing ${visibleCount} of ${guitarProducts.length} products`;
   }
-  // Show the empty-results message only when nothing matches.
+
   if (noProductsMessage) {
     noProductsMessage.hidden = visibleCount !== 0;
   }
 }
 
-// Run shop setup only on shop.html.
+let highestProductPrice = Math.max(
+  ...guitarProducts.map((product) => parsePrice(product.price)),
+);
+
+function updatePriceRangeUI() {
+  if (!minPriceFilter || !maxPriceFilter) return;
+
+  const minimum = Number(minPriceFilter.value);
+  const maximum = Number(maxPriceFilter.value);
+  const range = highestProductPrice || 1;
+
+  const startPercent = (minimum / range) * 100;
+  const endPercent = (maximum / range) * 100;
+
+  if (minPriceValue) minPriceValue.textContent = formatPrice(minimum);
+  if (maxPriceValue) maxPriceValue.textContent = formatPrice(maximum);
+
+  if (priceRangeProgress) {
+    priceRangeProgress.style.left = `${startPercent}%`;
+    priceRangeProgress.style.right = `${100 - endPercent}%`;
+  }
+
+  minPriceFilter.style.zIndex = minimum >= highestProductPrice ? "3" : "2";
+  maxPriceFilter.style.zIndex = maximum <= 0 ? "3" : "2";
+}
+
+function handlePriceRangeChange(changedFilter) {
+  if (!minPriceFilter || !maxPriceFilter) return;
+
+  if (Number(minPriceFilter.value) > Number(maxPriceFilter.value)) {
+    if (changedFilter === minPriceFilter) {
+      minPriceFilter.value = maxPriceFilter.value;
+    } else {
+      maxPriceFilter.value = minPriceFilter.value;
+    }
+  }
+
+  updatePriceRangeUI();
+  filterProducts();
+}
+
 if (shopContainer && typeFilter && brandFilter && stockFilter) {
   renderBrandOptions();
   renderShopProducts();
-
-  // Set the slider maximum to the price of the most expensive guitar.
-  const highestProductPrice = Math.max(
-    ...guitarProducts.map((product) => parsePrice(product.price)),
-  );
 
   if (minPriceFilter && maxPriceFilter) {
     minPriceFilter.max = highestProductPrice;
@@ -1466,88 +1486,44 @@ if (shopContainer && typeFilter && brandFilter && stockFilter) {
     maxPriceFilter.value = highestProductPrice;
   }
 
-  /**
-   * Update the price text labels and the orange progress bar between the slider handles.
-   */
-  function updatePriceRangeUI() {
-    if (!minPriceFilter || !maxPriceFilter) return;
-
-    const minimum = Number(minPriceFilter.value);
-    const maximum = Number(maxPriceFilter.value);
-    const range = highestProductPrice || 1;
-    // Convert dollar values into percentages (0% to 100%) for the CSS bar.
-    const startPercent = (minimum / range) * 100;
-    const endPercent = (maximum / range) * 100;
-
-    if (minPriceValue) minPriceValue.textContent = formatPrice(minimum);
-    if (maxPriceValue) maxPriceValue.textContent = formatPrice(maximum);
-
-    if (priceRangeProgress) {
-      priceRangeProgress.style.left = `${startPercent}%`;
-      priceRangeProgress.style.right = `${100 - endPercent}%`;
-    }
-
-    // Bring the handle to the front if it reaches the edge so it stays draggable.
-    minPriceFilter.style.zIndex = minimum >= highestProductPrice ? "3" : "2";
-    maxPriceFilter.style.zIndex = maximum <= 0 ? "3" : "2";
-  }
-
-  /**
-   * Keep the minimum price slider handle from passing the maximum handle.
-   */
-  function handlePriceRangeChange(changedFilter) {
-    if (!minPriceFilter || !maxPriceFilter) return;
-
-    if (Number(minPriceFilter.value) > Number(maxPriceFilter.value)) {
-      if (changedFilter === minPriceFilter) {
-        minPriceFilter.value = maxPriceFilter.value;
-      } else {
-        maxPriceFilter.value = minPriceFilter.value;
-      }
-    }
-
-    updatePriceRangeUI();
-    filterProducts();
-  }
-
   updatePriceRangeUI();
 
-  // Preselect guitar type when arriving from a link like "shop.html?type=electric".
   const requestedType = new URLSearchParams(window.location.search).get("type");
+
   if (["electric", "acoustic", "bass"].includes(requestedType)) {
     typeFilter.value = requestedType;
   }
 
-  // Re-run filterProducts whenever any filter changes.
   typeFilter.addEventListener("change", filterProducts);
   brandFilter.addEventListener("change", filterProducts);
   stockFilter.addEventListener("change", filterProducts);
   sortFilter?.addEventListener("change", filterProducts);
   productSearch?.addEventListener("input", filterProducts);
+
   minPriceFilter?.addEventListener("input", () =>
     handlePriceRangeChange(minPriceFilter),
   );
+
   maxPriceFilter?.addEventListener("input", () =>
     handlePriceRangeChange(maxPriceFilter),
   );
 
-  // Reset every filter back to its default value.
   clearFiltersButton?.addEventListener("click", () => {
     typeFilter.value = "all";
     brandFilter.value = "all";
     stockFilter.value = "all";
+
     if (sortFilter) sortFilter.value = "default";
     if (productSearch) productSearch.value = "";
     if (minPriceFilter) minPriceFilter.value = 0;
     if (maxPriceFilter) maxPriceFilter.value = highestProductPrice;
+
     updatePriceRangeUI();
     filterProducts();
   });
 
-  // Apply the initial filter state on page load.
   filterProducts();
 
-  // Smoothly scroll to a brand section if the URL includes "#brand-...".
   if (window.location.hash.startsWith("#brand-")) {
     requestAnimationFrame(() => {
       document
@@ -1566,11 +1542,9 @@ const productDetailContainer = document.querySelector(
 );
 
 if (productDetailContainer) {
-  // Read "?id=..." from the current page URL.
   const requestedId = new URLSearchParams(window.location.search).get("id");
   const product = findProductById(requestedId);
 
-  // Show an error message if no guitar matches the ID.
   if (!product) {
     productDetailContainer.innerHTML = `
       <div class="product-not-found">
@@ -1581,7 +1555,6 @@ if (productDetailContainer) {
     `;
   } else {
     const stockLabel = getStockLabel(product.stock);
-    // Capitalize the first letter (e.g., "electric" -> "Electric").
     const categoryName =
       product.type.charAt(0).toUpperCase() + product.type.slice(1);
 
@@ -1626,17 +1599,19 @@ if (productDetailContainer) {
       </div>
     `;
 
-    // Show the placeholder text if the detail image fails to load.
     const detailImage = productDetailContainer.querySelector(
       ".detail-product-image",
     );
+
     detailImage?.addEventListener(
       "error",
       () => {
         detailImage.hidden = true;
+
         const placeholder = productDetailContainer.querySelector(
           ".detail-image-placeholder",
         );
+
         if (placeholder) placeholder.hidden = false;
       },
       { once: true },
@@ -1653,16 +1628,17 @@ const checkoutItemsContainer = document.querySelector("#checkout-items");
 const checkoutSubtotal = document.querySelector("#checkout-subtotal");
 const checkoutTotal = document.querySelector("#checkout-total");
 
-/**
- * Show the items from the cart in the Order Summary sidebar on checkout.html.
- */
+const ORDER_API_URL = "http://127.0.0.1:8000/api/orders/";
+
 function renderCheckoutSummary() {
   if (!checkoutItemsContainer || !checkoutSubtotal || !checkoutTotal) return;
+
   checkoutItemsContainer.innerHTML = "";
 
   if (cartItems.length === 0) {
     checkoutItemsContainer.innerHTML =
       '<p class="checkout-loading-message">Your cart is empty.</p>';
+
     checkoutSubtotal.textContent = "$0";
     checkoutTotal.textContent = "$0";
     return;
@@ -1670,10 +1646,11 @@ function renderCheckoutSummary() {
 
   cartItems.forEach((item) => {
     const qty = Number(item.quantity) || 1;
-    // Calculate the line total for this item (unit price × quantity).
     const itemTotal = parsePrice(item.price) * qty;
+
     const row = document.createElement("div");
     row.className = "checkout-item";
+
     row.innerHTML = `
       <div>
         <h3>${escapeHTML(item.name)}</h3>
@@ -1681,10 +1658,12 @@ function renderCheckoutSummary() {
       </div>
       <strong>${formatPrice(itemTotal)}</strong>
     `;
+
     checkoutItemsContainer.appendChild(row);
   });
 
   const totalFormatted = formatPrice(calculateCartTotal());
+
   checkoutSubtotal.textContent = totalFormatted;
   checkoutTotal.textContent = totalFormatted;
 }
@@ -1692,38 +1671,115 @@ function renderCheckoutSummary() {
 if (checkoutForm) {
   renderCheckoutSummary();
 
-  checkoutForm.addEventListener("submit", (event) => {
-    // Stop the browser from reloading the page when the form submits.
+  checkoutForm.addEventListener("submit", async (event) => {
     event.preventDefault();
+
+    // Wait for the latest stock values before attempting checkout.
+    await productStockReady;
 
     if (cartItems.length === 0) {
       alert("Your cart is empty. Please add a guitar before placing an order.");
       return;
     }
 
-    // Build a simple demo order number from the last 6 digits of the current timestamp.
-    const orderNumber = `RH-${Date.now().toString().slice(-6)}`;
+    const submitButton = checkoutForm.querySelector('button[type="submit"]');
 
-    // Save all customer inputs and a copy of cartItems into one object.
-    const orderData = {
-      orderNumber,
-      name: document.querySelector("#customer-name")?.value.trim() || "",
-      email: document.querySelector("#customer-email")?.value.trim() || "",
-      phone: document.querySelector("#customer-phone")?.value.trim() || "",
-      city: document.querySelector("#customer-city")?.value.trim() || "",
-      address: document.querySelector("#customer-address")?.value.trim() || "",
-      notes: document.querySelector("#order-notes")?.value.trim() || "",
-      items: [...cartItems],
-      total: calculateCartTotal(),
-    };
+    if (submitButton?.disabled) return;
 
-    // Store the order for order-confirmation.html, then clear the cart.
-    localStorage.setItem("lastOrder", JSON.stringify(orderData));
-    cartItems = [];
-    saveCart();
+    const originalButtonText = submitButton?.textContent;
 
-    // Redirect to the confirmation page.
-    window.location.href = "order-confirmation.html";
+    try {
+      if (submitButton) {
+        submitButton.disabled = true;
+        submitButton.textContent = "Processing...";
+      }
+
+      // Check the cart against the latest stock before sending the order.
+      const unavailableItems = cartItems.filter((item) => {
+        const product = findProductById(item.id);
+        return (
+          !product ||
+          product.quantity < (Number(item.quantity) || 1) ||
+          product.quantity <= 0
+        );
+      });
+
+      if (unavailableItems.length > 0) {
+        throw new Error(
+          "Some products in your cart no longer have enough stock. Please return to your cart and adjust the quantities.",
+        );
+      }
+
+      const orderPayload = {
+        customer_name:
+          document.querySelector("#customer-name")?.value.trim() || "",
+        email: document.querySelector("#customer-email")?.value.trim() || "",
+        phone: document.querySelector("#customer-phone")?.value.trim() || "",
+        city: document.querySelector("#customer-city")?.value.trim() || "",
+        address:
+          document.querySelector("#customer-address")?.value.trim() || "",
+        notes: document.querySelector("#order-notes")?.value.trim() || "",
+        items: cartItems.map((item) => ({
+          product_id: Number(item.id),
+          quantity: Number(item.quantity),
+        })),
+      };
+
+      const response = await fetch(ORDER_API_URL, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(orderPayload),
+      });
+
+      const responseData = await response.json();
+
+      if (!response.ok) {
+        const errorMessage =
+          typeof responseData === "object"
+            ? Object.entries(responseData)
+                .map(([field, messages]) => {
+                  const message = Array.isArray(messages)
+                    ? messages.join(" ")
+                    : String(messages);
+
+                  return `${field}: ${message}`;
+                })
+                .join("\n")
+            : "Unable to place your order.";
+
+        throw new Error(errorMessage);
+      }
+
+      const orderData = {
+        orderNumber: responseData.order_number,
+        name: responseData.customer_name,
+        email: responseData.email,
+        phone: responseData.phone,
+        city: responseData.city,
+        address: responseData.address,
+        notes: responseData.notes,
+        total: responseData.total_amount,
+        items: [...cartItems],
+      };
+
+      localStorage.setItem("lastOrder", JSON.stringify(orderData));
+
+      cartItems = [];
+      saveCart();
+
+      window.location.href = "order-confirmation.html";
+    } catch (error) {
+      console.error("Order submission failed:", error);
+
+      alert(error.message || "Something went wrong. Please try again.");
+
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.textContent = originalButtonText;
+      }
+    }
   });
 }
 
@@ -1735,46 +1791,149 @@ const confirmationOrderNumber = document.querySelector(
   "#confirmation-order-number",
 );
 
-if (confirmationOrderNumber) {
+const ORDER_DETAIL_API_URL = "http://127.0.0.1:8000/api/orders/";
+
+function setConfirmationText(selector, value) {
+  const element = document.querySelector(selector);
+
+  if (element) {
+    element.textContent = value || "—";
+  }
+}
+
+function renderConfirmationItems(items) {
+  const confirmationItems = document.querySelector("#confirmation-items");
+
+  if (!confirmationItems) return;
+
+  confirmationItems.innerHTML = "";
+
+  if (!Array.isArray(items) || items.length === 0) {
+    confirmationItems.textContent = "No products found.";
+    return;
+  }
+
+  items.forEach((item) => {
+    const quantity = Number(item.quantity) || 1;
+    const unitPrice = Number(item.unit_price) || 0;
+    const itemTotal = unitPrice * quantity;
+
+    const row = document.createElement("div");
+    row.className = "confirmation-item";
+
+    row.innerHTML = `
+      <span>
+        ${escapeHTML(item.product_name)} × ${quantity}
+      </span>
+      <strong>${formatPrice(itemTotal)}</strong>
+    `;
+
+    confirmationItems.appendChild(row);
+  });
+}
+
+async function loadOrderConfirmation() {
   let lastOrder = null;
 
-  // Read the order saved during checkout.
   try {
     lastOrder = JSON.parse(localStorage.getItem("lastOrder"));
   } catch (error) {
-    lastOrder = null;
+    console.error("Could not read the saved order:", error);
   }
 
-  if (lastOrder) {
-    // Helper function to fill an element's text, falling back to "—" if empty.
-    const setText = (selector, value) => {
-      const element = document.querySelector(selector);
-      if (element) element.textContent = value || "—";
-    };
+  if (!lastOrder || !lastOrder.orderNumber) {
+    setConfirmationText("#confirmation-order-number", "Order not found");
+    return;
+  }
 
-    setText("#confirmation-order-number", lastOrder.orderNumber);
-    setText("#confirmation-name", lastOrder.name);
-    setText("#confirmation-email", lastOrder.email);
-    setText("#confirmation-phone", lastOrder.phone);
-    setText("#confirmation-city", lastOrder.city);
-    setText("#confirmation-address", lastOrder.address);
-    setText("#confirmation-total", formatPrice(lastOrder.total));
+  try {
+    const response = await fetch(
+      `${ORDER_DETAIL_API_URL}${encodeURIComponent(lastOrder.orderNumber)}/`,
+    );
 
-    // Render each ordered guitar in the summary list.
-    const confirmationItems = document.querySelector("#confirmation-items");
-    if (confirmationItems && Array.isArray(lastOrder.items)) {
-      confirmationItems.innerHTML = "";
-      lastOrder.items.forEach((item) => {
-        const qty = Number(item.quantity) || 1;
-        const itemTotal = parsePrice(item.price) * qty;
-        const row = document.createElement("div");
-        row.className = "confirmation-item";
-        row.innerHTML = `
-          <span>${escapeHTML(item.name)} × ${qty}</span>
-          <strong>${formatPrice(itemTotal)}</strong>
-        `;
-        confirmationItems.appendChild(row);
-      });
+    if (!response.ok) {
+      throw new Error("Could not retrieve your order details.");
     }
+
+    const order = await response.json();
+
+    setConfirmationText("#confirmation-order-number", order.order_number);
+    setConfirmationText("#confirmation-name", order.customer_name);
+    setConfirmationText("#confirmation-email", order.email);
+    setConfirmationText("#confirmation-phone", order.phone);
+    setConfirmationText("#confirmation-city", order.city);
+    setConfirmationText("#confirmation-address", order.address);
+    setConfirmationText(
+      "#confirmation-total",
+      formatPrice(Number(order.total_amount)),
+    );
+
+    renderConfirmationItems(order.items);
+  } catch (error) {
+    console.error("Order confirmation error:", error);
+
+    setConfirmationText("#confirmation-order-number", "Unable to load order");
+
+    alert("We could not load your order details. Please refresh the page.");
   }
 }
+
+if (confirmationOrderNumber) {
+  loadOrderConfirmation();
+}
+
+// ==========================================
+// 10. Refresh UI After Stock Synchronization
+// ==========================================
+
+productStockReady.then(() => {
+  // Refresh the cart after the latest stock has been received.
+  updateCartCount();
+  displayCartItems();
+
+  // Rebuild shop cards using the current stock values, then reapply filters.
+  if (shopContainer) {
+    renderShopProducts();
+    filterProducts();
+  }
+
+  // Update the product details stock label and Add to Cart button.
+  if (productDetailContainer) {
+    const requestedId = new URLSearchParams(window.location.search).get("id");
+    const product = findProductById(requestedId);
+
+    const stockElement = productDetailContainer.querySelector(".product-stock");
+    const addButton =
+      productDetailContainer.querySelector(".detail-add-button");
+
+    if (product && stockElement) {
+      stockElement.className = `product-stock ${product.stock}`;
+      stockElement.innerHTML = `
+        <span class="stock-dot"></span>
+        ${getStockLabel(product.stock)}
+        ${
+          product.quantity > 0
+            ? `<span class="stock-quantity">${product.quantity} available</span>`
+            : ""
+        }
+      `;
+    }
+
+    if (product && addButton) {
+      addButton.disabled = product.quantity <= 0;
+    }
+  }
+
+  // Update any static homepage product buttons as well.
+  document.querySelectorAll(".add-to-cart").forEach((button) => {
+    const productId =
+      button.dataset.productId ||
+      button.closest(".product-card")?.dataset.productId;
+
+    const product = findProductById(productId);
+
+    if (product) {
+      button.disabled = product.quantity <= 0;
+    }
+  });
+});
