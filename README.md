@@ -135,10 +135,15 @@ riffhouse-guitar-store/
 │   └── assets/
 │       └── images/
 │           ├── main/
+            ├── logo/
 │           ├── fender/
 │           ├── gibson/
 │           ├── epiphone/
-│           └── ...
+│           ├── ibanez/
+            ├── yamaha/
+            ├── prs/
+            ├── gretsch/
+            ├── taylor/
 │
 ├── backend/
 │   ├── config/
