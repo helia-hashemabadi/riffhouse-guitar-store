@@ -122,7 +122,7 @@ The backend is being developed with Django and Django REST Framework.
 ```text
 riffhouse-guitar-store/
 │
-├── frontend/
+├── docs/
 │   ├── index.html
 │   ├── shop.html
 │   ├── product-detail.html
